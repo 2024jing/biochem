@@ -1,0 +1,941 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>生化導讀｜第 3 章　脂質代謝</title><style>  :root{
+    --ink:#1f2937; --sub:#4b5563; --line:#e5e7eb; --bg:#fafaf9; --card:#ffffff;
+    --rose:#e11d48; --rose-bg:#fff1f2; --blue:#2563eb; --blue-bg:#eff6ff;
+    --amber:#b45309; --amber-bg:#fffbeb; --purple:#7c3aed; --purple-bg:#f5f3ff;
+    --teal:#0f766e; --teal-bg:#f0fdfa; --green:#15803d; --green-bg:#f0fdf4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+       color:var(--ink);background:var(--bg);line-height:1.85;font-size:17px}
+  header{background:linear-gradient(135deg,#be123c,#7c3aed);color:#fff;padding:28px 18px 22px}
+  header .book{font-size:14px;opacity:.9}
+  header h1{margin:6px 0 4px;font-size:26px;line-height:1.35}
+  header .en{font-size:15px;opacity:.9}
+  main{max-width:820px;margin:0 auto;padding:0 14px 60px}
+  .note{background:var(--amber-bg);border-left:4px solid var(--amber);padding:12px 14px;border-radius:8px;
+        font-size:15px;margin:18px 0;color:#78350f}
+  nav.toc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:18px 0}
+  nav.toc b{display:block;margin-bottom:6px}
+  nav.toc a{display:block;color:var(--blue);text-decoration:none;padding:3px 0}
+  nav.toc a.sub{padding-left:18px;font-size:15px;color:var(--sub)}
+  section.sec{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 16px;margin:26px 0}
+  h2{font-size:22px;margin:0 0 4px;color:#9f1239}
+  h2 .no{display:inline-block;background:#9f1239;color:#fff;border-radius:6px;padding:0 8px;margin-right:6px;font-size:17px}
+  h2 + .en{color:var(--sub);font-size:14px;margin-bottom:10px}
+  h3{font-size:19px;margin:26px 0 6px;color:#1e3a8a;border-bottom:2px solid var(--blue-bg);padding-bottom:3px}
+  h4{font-size:17px;margin:18px 0 4px;color:#374151}
+  .oneline{background:var(--rose-bg);border-radius:10px;padding:10px 14px;margin:10px 0 14px;font-weight:600;color:#881337}
+  .oneline::before{content:"一句話先懂　";color:var(--rose);font-weight:700}
+  .think{background:var(--purple-bg);border-radius:10px;padding:10px 14px;margin:12px 0;color:#4c1d95;font-size:16px}
+  .think::before{content:"讀前先想　";font-weight:700;color:var(--purple)}
+  .eg{background:var(--teal-bg);border-left:4px solid var(--teal);border-radius:8px;padding:10px 14px;margin:12px 0;font-size:16px}
+  .eg b.t{color:var(--teal)}
+  .nut{background:var(--green-bg);border-left:4px solid var(--green);border-radius:8px;padding:10px 14px;margin:12px 0;font-size:16px}
+  .nut b.t{color:var(--green)}
+  .warn{background:#fef2f2;border-left:4px solid #dc2626;border-radius:8px;padding:10px 14px;margin:12px 0;font-size:16px}
+  .warn b.t{color:#b91c1c}
+  .en-term{color:var(--sub);font-size:.88em;font-style:normal}
+  .key{background:linear-gradient(transparent 60%,#fde68a 60%)}
+  table{width:100%;border-collapse:collapse;margin:10px 0;font-size:15px;background:#fff}
+  th,td{border:1px solid var(--line);padding:7px 8px;vertical-align:top;text-align:left}
+  th{background:#f3f4f6}
+  .tblwrap{overflow-x:auto}
+  details.stop{border:1px dashed var(--purple);border-radius:10px;padding:8px 12px;margin:14px 0;background:#fff}
+  details.stop summary{cursor:pointer;color:var(--purple);font-weight:600}
+  details.stop summary::before{content:"停下來想一想："}
+  details.stop div{margin-top:8px;color:#374151}
+  .sum{background:#fef9c3;border-radius:10px;padding:10px 14px 4px;margin:18px 0 4px}
+  .sum b.t{color:#854d0e}
+  .sum ul{margin:6px 0 8px;padding-left:22px}
+  .terms{margin-top:14px}
+  .terms summary{cursor:pointer;font-weight:600;color:var(--blue)}
+  figure{margin:14px 0;text-align:center}
+  figure svg{max-width:100%;height:auto}
+  figcaption{font-size:14px;color:var(--sub);margin-top:4px}
+  ol.steps li, ul.dots li{margin:4px 0}
+  /* quiz */
+  .q{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:14px 0;background:#fff}
+  .q .qt{font-weight:600;margin-bottom:8px}
+  .q button{display:block;width:100%;text-align:left;margin:6px 0;padding:9px 12px;border:1px solid #d1d5db;
+            border-radius:9px;background:#f9fafb;font-size:16px;font-family:inherit;cursor:pointer;color:var(--ink)}
+  .q button.ok{background:#dcfce7;border-color:#16a34a}
+  .q button.ng{background:#fee2e2;border-color:#dc2626}
+  .q .exp{display:none;margin-top:8px;padding:10px 12px;border-radius:9px;background:var(--blue-bg);font-size:15px}
+  .score{font-weight:700;text-align:center;margin:10px 0;color:#9f1239}
+  footer{text-align:center;color:var(--sub);font-size:13px;padding:20px}
+  .top{position:fixed;right:14px;bottom:16px;background:#9f1239;color:#fff;border-radius:50%;width:44px;height:44px;
+       display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:20px;box-shadow:0 2px 6px #0003}
+  /* 精簡／完整模式 */
+  .modebar{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line);padding:8px 12px;
+           display:flex;gap:8px;justify-content:center;align-items:center;box-shadow:0 1px 4px #0001}
+  .modebar span{font-size:14px;color:var(--sub)}
+  .modebar button{border:1px solid #9f1239;background:#fff;color:#9f1239;border-radius:20px;padding:5px 14px;
+                  font-size:15px;font-family:inherit;cursor:pointer}
+  .modebar button.on{background:#9f1239;color:#fff}
+  .briefhint{display:none;background:var(--blue-bg);border-radius:8px;padding:8px 12px;font-size:14px;color:#1e3a8a;margin:14px 0}
+  body.brief .briefhint{display:block}
+  .core{display:none;background:#f8fafc;border-left:4px solid #94a3b8;border-radius:6px;padding:8px 12px;font-size:16px}
+  body.brief .core{display:block}
+  body.brief .sec.open .core{display:none}
+  body.brief .sec.det:not(.open) p:not(.core), body.brief .sec.det:not(.open) ul.dots, body.brief .sec.det:not(.open) ol.steps,
+  body.brief .sec.det:not(.open) .eg, body.brief .sec.det:not(.open) .nut, body.brief .sec.det:not(.open) .think,
+  body.brief .sec.det:not(.open) details.stop{display:none}
+  .secbtn{display:none;margin:4px 0 10px;border:1px dashed var(--blue);background:var(--blue-bg);color:var(--blue);
+          border-radius:8px;padding:6px 12px;font-size:14px;font-family:inherit;cursor:pointer}
+  body.brief .secbtn{display:inline-block}
+  figure.pic{background:#fff;border-radius:10px;cursor:zoom-in}
+  figure.pic svg{width:100%}
+  figure.pic figcaption{text-align:left;font-size:15px;color:#374151;padding:0 4px}
+  figure.zoom{overflow-x:auto;cursor:zoom-out}
+  figure.zoom svg{width:720px;max-width:none}
+  .pichint{font-size:13px;color:var(--sub);text-align:center;margin:-4px 0 8px}
+  @media (max-width:520px){ main{padding:0 6px 60px} section.sec{padding:14px 10px} }
+  [data-gl]{cursor:pointer}
+  .gl{border-bottom:2px dotted #2563eb;cursor:pointer}
+  .gl::after{content:"ⓘ";font-size:.7em;color:#2563eb;margin-left:2px;vertical-align:super;font-weight:normal}
+  #glsheet{position:fixed;inset:0;background:#0006;display:none;z-index:20;align-items:flex-end;justify-content:center}
+  #glsheet.show{display:flex}
+  .glbox{background:#fff;width:100%;max-width:640px;max-height:75vh;overflow-y:auto;border-radius:16px 16px 0 0;padding:18px 16px 24px;position:relative;font-size:16px;line-height:1.75}
+  .glx{position:absolute;right:10px;top:8px;border:none;background:#f3f4f6;border-radius:50%;width:34px;height:34px;font-size:16px;cursor:pointer}
+  .glt{font-weight:700;font-size:18px;color:#9f1239;margin:0 40px 10px 0}
+  .glrow{display:flex;gap:10px;margin:8px 0}
+  .gllab{flex:0 0 auto;font-size:13px;font-weight:700;border-radius:6px;padding:1px 7px;height:fit-content;margin-top:3px}
+  .l1{background:#eff6ff;color:#1d4ed8}.l2{background:#f0fdfa;color:#0f766e}.l3{background:#fffbeb;color:#b45309}
+  .l4{background:#fff1f2;color:#be123c}.l0{background:#fef3c7;color:#92400e}.l6{background:#ecfdf5;color:#047857}.l5{background:#f5f3ff;color:#6d28d9}
+  .lead{background:#fff7ed;border:2px solid #fb923c;border-radius:12px;padding:10px 14px;margin:10px 0 12px;font-size:16px;line-height:1.8}
+  .lead > div + div{margin-top:6px}
+  .lead .lt{display:inline-block;background:#ea580c;color:#fff;border-radius:6px;padding:0 8px;font-size:14px;font-weight:700;margin-right:6px}
+  .lead .lt2{background:#9a3412}
+  .path{margin:10px 0}
+  .path .step{display:flex;gap:10px;align-items:flex-start;background:#fff;border:1px solid #fdba74;border-radius:10px;padding:8px 12px}
+  .path .sn{flex:0 0 auto;background:#9f1239;color:#fff;border-radius:6px;padding:0 8px;font-weight:700;margin-top:3px}
+  .path .sq{font-size:15px;color:#4b5563}
+  .path .arr{color:#c2410c;font-size:14px;padding:4px 0 4px 18px}
+  .chnav{display:flex;justify-content:space-between;gap:8px;margin:24px 0;font-size:15px}
+  .chnav a{color:#9f1239;text-decoration:none;border:1px solid #fecdd3;border-radius:10px;padding:8px 10px;background:#fff}
+/* 章節選單 */
+.modebar .chbtn{background:#9f1239;color:#fff}
+.chfab{position:fixed;right:14px;bottom:70px;background:#fff;color:#9f1239;border:2px solid #9f1239;border-radius:50%;width:44px;height:44px;font-size:20px;box-shadow:0 2px 6px #0003;z-index:6}
+#chsheet{position:fixed;inset:0;background:#0006;display:none;z-index:30;align-items:flex-end;justify-content:center}
+#chsheet.show{display:flex}
+#chsheet .box{background:#fff;width:100%;max-width:640px;max-height:80vh;border-radius:16px 16px 0 0;display:flex;flex-direction:column}
+#chsheet .hd{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-bottom:1px solid #eee}
+#chsheet .x{border:0;background:none;font-size:20px;width:44px;height:44px}
+#chsheet .tabs{display:flex;gap:8px;padding:10px 16px}
+#chsheet .tabs button{flex:1;border:1px solid #9f1239;background:#fff;color:#9f1239;border-radius:20px;padding:8px;font-size:15px}
+#chsheet .tabs button.on{background:#9f1239;color:#fff}
+#chsheet .pane{overflow-y:auto;padding:4px 16px 20px}
+#chsheet .pane a,#chsheet .pane span{display:block;padding:11px 4px;border-bottom:1px solid #f1f1f1;color:#1d4ed8;text-decoration:none;font-size:16px;cursor:pointer}
+#chsheet .pane a.sub{padding-left:20px;font-size:15px;color:#4b5563}
+#chsheet .pane .cur{color:#9f1239;font-weight:bold}
+#chsheet .pane .no{color:#9ca3af}
+.modebar button{white-space:nowrap}
+@media(max-width:480px){.modebar span{display:none}.modebar{gap:6px;padding:8px 8px}.modebar button{padding:5px 10px;font-size:14px}}
+  .bio{background:var(--purple-bg);border:1px solid #c4b5fd;border-radius:10px;padding:10px 14px;margin:14px 0}
+  .bio .bh{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+  .bio .bt{color:var(--purple);font-weight:700;font-size:15px}
+  .lv{display:inline-block;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;font-weight:600;margin:0 2px}
+  .lv.l1{background:#ccfbf1;color:#115e59}.lv.l2{background:#fde68a;color:#78350f}.lv.l3{background:#ddd6fe;color:#4c1d95}
+  .lv.l4{background:#bfdbfe;color:#1e3a8a}.lv.l5{background:#fecdd3;color:#881337}
+  .bio .pg{margin-left:auto;font-size:12px;color:var(--sub)}
+  .bio .b1{margin:6px 0 2px}
+  .bio summary{cursor:pointer;color:var(--purple);font-size:14px;padding:4px 0}
+  .bio .eq{background:#fff;border:1px dashed #a78bfa;border-radius:8px;padding:8px 10px;margin:8px 0;text-align:center;font-size:15px}
+  .bio .eq small{color:var(--sub);font-size:13px}
+  .bt2{width:100%;border-collapse:collapse;font-size:15px;margin:8px 0;background:#fff}
+  .bt2 th{width:30%;text-align:left;vertical-align:top;background:#ede9fe;color:#4c1d95;padding:6px 8px;border:1px solid #ddd6fe;font-weight:600}
+  .bt2 td{padding:6px 8px;border:1px solid #ddd6fe;vertical-align:top}
+  .bex{background:var(--rose-bg);border-radius:8px;padding:6px 10px;font-size:14px;margin-top:6px}
+  .lvkey{font-size:14px}.bnote{font-size:13px;color:var(--sub)}
+  td.nw{white-space:nowrap;font-size:13px}
+  .lv{white-space:nowrap} #biosum td .lv{display:block;width:max-content;margin:2px 0}
+.modebar .srbtn{padding:5px 10px}
+.srfab{bottom:124px}
+.srbar{display:block;width:100%;margin:16px 0 4px;padding:12px 14px;border:2px solid #9f1239;border-radius:12px;background:#fff;color:#9f1239;font-size:16px;text-align:left}
+#srsheet{position:fixed;inset:0;background:#0006;display:none;z-index:30;align-items:flex-end;justify-content:center}
+#srsheet.show{display:flex}
+#srsheet .box{background:#fff;width:100%;max-width:640px;height:85vh;border-radius:16px 16px 0 0;display:flex;flex-direction:column}
+#srsheet .hd{display:flex;gap:6px;align-items:center;padding:10px 12px;border-bottom:1px solid #eee}
+#srsheet input{flex:1;font-size:17px;padding:9px 12px;border:2px solid #9f1239;border-radius:10px;min-width:0}
+#srsheet .x{border:0;background:none;font-size:20px;width:44px;height:44px}
+#srsheet .flt{padding:8px 16px;font-size:14px;background:#fff7ed}
+#srsheet .flt button{border:1px solid #b45309;background:#fff;color:#b45309;border-radius:14px;padding:2px 10px;margin-left:6px}
+#srsheet .res{overflow-y:auto;padding:4px 14px 24px}
+#srsheet .tip{color:var(--sub);font-size:14px}
+#srsheet .grp{display:flex;justify-content:space-between;margin:14px 0 4px;font-weight:700;color:#9f1239;font-size:15px}
+#srsheet .grp span{font-weight:400;color:var(--sub);font-size:13px}
+#srsheet a{display:block;padding:9px 6px;border-bottom:1px solid #f1f1f1;color:var(--ink);text-decoration:none;font-size:15px;line-height:1.6;cursor:pointer}
+#srsheet a small{display:block;color:#2563eb;font-size:12px}
+#srsheet a.more{display:none}
+#srsheet a.glr{color:#1d4ed8}
+#srsheet mark{background:#fde68a;padding:0 1px}
+#srsheet .mr{margin:6px 0;border:1px dashed #9ca3af;background:#fff;border-radius:10px;padding:6px 12px;font-size:14px;color:var(--sub)}
+mark.hit{background:#fde047;padding:0 2px;border-radius:3px}
+.hitblk{outline:3px solid #facc15;outline-offset:3px;border-radius:4px;transition:outline-color 1s}
+.backpill{position:fixed;left:12px;bottom:16px;z-index:25;display:none;align-items:center;background:#1d4ed8;border-radius:24px;box-shadow:0 2px 8px #0004}
+.backpill.show{display:flex}
+.backpill button{border:0;background:none;color:#fff;font-size:15px;padding:10px 6px 10px 14px}
+.backpill .bx{padding:10px 12px 10px 6px;opacity:.8}
+.glsr{display:block;width:100%;margin-top:10px;padding:10px;border:1px solid #2563eb;border-radius:10px;background:#eff6ff;color:#1d4ed8;font-size:15px}
+a.glch{color:#1d4ed8;text-decoration:underline;cursor:pointer}
+.n1{background:#dcfce7;color:#166534}.n2{background:#e0e7ff;color:#3730a3}.n3{background:#ede9fe;color:#5b21b6}
+.n4{background:#fae8ff;color:#86198f}.n5{background:#e0f2fe;color:#075985}.n6{background:#ffe4e6;color:#9f1239}
+.gltag{display:inline-block;font-size:12px;background:#166534;color:#fff;border-radius:999px;padding:0 8px;margin-right:6px;vertical-align:middle}
+.n7{background:#fef9c3;color:#854d0e}
+/* 國考英文＋發音 */
+.gllab.n8{background:#e8eefc;color:#2b4a9a}
+.saybar{display:flex;flex-wrap:wrap;gap:6px}
+.say{display:inline-flex;align-items:baseline;gap:4px;border:1px solid #c9d6f5;background:#f5f8ff;color:#1d2f5e;border-radius:14px;padding:4px 10px;font:inherit;font-size:.92em;cursor:pointer;text-align:left}
+.say:active{background:#dde7ff}
+.say small{color:#5a6a8a;font-weight:400}
+.say .sayzh{color:#777}
+.sayi{font-size:.9em}
+@media (prefers-color-scheme:dark){.say{background:#1f2738;border-color:#34405a;color:#dbe5ff}.say small{color:#9fb0d0}.gllab.n8{background:#25314d;color:#bcd0ff}}
+#foxtip{position:fixed;left:12px;right:12px;bottom:18px;z-index:9999;background:#222;color:#fff;border-radius:12px;padding:12px 14px;font-size:.95em;line-height:1.6;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+/* 手機閱讀改善（2026-11-25） */
+.tblwrap{-webkit-overflow-scrolling:touch;position:relative}
+.tblwrap th,.tblwrap td{min-width:4.2em}
+.tblwrap th:first-child,.tblwrap td:first-child{min-width:7.5em}
+.tblhint{display:none;font-size:13px;color:var(--sub);text-align:right;margin:-6px 0 8px}
+.tblwrap.scroll + .tblhint{display:block}
+h3 .h3en{display:block;font-size:.66em;font-weight:500;color:var(--sub);margin-top:2px;line-height:1.35}
+.modebar .fzbtn{border-color:#64748b;color:#334155;padding-left:10px;padding-right:10px}
+body.fz-s main{zoom:.88} body.fz-l main{zoom:1.12}
+@media(max-width:600px){
+  .chfab{display:none}              /* 章節與搜尋都在上方工具列，手機不再浮在內文上 */
+  .top{width:38px;height:38px;right:10px;bottom:12px;opacity:.85}
+  .backpill{left:8px;bottom:12px;max-width:calc(100% - 70px)}
+  .backpill button{font-size:14px;padding:8px 4px 8px 12px}
+  .backpill .bx{padding:8px 10px 8px 4px}
+  .tblwrap table{font-size:14px}
+  .tblwrap th,.tblwrap td{padding:6px 6px}
+  h2{font-size:20px} h3{font-size:18px}
+  .modebar{overflow-x:auto;justify-content:flex-start;flex-wrap:nowrap}
+  .modebar button{flex:0 0 auto}
+}
+/* 手機字級統一與卡片式表格（2026-11-25 第二版） */
+@media(max-width:600px){
+  body{font-size:16px;line-height:1.75}
+  .core{font-size:15.5px}
+  table.tnum{font-size:13.5px}
+  table.tnum th,table.tnum td{min-width:3.2em}
+  table.tnum th:first-child,table.tnum td:first-child{min-width:6em}
+  .tblwrap.stackwrap{overflow:visible}
+  table.stack,table.stack tbody,table.stack thead,table.stack tr,table.stack td,table.stack th{display:block;width:auto;min-width:0!important}
+  table.stack{border:0;background:none;font-size:15px;margin:8px 0}
+  table.stack tr.thdr{display:none}
+  table.stack tr.tcap{background:none;border:0;padding:0;margin:4px 0 6px}
+  table.stack tr.tcap th{font-weight:700;color:#9f1239;padding:0}
+  table.stack tr:not(.thdr):not(.tcap){background:#fff;border:1px solid var(--line);border-left:4px solid #9f1239;border-radius:8px;margin:0 0 8px;padding:5px 10px;line-height:1.6}
+  table.stack td,table.stack th{border:0;padding:2px 0;text-align:left;background:none}
+  table.stack tr:not(.tcap)>:first-child{font-weight:700;color:#1e3a8a;font-size:15.5px;border-bottom:1px dashed var(--line);padding-bottom:3px;margin-bottom:2px}
+  table.stack td[data-label]:not(:first-child)::before{content:attr(data-label) "｜";font-size:13px;color:#9f1239;font-weight:700}
+  table.stack.two td[data-label]:not(:first-child)::before{display:none}
+}
+@media(max-width:600px){ table.stack td.sh,table.stack th.sh{display:inline-block;margin-right:16px} }
+/* 🎧 聽讀模式 */
+.modebar .lisbtn{border-color:#0f766e;color:#0f766e;font-weight:700}
+.lisnow{background:#fef9c3!important;outline:3px solid #facc15;outline-offset:3px;border-radius:6px;transition:background .2s}
+tr.lisnow td,tr.lisnow th{background:#fef9c3!important}
+#lisbar{position:fixed;left:0;right:0;bottom:0;z-index:9000;background:#0f172a;color:#fff;padding:8px 10px calc(8px + env(safe-area-inset-bottom));box-shadow:0 -4px 16px rgba(0,0,0,.25)}
+#lisbar .lisst{font-size:14px;line-height:1.5;min-height:21px;margin-bottom:6px;color:#e2e8f0}
+#lisbar .lisst b{color:#fde047}
+#lisbar .lisbtns{display:flex;gap:6px;justify-content:space-between}
+#lisbar button{flex:1 1 0;min-width:0;background:#1e293b;color:#fff;border:1px solid #334155;border-radius:10px;padding:6px 2px;font-size:18px;line-height:1.1;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px}
+#lisbar button span{font-size:11.5px;color:#cbd5e1}
+#lisbar .lisgo{background:#0f766e;border-color:#14b8a6;flex:1.4 1 0}
+#lisbar .lismic.on{background:#b91c1c;border-color:#f87171;animation:lispulse 1.2s infinite}
+#lisbar .lismic.off{opacity:.45}
+#lisbar .lisrate{font-size:13px}
+@keyframes lispulse{50%{box-shadow:0 0 0 4px rgba(248,113,113,.35)}}
+body.listening{padding-bottom:120px}
+body.listening .top,body.listening .backpill,body.listening .chfab{display:none!important}
+.glsay{display:block;width:100%;margin:8px 0 0;padding:9px;border:1px solid #14b8a6;background:#f0fdfa;color:#0f766e;border-radius:10px;font:inherit;font-size:15px;cursor:pointer}
+#lisbar .lisset{display:flex;gap:6px;margin-top:6px}
+#lisbar .lisset[hidden]{display:none}
+#lisbar .lisset button{font-size:13px;padding:8px 4px;flex-direction:row;justify-content:center}
+#lisbar .lisset2{display:flex;margin-top:6px}
+#lisbar .lisset2 button{font-size:14px;padding:9px 4px;flex-direction:row;justify-content:center;background:#334155}
+#lisbar .lisset[hidden]+.lisset2{display:none}
+
+/* 生化導讀追加 */
+.core{display:block!important}.modebar,.briefhint,.secbtn{display:none!important}
+header .tools{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+header .tools button,header .tools a{border:0;background:rgba(255,255,255,.2);color:inherit;border-radius:14px;padding:3px 12px;font-size:14px;text-decoration:none}
+.sp{display:inline-block;border:0;background:none;padding:0 2px;margin:0 1px;font-size:.8em;line-height:1;vertical-align:1px;cursor:pointer;opacity:.7}
+.sp.play,.say.play{opacity:1;filter:drop-shadow(0 0 2px #2563eb)}
+i.en-term{cursor:default}
+.quiz{border-top:3px solid #9f1239;margin-top:22px;padding-top:4px}
+.qhead{display:flex;flex-wrap:wrap;align-items:center;gap:8px;color:#9f1239}
+.qhead .cnt{font-size:13px;color:#6b7280;font-weight:400}
+.qhead button{font-size:13px;border:1px solid #9f1239;background:#fff;color:#9f1239;border-radius:12px;padding:1px 10px}
+.qhead button.t{background:#9f1239;color:#fff}
+main .q,#tm .q{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:10px 12px;margin:10px 0}
+.q .lb{font-size:13px;color:#9f1239;font-weight:700}.q .tp{font-size:13px;color:#6b7280}.q .st{margin:4px 0 8px}
+.q .o{display:block;text-align:left;background:#f8fafc;border:1px solid #e5e7eb;border-radius:9px;padding:7px 10px;margin:6px 0;font-size:16px;cursor:pointer}
+.q .o b{color:#9f1239;margin-right:6px}.q .o.ok{background:#dcfce7;border-color:#16a34a}.q .o.no{background:#fee2e2;border-color:#dc2626}
+.q.done .o{cursor:default}
+.q .exp{border-top:1px dashed #d1d5db;margin-top:8px;padding-top:6px;font-size:15.5px}
+.q .exp ul{list-style:none;padding-left:2px;margin:6px 0}.q .exp li{margin:3px 0}
+.v{font-weight:700}.v.ok{color:#16a34a}.v.no{color:#dc2626}
+.fig{background:#f3f4f6;border-radius:8px;padding:6px 10px;font-size:14.5px;color:#4b5563;margin:4px 0 6px}
+.glz{background:#eff6ff;border-radius:8px;padding:6px 10px;margin-top:6px;font-size:14.5px}.glz b{color:#1d4ed8}
+#tm{position:fixed;inset:0;background:#fafaf9;z-index:25;overflow:auto;display:none}#tm.show{display:block}
+#tm .in{max-width:760px;margin:0 auto;padding:12px 14px 120px}
+#tm .top{position:sticky;top:0;background:#9f1239;color:#fff;margin:-12px -14px 12px;padding:8px 14px;display:flex;align-items:center;gap:8px;z-index:2}
+#tm .top b{flex:1}#tm .top button{background:rgba(255,255,255,.2);color:#fff;border:0;border-radius:14px;padding:3px 12px;font-size:14px}
+.pick{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 12px}.pick button{border:1px solid #9f1239;background:#fff;color:#9f1239;border-radius:14px;padding:4px 12px;font-size:14.5px}
+.pick button.on{background:#9f1239;color:#fff}
+.go{display:block;width:100%;border:0;background:#9f1239;color:#fff;border-radius:12px;padding:10px;font-size:17px;margin:12px 0}.go.gray{background:#6b7280}
+.tprog{height:6px;background:#e5e7eb;border-radius:3px;margin:6px 0 10px;overflow:hidden}.tprog i{display:block;height:100%;background:#16a34a}
+.hist{width:100%;border-collapse:collapse;font-size:14px}.hist td{border-bottom:1px solid #e5e7eb;padding:4px 2px}
+.score{font-size:34px;font-weight:700;color:#9f1239;text-align:center;margin:10px 0 0}
+.redo2{font-size:13px;border:1px solid #6b7280;background:#fff;border-radius:12px;padding:2px 10px}
+.lead2{color:#4b5563}
+.chtest{display:block;width:100%;border:0;background:#9f1239;color:#fff;border-radius:12px;padding:10px;font-size:16px;margin:16px 0}
+.q button.sp,#tm .q button.sp{display:inline-block;width:auto;margin:0 1px;padding:0 2px;border:0;background:none;font-size:.8em;min-height:0}
+.lisfab{position:fixed;right:14px;bottom:18px;z-index:15;border:0;background:#9f1239;color:#fff;border-radius:24px;padding:10px 16px;font-size:16px;box-shadow:0 2px 10px rgba(0,0,0,.25)}
+body.listening .lisfab{display:none}
+.q .exp{display:block!important}
+</style></head>
+<body id="top" data-ch="3">
+<header>
+  <div class="book">營養師國考・生物化學導讀（依考選部命題大綱整理）</div>
+  <h1>第 3 章　脂質代謝</h1>
+  <div class="en">Chapter 3 Lipid Metabolism</div>
+  <div class="tools"><button id="lisBtn">🎧 聽讀</button><button data-test="all">📝 本章測驗（42 題）</button><a href="index.html">全部章節</a><a href="#s0">本章目錄</a></div>
+</header>
+<main>
+<nav class="toc"><b>本章目錄</b><a href="#s0">本章地圖：脂肪的「存、運、燒、做」</a><a href="#s1">3.1 脂質的種類與必需脂肪酸</a><a class="sub" href="#h11">脂肪酸的命名</a><a class="sub" href="#h12">必需脂肪酸：人缺哪個酵素</a><a class="sub" href="#h13">三酸甘油酯、甘油磷脂、鞘脂質、固醇</a><a href="#s2">3.2 脂質的消化吸收與脂蛋白</a><a class="sub" href="#h21">消化與吸收</a><a class="sub" href="#h22">脂蛋白：血液裡的小貨車</a><a class="sub" href="#h23">apo 蛋白：車上的鑰匙</a><a href="#s3">3.3 脂肪的分解：脂解與 β-氧化</a><a class="sub" href="#h31">脂解：脂肪細胞裡拆庫存</a><a class="sub" href="#h32">活化與肉鹼穿梭</a><a class="sub" href="#h33">β-氧化：每一輪切兩個碳</a><a href="#s4">3.4 酮體</a><a class="sub" href="#h41">什麼時候做、在哪裡做</a><a class="sub" href="#h42">酮酸中毒</a><a href="#s5">3.5 脂肪酸、三酸甘油酯與磷脂質的合成</a><a class="sub" href="#h51">原料：檸檬酸穿梭與 NADPH</a><a class="sub" href="#h52">ACC 與脂肪酸合成酶</a><a class="sub" href="#h53">三酸甘油酯與磷脂質的合成</a><a href="#s6">3.6 膽固醇的合成、調控與去向</a><a class="sub" href="#h61">合成：HMG-CoA 的兩條路</a><a class="sub" href="#h62">HMG-CoA 還原酶的調控</a><a class="sub" href="#h63">膽固醇的去向</a><a href="#s7">3.7 脂質訊號與脂肪激素</a><a class="sub" href="#h71">磷脂做的第二信使</a><a class="sub" href="#h72">類二十碳酸</a><a class="sub" href="#h73">脂肪組織的激素與 TZD</a><a href="#s8">本章重點整理</a><a class="sub" href="#h81">讀完請自我檢查：我能不能……</a></nav>
+<div class="note">怎麼讀：先看橘色框「這節要說明什麼」和粉紅色「一句話先懂」，再往下讀；<span class="gl" data-gl="efa">藍色虛線</span>的名詞點一下會跳出小卡；英文旁的 🔊 可以聽發音（第一次按會下載發音檔）；每節最後有近五年國考題，選完才會出現解析。</div>
+<section class="sec" id="s0">
+<h2>本章地圖：脂肪的「存、運、燒、做」</h2>
+<div class="en">Big picture — 先懂這一章要說什麼</div>
+<div class="lead"><b>破題</b> 脂肪是身體最大的能量倉庫。這一章跟著脂肪走四件事：<span class="key">運（脂蛋白把油送到各處）、燒（脂解＋β-氧化，肝臟多的做成酮體）、做（吃太多醣時做脂肪酸和三酸甘油酯）、膽固醇（做細胞膜、膽酸、激素）</span>；最後看脂質怎麼當「訊號」。第 2 章的乙醯輔酶 A、NADPH、檸檬酸在這裡全部會再出現。</div>
+<figure class="pic"><svg viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,sans-serif">
+<defs><marker id="m30" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 z" fill="#374151"/></marker></defs>
+<g font-size="15" text-anchor="middle">
+<rect x="150" y="10" width="180" height="40" rx="10" fill="#fde68a" stroke="#b45309"/><text x="240" y="36" font-weight="700">三酸甘油酯（倉庫）</text>
+<rect x="10" y="120" width="140" height="44" rx="10" fill="#fee2e2" stroke="#dc2626"/><text x="80" y="140">脂肪酸</text><text x="80" y="158" font-size="13.5">（脂解 3.3）</text>
+<rect x="170" y="120" width="140" height="44" rx="10" fill="#bbf7d0" stroke="#15803d"/><text x="240" y="140">乙醯輔酶 A</text><text x="240" y="158" font-size="13.5">（交會點）</text>
+<rect x="330" y="120" width="140" height="44" rx="10" fill="#ede9fe" stroke="#7c3aed"/><text x="400" y="140">膽固醇</text><text x="400" y="158" font-size="13.5">（3.6）</text>
+<rect x="10" y="230" width="140" height="44" rx="10" fill="#dbeafe" stroke="#2563eb"/><text x="80" y="250">ATP</text><text x="80" y="268" font-size="13.5">（TCA、電子傳遞）</text>
+<rect x="170" y="230" width="140" height="44" rx="10" fill="#fef9c3" stroke="#a16207"/><text x="240" y="250">酮體</text><text x="240" y="268" font-size="13.5">（肝臟，3.4）</text>
+<rect x="330" y="230" width="140" height="44" rx="10" fill="#fce7f3" stroke="#be185d"/><text x="400" y="250">膽酸、激素</text><text x="400" y="268" font-size="13.5">維生素 D</text></g>
+<g stroke="#374151" stroke-width="2" fill="none">
+<path d="M190,52 L100,116" marker-end="url(#m30)"/><path d="M150,142 L166,142" marker-end="url(#m30)"/>
+<path d="M240,166 L240,226" marker-end="url(#m30)"/><path d="M210,166 L110,226" marker-end="url(#m30)"/>
+<path d="M312,142 L326,142" marker-end="url(#m30)"/><path d="M400,166 L400,226" marker-end="url(#m30)"/>
+<path d="M260,116 C290,80 290,70 262,54" stroke="#15803d" stroke-dasharray="6 4" marker-end="url(#m30)"/></g>
+<text x="80" y="96" font-size="13.5" fill="#991b1b">β-氧化 3.3</text>
+<text x="300" y="84" font-size="13.5" fill="#15803d">吃太多醣：合成 3.5</text>
+</svg><figcaption>脂肪酸被拆成乙醯輔酶 A 燒掉產能；肝臟的乙醯輔酶 A 太多時做成酮體；吃太多醣時乙醯輔酶 A 反過來做成脂肪酸存起來（虛線）；乙醯輔酶 A 也是膽固醇的原料。</figcaption></figure>
+<div class="path">
+<div class="step"><span class="sn">3.1</span><div><b>脂質的種類與必需脂肪酸</b><br><span class="sq">脂肪酸的命名、ω-3／ω-6、必需脂肪酸；甘油磷脂、鞘脂質、固醇。</span></div></div>
+<div class="arr">↓ 油不溶於水，吃進來怎麼消化、怎麼運送？</div>
+<div class="step"><span class="sn">3.2</span><div><b>脂質的消化吸收與脂蛋白</b><br><span class="sq">脂解酶與輔脂解酶、膽鹽微膠粒；乳糜微粒、VLDL、LDL、HDL；apo 鑰匙。</span></div></div>
+<div class="arr">↓ 需要能量時，脂肪怎麼拆、怎麼燒？</div>
+<div class="step"><span class="sn">3.3</span><div><b>脂肪的分解：脂解與 β-氧化</b><br><span class="sq">HSL 與 LPL、肉鹼穿梭、β-氧化每輪 14 ATP、奇數碳與短鏈脂肪酸。</span></div></div>
+<div class="arr">↓ 燒太多、肝臟的乙醯輔酶 A 消化不了時</div>
+<div class="step"><span class="sn">3.4</span><div><b>酮體</b><br><span class="sq">在肝臟粒線體做、肝外組織用；肝臟為什麼不能用；酮酸中毒。</span></div></div>
+<div class="arr">↓ 反過來：吃太多醣，怎麼變成脂肪？</div>
+<div class="step"><span class="sn">3.5</span><div><b>脂肪酸、三酸甘油酯與磷脂質的合成</b><br><span class="sq">檸檬酸穿梭、ACC、脂肪酸合成酶、甘油骨架、脂肪肝。</span></div></div>
+<div class="arr">↓ 乙醯輔酶 A 的另一個去處</div>
+<div class="step"><span class="sn">3.6</span><div><b>膽固醇的合成、調控與去向</b><br><span class="sq">HMG-CoA 還原酶、SREBP、statin；膽酸、固醇類激素、維生素 D。</span></div></div>
+<div class="arr">↓ 脂質也會當「訊號」</div>
+<div class="step"><span class="sn">3.7</span><div><b>脂質訊號與脂肪激素</b><br><span class="sq">IP₃ 與 DAG、類二十碳酸、瘦體素與脂聯素、TZD 與 PPAR。</span></div></div>
+</div>
+<div class="nut"><b class="t">考試怎麼考</b>：111～115 年國考這一章共 <b>42 題</b>。最常考：膽固醇（調控與衍生物，9 題）、脂肪酸與三酸甘油酯合成（8 題）、β-氧化與脂解（5 題）、酮體（5 題）。另有圖解頁可以搭配：<a href="https://2024jing.github.io/dietetics-quiz/fat-oxidation.html">脂肪酸氧化</a>、<a href="https://2024jing.github.io/dietetics-quiz/ketone.html">酮體生成</a>、<a href="https://2024jing.github.io/dietetics-quiz/lipid-synthesis.html">脂肪酸合成與膽固醇</a>。</div>
+</section>
+
+<section class="sec" id="s1">
+<h2><span class="no">3.1</span>脂質的種類與必需脂肪酸</h2>
+<div class="en">Classes of Lipids and Essential Fatty Acids</div>
+<div class="lead"><div><span class="lt">這節要說明什麼？</span>脂肪酸怎麼命名（碳數、雙鍵、ω 位置）、哪些是<b>必需脂肪酸</b>、為什麼人做不出來；<b>三酸甘油酯</b>、<b>甘油磷脂</b>、<b>鞘脂質</b>、<b>固醇</b>的結構差別。</div><div><span class="lt lt2">為什麼放第一節？</span>後面每一節都在處理這幾種分子：脂蛋白載的是 TG 和膽固醇、β-氧化拆的是脂肪酸、訊號分子來自磷脂。先認得它們長什麼樣子。</div></div>
+<div class="oneline">脂肪酸是一條碳鏈加一個羧基；三個脂肪酸掛在甘油上是三酸甘油酯，兩個脂肪酸＋磷酸＋頭基是磷脂；骨架換成鞘胺醇就是鞘脂質；膽固醇則是四個環。</div>
+<div class="think">為什麼魚油、亞麻仁油常被說「一定要從食物吃」，而飽和脂肪酸卻不用？</div>
+
+<h3 id="h11">脂肪酸的命名</h3>
+<p class="core">「18:2 ω-6」＝18 個碳、2 個雙鍵、從甲基端數過來第 6 個碳有第一個雙鍵；天然的雙鍵多是順式。</p>
+<ul class="dots">
+<li><b>飽和脂肪酸</b>：沒有雙鍵，例如棕櫚酸 16:0、硬脂酸 18:0。</li>
+<li><b>單元不飽和</b>：一個雙鍵，例如油酸 18:1 ω-9（橄欖油）。</li>
+<li><b>多元不飽和</b>：<b>亞麻油酸</b> <i class="en-term">linoleic acid</i> 18:2 ω-6、<b>α-次亞麻油酸</b> <i class="en-term">α-linolenic acid</i>（ALA）18:3 ω-3、花生四烯酸 20:4 ω-6、EPA 20:5 ω-3、DHA 22:6 ω-3。</li>
+<li>依鏈長：<b>短鏈</b>（2～6 碳，例如腸道菌發酵纖維產生的醋酸、丙酸、丁酸）、中鏈（8～12 碳）、長鏈（14 碳以上）。</li>
+<li><b>反式脂肪</b>：氫化加工產生的反式雙鍵，會升高 LDL、降低 HDL。</li>
+</ul>
+
+<h3 id="h12">必需脂肪酸：人缺哪個酵素</h3>
+<p class="core">人有 Δ9 去飽和酶，但沒有 Δ12 和 Δ15 去飽和酶，不能在甲基端附近加雙鍵，所以亞麻油酸（ω-6）和 α-次亞麻油酸（ω-3）必須從食物攝取。</p>
+<p><b class="gl" data-gl="efa">必需脂肪酸</b> <i class="en-term">essential fatty acid</i> 的關鍵在<b>去飽和酶</b> <i class="en-term">desaturase</i>：人可以在第 9 號碳之前（靠羧基端）加雙鍵，所以能把硬脂酸變成油酸；但不能在第 9 號碳之後（靠甲基端）加。</p>
+<ul class="dots">
+<li>缺 <b>Δ12 去飽和酶</b> → 不能由油酸做出亞麻油酸。</li>
+<li>缺 <b>Δ15 去飽和酶</b> → 不能由亞麻油酸做出 α-次亞麻油酸（ω-6 和 ω-3 不能互相轉換）。</li>
+<li>人可以用<b>延長酶</b> <i class="en-term">elongase</i> 和 Δ5、Δ6 去飽和酶，把亞麻油酸延長成花生四烯酸、把 ALA 變成 EPA、DHA（但效率低）。延長酶只加碳，不加雙鍵。</li>
+</ul>
+<div class="nut"><b class="t">營養連結</b>：ω-6 和 ω-3 競爭同一組延長酶和去飽和酶，所以飲食中兩者的比例會影響體內做出的花生四烯酸和 EPA、DHA 的量（3.7 的類二十碳酸）。</div>
+
+<h3 id="h13">三酸甘油酯、甘油磷脂、鞘脂質、固醇</h3>
+<p class="core">甘油骨架：三酸甘油酯（3 個脂肪酸）、甘油磷脂（2 個脂肪酸＋磷酸＋頭基）。鞘胺醇骨架：鞘脂質。四環骨架：固醇。</p>
+<div class="tblwrap stackwrap"><table class="stack"><tr class="thdr"><th>種類</th><th>骨架與組成</th><th>例子與功能</th></tr><tr><td data-label="種類"><b>三酸甘油酯</b> TG</td><td data-label="骨架與組成">甘油＋3 個脂肪酸</td><td data-label="例子與功能">儲存能量（脂肪組織）</td></tr><tr><td data-label="種類"><b>磷脂醯膽鹼</b>（卵磷脂）</td><td data-label="骨架與組成">甘油＋2 脂肪酸＋磷酸＋<b>膽鹼</b></td><td data-label="例子與功能">細胞膜、膽汁、脂蛋白外殼</td></tr><tr><td data-label="種類"><b>磷脂醯乙醇胺</b>（腦磷脂 <i class="en-term">cephalin</i>）</td><td data-label="骨架與組成">甘油＋2 脂肪酸＋磷酸＋<b>乙醇胺</b></td><td data-label="例子與功能">細胞膜；完全水解得磷酸、脂肪酸、甘油、乙醇胺</td></tr><tr><td data-label="種類">磷脂醯肌醇</td><td data-label="骨架與組成">頭基是<b>肌醇</b></td><td data-label="例子與功能">PIP₂ → IP₃、DAG（訊號，3.7）</td></tr><tr><td data-label="種類"><b>血小板活化因子</b> PAF</td><td data-label="骨架與組成">特殊甘油磷脂：sn-1 醚鍵、sn-2 乙醯基、頭基<b>膽鹼</b></td><td data-label="例子與功能">極低濃度就能活化血小板、引起發炎</td></tr><tr><td data-label="種類"><b>鞘脂質</b> <i class="en-term">sphingolipid</i></td><td data-label="骨架與組成">骨架是<b>鞘胺醇</b>（不是甘油）＋脂肪酸＝神經醯胺</td><td data-label="例子與功能">鞘磷脂（接磷酸膽鹼，神經髓鞘）、腦苷脂、神經節苷脂（接醣）</td></tr><tr><td data-label="種類"><b>膽固醇</b></td><td data-label="骨架與組成">四個環＋側鏈（27 碳）</td><td data-label="例子與功能">細胞膜、膽酸、固醇類激素、維生素 D 的原料（3.6）</td></tr></table></div>
+<div class="warn"><b class="t">易混淆</b>：卵磷脂的頭基是膽鹼、腦磷脂是乙醇胺；PAF 的頭基也是膽鹼。鞘脂質「沒有甘油」，骨架是鞘胺醇。</div>
+<div class="quiz"><h3 class="qhead">本節國考題 <span class="cnt"></span><button class="t" data-test="3.1">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="115-1-3102-35"></div><div class="q" data-id="115-1-3102-36"></div><div class="q" data-id="114-1-3102-32"></div><div class="q" data-id="113-2-3102-39"></div></div></div>
+</section>
+
+<section class="sec" id="s2">
+<h2><span class="no">3.2</span>脂質的消化吸收與脂蛋白</h2>
+<div class="en">Lipid Digestion, Absorption and Lipoproteins</div>
+<div class="lead"><div><span class="lt">這節要說明什麼？</span>油在小腸怎麼被<b>膽鹽</b>乳化、被<b>胰脂解酶</b>切開、包成<b>微膠粒</b>吸收；吸收後怎麼裝進<b>乳糜微粒</b>；肝臟做的 <b>VLDL</b> 怎麼變成 <b>LDL</b>；<b>HDL</b> 怎麼把膽固醇運回肝臟；各種 <b>apo</b> 蛋白是什麼鑰匙。</div><div><span class="lt lt2">為什麼接在 3.1 後面？</span>認得分子之後，第一個問題就是「油不溶於水，怎麼在血液裡跑」。脂蛋白也是臨床血脂報告的主角。</div></div>
+<div class="oneline">油靠膽鹽乳化、胰脂解酶切成脂肪酸和單酸甘油酯，經微膠粒吸收後，在腸細胞重新組成 TG、包成乳糜微粒進淋巴；血中的脂蛋白像小貨車，apo 是車上的鑰匙。</div>
+<div class="think">抽血報告上的「好膽固醇」HDL 和「壞膽固醇」LDL，裡面的膽固醇其實一模一樣，那好壞差在哪裡？</div>
+
+<h3 id="h21">消化與吸收</h3>
+<p class="core">膽鹽把油乳化成小油滴；胰脂解酶在輔脂解酶的幫忙下，把 TG 切成 2 個脂肪酸＋1 個 2-單酸甘油酯；它們和膽鹽組成微膠粒，送到小腸細胞吸收。</p>
+<ul class="dots">
+<li><b>舌脂解酶、胃脂解酶</b>：在口腔、胃開始少量分解（嬰兒較重要），偏好短、中鏈。</li>
+<li><b>胰脂解酶</b> <i class="en-term">pancreatic lipase</i>：主要的消化脂解酶，切 TG 第 1、3 號位置。</li>
+<li><b>輔脂解酶</b> <i class="en-term">colipase</i>：本身<b>不切任何東西</b>，是把胰脂解酶固定在膽鹽包覆的油滴表面，讓它能工作。</li>
+<li><b>膽鹽</b>：乳化，並組成<b>微膠粒</b> <i class="en-term">micelle</i> 把脂肪酸、單酸甘油酯、膽固醇、脂溶性維生素送到腸細胞表面。</li>
+<li>小腸細胞裡重新組成 TG，加上膽固醇酯、磷脂和 <b>apoB-48</b>，包成<b>乳糜微粒</b>，經淋巴進入血液。短、中鏈脂肪酸則直接經門靜脈到肝臟。</li>
+</ul>
+
+<h3 id="h22">脂蛋白：血液裡的小貨車</h3>
+<p class="core">外殼是單層磷脂、膽固醇和 apo 蛋白，裡面裝 TG 和膽固醇酯。密度越高，蛋白質比例越高、脂肪越少。</p>
+<figure class="pic"><svg viewBox="0 0 480 330" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,sans-serif">
+<defs><marker id="m32" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 z" fill="#374151"/></marker></defs>
+<g font-size="14.5" text-anchor="middle">
+<rect x="8" y="10" width="120" height="44" rx="10" fill="#fde68a" stroke="#b45309"/><text x="68" y="30">小腸</text><text x="68" y="48" font-size="13.5">（食物的油）</text>
+<rect x="352" y="10" width="120" height="44" rx="10" fill="#fde68a" stroke="#b45309"/><text x="412" y="30">肝臟</text><text x="412" y="48" font-size="13.5">（自己做的油）</text>
+<circle cx="68" cy="118" r="38" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/><text x="68" y="114" font-size="13.5">乳糜</text><text x="68" y="130" font-size="13.5">微粒</text>
+<circle cx="412" cy="118" r="30" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/><text x="412" y="123" font-size="14">VLDL</text>
+<circle cx="412" cy="218" r="22" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/><text x="412" y="223" font-size="13.5">LDL</text>
+<circle cx="240" cy="290" r="18" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="240" y="295" font-size="14">HDL</text>
+<rect x="170" y="98" width="140" height="42" rx="10" fill="#e0e7ff" stroke="#4338ca"/><text x="240" y="116" font-size="13.5">肌肉、脂肪組織</text><text x="240" y="133" font-size="14">LPL 拿走 TG</text>
+<rect x="170" y="198" width="140" height="42" rx="10" fill="#f3f4f6" stroke="#6b7280"/><text x="240" y="216" font-size="13.5">周邊細胞</text><text x="240" y="233" font-size="14">LDL 受體收膽固醇</text></g>
+<g stroke="#374151" stroke-width="2" fill="none">
+<path d="M68,56 L68,76" marker-end="url(#m32)"/><path d="M412,56 L412,84" marker-end="url(#m32)"/>
+<path d="M106,118 L166,118" marker-end="url(#m32)"/><path d="M380,118 L314,118" marker-end="url(#m32)"/>
+<path d="M412,150 L412,192" marker-end="url(#m32)"/><path d="M388,218 L314,218" marker-end="url(#m32)"/>
+<path d="M68,158 C68,250 300,20 350,36" stroke="#9ca3af" stroke-dasharray="5 4" marker-end="url(#m32)"/>
+<path d="M240,242 L240,268" marker-end="url(#m32)"/><path d="M258,290 C360,290 440,200 440,62" stroke="#16a34a" marker-end="url(#m32)"/></g>
+<g font-size="14"><text x="474" y="176" text-anchor="end">IDL → LDL</text><text x="10" y="186" fill="#6b7280">殘體回肝（apoE）</text><text x="268" y="282" fill="#15803d">逆向運送：膽固醇回肝</text></g>
+</svg><figcaption>乳糜微粒、VLDL 把 TG 送去肌肉和脂肪（LPL 在微血管壁把 TG 拆下來）；VLDL 變瘦成 LDL，把膽固醇送到周邊；HDL 把周邊多的膽固醇收回肝臟。</figcaption></figure>
+<div class="tblwrap stackwrap"><table class="stack"><tr class="thdr"><th>脂蛋白</th><th>誰做的</th><th>主要載什麼</th><th>主要 apo</th></tr><tr><td data-label="脂蛋白"><b>乳糜微粒</b></td><td data-label="誰做的">小腸</td><td data-label="主要載什麼">食物的 TG（最多）</td><td data-label="主要 apo">B-48、C-II、E</td></tr><tr><td data-label="脂蛋白"><b>VLDL</b></td><td data-label="誰做的">肝臟</td><td data-label="主要載什麼">肝臟做的 TG</td><td data-label="主要 apo">B-100、C-II、E</td></tr><tr><td data-label="脂蛋白"><b>LDL</b></td><td data-label="誰做的">VLDL 變來</td><td data-label="主要載什麼">膽固醇 → 周邊組織</td><td data-label="主要 apo">B-100</td></tr><tr><td data-label="脂蛋白"><b class="gl" data-gl="hdl">HDL</b></td><td data-label="誰做的">肝臟、小腸</td><td data-label="主要載什麼">周邊多的膽固醇 → 肝臟</td><td data-label="主要 apo">A-I</td></tr></table></div>
+
+<h3 id="h23">apo 蛋白：車上的鑰匙</h3>
+<p class="core">apoC-II 活化 LPL；apoB-100 讓 LDL 受體認得；apoA-I 活化 LCAT；apoE 讓殘體回肝；apoB-48 是乳糜微粒的骨架。</p>
+<div class="tblwrap stackwrap"><table class="stack"><tr class="thdr"><th>apo</th><th>在哪</th><th>鑰匙開什麼</th></tr><tr><td data-label="apo"><b class="gl" data-gl="apoc2">apoC-II</b></td><td data-label="在哪">乳糜微粒、VLDL（從 HDL 借來）</td><td data-label="鑰匙開什麼">活化<b>脂蛋白脂解酶 LPL</b>，把 TG 拆成脂肪酸</td></tr><tr><td data-label="apo"><b>apoB-100</b></td><td data-label="在哪">VLDL、LDL</td><td data-label="鑰匙開什麼">被 <b>LDL 受體</b>辨認；突變 → LDL 收不進細胞 → 家族性高膽固醇血症</td></tr><tr><td data-label="apo">apoB-48</td><td data-label="在哪">乳糜微粒</td><td data-label="鑰匙開什麼">組裝骨架（小腸）</td></tr><tr><td data-label="apo"><b>apoA-I</b></td><td data-label="在哪">HDL</td><td data-label="鑰匙開什麼">活化 <b>LCAT</b>，把膽固醇酯化裝進 HDL</td></tr><tr><td data-label="apo"><b>apoE</b></td><td data-label="在哪">殘體、HDL</td><td data-label="鑰匙開什麼">讓乳糜微粒殘體、IDL 回肝臟被吸收</td></tr></table></div>
+<ul class="dots">
+<li><b>逆向膽固醇運送</b> <i class="en-term">reverse cholesterol transport</i>：HDL 從周邊細胞接收膽固醇，經 LCAT 酯化，最後送回肝臟做成膽酸排出。所以 HDL 是「好」的。</li>
+<li>脂蛋白外殼是<b>單層</b>磷脂（細胞膜才是雙層）。</li>
+</ul>
+<div class="quiz"><h3 class="qhead">本節國考題 <span class="cnt"></span><button class="t" data-test="3.2">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="115-2-3102-31"></div><div class="q" data-id="113-2-3102-40"></div><div class="q" data-id="113-1-3102-41"></div><div class="q" data-id="112-2-3102-35"></div><div class="q" data-id="111-2-3102-33"></div><div class="q" data-id="111-1-3102-27"></div></div></div>
+</section>
+<section class="sec" id="s3">
+<h2><span class="no">3.3</span>脂肪的分解：脂解與 β-氧化</h2>
+<div class="en">Lipolysis and Fatty Acid β-Oxidation</div>
+<div class="lead"><div><span class="lt">這節要說明什麼？</span>脂肪細胞怎麼把三酸甘油酯拆開（<b>ATGL、HSL、MGL</b>）、受哪些激素控制；脂肪酸怎麼<b>活化</b>、靠<b>肉鹼</b>進粒線體；<b>β-氧化</b>每一輪做什麼、算多少 ATP；奇數碳和短鏈脂肪酸的特別之處。</div><div><span class="lt lt2">為什麼接在 3.2 後面？</span>3.2 是把油送到組織；這節是組織要用的時候怎麼「燒」。它也是 3.4 酮體的上游。</div></div>
+<div class="oneline">餓的時候 HSL 把脂肪拆成脂肪酸和甘油；脂肪酸在細胞質活化成醯基輔酶 A，靠肉鹼穿梭進粒線體，每一輪 β-氧化切下 2 個碳（乙醯輔酶 A），並產生 1 FADH₂、1 NADH。</div>
+<div class="think">LPL 和 HSL 都是「脂解酶」，一個在吃飽後忙、一個在餓的時候忙，為什麼？</div>
+
+<h3 id="h31">脂解：脂肪細胞裡拆庫存</h3>
+<p class="core">ATGL 切第一個、HSL 切第二個、單酸甘油酯脂解酶切最後一個。腎上腺素、升糖素經 cAMP 活化 HSL；胰島素抑制 HSL。</p>
+<ul class="dots">
+<li><b class="gl" data-gl="hsl">激素敏感性脂解酶 HSL</b> <i class="en-term">hormone-sensitive lipase</i>：被 PKA 磷酸化而活化（腎上腺素、升糖素、ACTH、生長激素、皮質醇促進）；<b>胰島素</b>讓它去磷酸化而失活。</li>
+<li>放出的<b>脂肪酸</b>和白蛋白結合，送到肌肉、肝臟；<b>甘油</b>送到肝臟做糖質新生（脂肪組織沒有甘油激酶，不能自己用）。</li>
+</ul>
+<div class="warn"><b class="t">易混淆：LPL vs HSL</b>　<b>LPL</b>（脂蛋白脂解酶）在<b>微血管內皮</b>，拆的是血液裡乳糜微粒、VLDL 上的 TG，吃飽後（胰島素）活性高，需要 apoC-II。<b>HSL</b> 在<b>脂肪細胞裡面</b>，拆的是庫存的 TG，餓的時候活性高。「脂肪細胞內三酸甘油酯的分解」不需要 LPL。</div>
+
+<h3 id="h32">活化與肉鹼穿梭</h3>
+<p class="core">脂肪酸先在細胞質變成脂醯輔酶 A（花 ATP，等於 2 個高能鍵）；長鏈要靠肉鹼穿梭進粒線體基質，CPT-I 是限速點，被 malonyl-CoA 抑制。</p>
+<figure class="pic"><svg viewBox="0 0 480 230" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,sans-serif">
+<defs><marker id="m33" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 z" fill="#374151"/></marker></defs>
+<rect x="0" y="90" width="480" height="50" fill="#fde68a" opacity=".5"/><text x="474" y="84" font-size="14" text-anchor="end" fill="#92400e">粒線體膜</text>
+<text x="10" y="22" font-size="14" fill="#374151">細胞質</text><text x="10" y="222" font-size="14" fill="#1d4ed8">粒線體基質</text>
+<g font-size="14" text-anchor="middle">
+<rect x="10" y="34" width="110" height="36" rx="9" fill="#fff"/><text x="65" y="57">脂肪酸</text>
+<rect x="150" y="34" width="130" height="36" rx="9" fill="#fee2e2" stroke="#dc2626"/><text x="215" y="57">脂醯輔酶 A</text>
+<rect x="310" y="34" width="120" height="36" rx="9" fill="#fff" stroke="#6b7280"/><text x="370" y="57">脂醯肉鹼</text>
+<rect x="310" y="160" width="120" height="36" rx="9" fill="#fff" stroke="#6b7280"/><text x="370" y="183">脂醯肉鹼</text>
+<rect x="150" y="160" width="130" height="36" rx="9" fill="#fee2e2" stroke="#dc2626"/><text x="215" y="183">脂醯輔酶 A</text></g>
+<g stroke="#374151" stroke-width="2"><path d="M122,52 L146,52" marker-end="url(#m33)"/><path d="M282,52 L306,52" marker-end="url(#m33)"/><path d="M370,72 L370,156" marker-end="url(#m33)"/><path d="M308,178 L284,178" marker-end="url(#m33)"/><path d="M150,178 L110,178" marker-end="url(#m33)"/></g>
+<g font-size="13.5"><text x="134" y="88" text-anchor="middle">合成酶＋ATP</text><text x="294" y="28" text-anchor="middle" fill="#b91c1c">CPT-I</text><text x="380" y="120">轉位酶</text><text x="296" y="214" text-anchor="middle">CPT-II</text><text x="20" y="168">β-氧化 →</text></g>
+<text x="240" y="110" font-size="13.5" text-anchor="middle" fill="#b91c1c">malonyl-CoA 抑制 CPT-I</text>
+</svg><figcaption>長鏈脂肪酸要換成「脂醯肉鹼」才過得了粒線體內膜；短、中鏈脂肪酸可以直接進去，不需要肉鹼。</figcaption></figure>
+<ul class="dots">
+<li><b>活化</b>：脂醯輔酶 A 合成酶 <i class="en-term">fatty acyl-CoA synthetase</i>（細胞質，粒線體外膜）把脂肪酸接上 CoA，消耗 1 個 ATP（變成 AMP，等於花 2 個高能鍵）。這是提高能量的「活化」，不是降低。</li>
+<li><b class="gl" data-gl="carnitine">肉鹼穿梭</b> <i class="en-term">carnitine shuttle</i>：CPT-I（肉鹼醯基轉移酶 I）在外膜換上肉鹼 → 轉位酶送進去 → CPT-II 在內膜內側換回 CoA，進入<b>基質</b>。</li>
+<li>CPT-I 被 <b>malonyl-CoA</b>（脂肪酸合成的第一個產物）抑制：正在合成脂肪時，就不會同時把脂肪酸送去燒。</li>
+<li><b>短鏈脂肪酸</b>（SCFA）：水溶性高，<b>不需要肉鹼</b>就能進粒線體；丁酸是大腸細胞的主要燃料，丙酸可在肝臟做糖質新生。</li>
+</ul>
+
+<h3 id="h33">β-氧化：每一輪切兩個碳</h3>
+<p class="core">四步：氧化（FAD）→ 加水 → 氧化（NAD⁺）→ 硫解，放出 1 個乙醯輔酶 A，鏈短 2 個碳。每輪約 14 ATP（含乙醯輔酶 A 進 TCA）。</p>
+<figure class="pic"><svg viewBox="0 0 480 240" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,sans-serif">
+<defs><marker id="m34" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="5.5" refY="9" orient="auto"><path d="M0,0 L11,0 L5.5,11 z" fill="#374151"/></marker></defs>
+<g font-size="14.5" text-anchor="middle"><text x="150" y="24" font-weight="700">脂醯輔酶 A（n 碳）</text><text x="150" y="76">反式烯醯輔酶 A</text><text x="150" y="128">β-羥醯輔酶 A</text><text x="150" y="180">β-酮醯輔酶 A</text><text x="150" y="232" font-weight="700">脂醯輔酶 A（n－2 碳）</text></g>
+<g stroke="#374151" stroke-width="2"><path d="M150,30 L150,58" marker-end="url(#m34)"/><path d="M150,82 L150,110" marker-end="url(#m34)"/><path d="M150,134 L150,162" marker-end="url(#m34)"/><path d="M150,186 L150,214" marker-end="url(#m34)"/></g>
+<g font-size="13.5"><text x="162" y="48" fill="#c2410c">① 醯基輔酶 A 去氫酶 → FADH₂</text><text x="162" y="100" fill="#374151">② 加水</text><text x="162" y="152" fill="#1d4ed8">③ 去氫 → NADH</text><text x="162" y="204" fill="#15803d">④ 硫解酶（＋CoA）→ 乙醯輔酶 A</text></g>
+<rect x="330" y="96" width="140" height="66" rx="10" fill="#dcfce7" stroke="#16a34a"/><text x="400" y="118" font-size="13.5" text-anchor="middle">每輪</text><text x="400" y="136" font-size="13.5" text-anchor="middle">1.5＋2.5＋10</text><text x="400" y="154" font-size="13.5" text-anchor="middle" font-weight="700">＝14 ATP</text>
+</svg><figcaption>從羧基端開始，每輪在 β 碳（第 3 號碳）氧化，所以叫 β-氧化。棕櫚酸（16 碳）要走 7 輪，產生 8 個乙醯輔酶 A。</figcaption></figure>
+<ul class="dots">
+<li><b class="gl" data-gl="betaox">β-氧化</b>在<b>粒線體基質</b>進行；極長鏈脂肪酸先在<b>過氧化體</b>切短。</li>
+<li>每輪：1 FADH₂（1.5 ATP）＋1 NADH（2.5 ATP）＋1 乙醯輔酶 A（進檸檬酸循環約 10 ATP）＝<b>14 ATP</b>。</li>
+<li><b>棕櫚酸 16:0</b>：7 輪 → 7 FADH₂、7 NADH、8 乙醯輔酶 A → 10.5＋17.5＋80＝108，扣掉活化的 2 → 約 <b>106 ATP</b>。</li>
+<li><b>奇數碳脂肪酸</b>：最後剩下 3 碳的<b>丙醯輔酶 A</b> →（丙醯輔酶 A 羧化酶，<b>生物素</b>）甲基丙二醯輔酶 A →（變位酶，<b>B12</b>）琥珀醯輔酶 A，可進入檸檬酸循環、做糖質新生。</li>
+<li><b>不飽和脂肪酸</b>：需要額外的異構酶和還原酶處理雙鍵，產生的 FADH₂ 較少。</li>
+</ul>
+<div class="nut"><b class="t">圖解頁</b>：<a href="https://2024jing.github.io/dietetics-quiz/fat-oxidation.html">脂肪酸氧化（圖解）</a>有更細的逐站圖。</div>
+<div class="quiz"><h3 class="qhead">本節國考題 <span class="cnt"></span><button class="t" data-test="3.3">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="114-2-3102-31"></div><div class="q" data-id="114-1-3102-33"></div><div class="q" data-id="113-1-3102-39"></div><div class="q" data-id="112-1-3102-24"></div><div class="q" data-id="112-1-3102-32"></div></div></div>
+</section>
+
+<section class="sec" id="s4">
+<h2><span class="no">3.4</span>酮體</h2>
+<div class="en">Ketone Bodies</div>
+<div class="lead"><div><span class="lt">這節要說明什麼？</span>什麼情況下肝臟會做<b>酮體</b>、在哪裡做、怎麼做；肝外組織怎麼用、<b>肝臟為什麼不能用</b>；酮體太多造成的<b>酮酸中毒</b>。</div><div><span class="lt lt2">為什麼接在 β-氧化後面？</span>酮體就是「β-氧化做出來的乙醯輔酶 A，肝臟用不完」時的出路；也是長期飢餓時大腦的燃料（第 2 章 2.8）。</div></div>
+<div class="oneline">肝臟粒線體把多的乙醯輔酶 A 經 HMG-CoA 做成乙醯乙酸、β-羥丁酸（和丙酮），送給大腦、心臟、肌肉當燃料；肝臟自己缺轉移酶，不能用酮體。</div>
+<div class="think">糖尿病酮酸中毒的病人，呼吸會有一種水果味，那是什麼？為什麼血糖很高，身體卻在大量做酮體？</div>
+
+<h3 id="h41">什麼時候做、在哪裡做</h3>
+<p class="core">胰島素低、升糖素高（長期飢餓、極低醣飲食、未控制的第 1 型糖尿病）→ 脂肪大量分解 → 肝臟乙醯輔酶 A 太多，草醯乙酸又被拿去做糖質新生 → 乙醯輔酶 A 轉去做酮體。</p>
+<figure class="pic"><svg viewBox="0 0 480 270" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,sans-serif">
+<defs><marker id="m35" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="5.5" refY="9" orient="auto"><path d="M0,0 L11,0 L5.5,11 z" fill="#374151"/></marker></defs>
+<rect x="4" y="4" width="290" height="262" rx="12" fill="#fef9c3" stroke="#ca8a04"/><text x="14" y="24" font-size="14" fill="#854d0e" font-weight="700">肝臟粒線體</text>
+<g font-size="14.5" text-anchor="middle"><text x="140" y="50">2 乙醯輔酶 A</text><text x="140" y="100">乙醯乙醯輔酶 A</text><text x="140" y="150">HMG-CoA</text><text x="140" y="200" font-weight="700">乙醯乙酸</text><text x="70" y="252">β-羥丁酸</text><text x="220" y="252">丙酮（呼出）</text></g>
+<g stroke="#374151" stroke-width="2"><path d="M140,56 L140,82" marker-end="url(#m35)"/><path d="M140,106 L140,132" marker-end="url(#m35)"/><path d="M140,156 L140,182" marker-end="url(#m35)"/><path d="M120,206 L80,234" marker-end="url(#m35)"/><path d="M160,206 L205,234" marker-end="url(#m35)"/></g>
+<g font-size="14"><text x="148" y="74" fill="#6b7280">硫解酶</text><text x="148" y="124" fill="#6b7280">HMG-CoA 合成酶</text><text x="148" y="174" fill="#b91c1c">HMG-CoA 裂解酶</text></g>
+<rect x="310" y="80" width="164" height="150" rx="12" fill="#e0e7ff" stroke="#4338ca"/><text x="392" y="102" font-size="14" text-anchor="middle" fill="#3730a3" font-weight="700">肝外組織</text>
+<g font-size="13.5" text-anchor="middle"><text x="392" y="128">β-羥丁酸 → 乙醯乙酸</text><text x="392" y="154">＋琥珀醯輔酶 A</text><text x="392" y="174" fill="#b91c1c">（轉移酶，肝臟沒有）</text><text x="392" y="200">→ 2 乙醯輔酶 A</text><text x="392" y="220">→ TCA 產能</text></g>
+<path d="M260,220 L306,180" stroke="#374151" stroke-width="2" marker-end="url(#m35)"/>
+</svg><figcaption>同一個 HMG-CoA：在粒線體由裂解酶做成酮體；在細胞質由還原酶做成膽固醇（3.6）。</figcaption></figure>
+<ul class="dots">
+<li><b>地點</b>：<b>肝臟粒線體</b>。原料乙醯輔酶 A 主要來自脂肪酸 β-氧化，也來自<b>生酮胺基酸</b>（白胺酸、離胺酸，第 4 章）。</li>
+<li><b class="gl" data-gl="ketone">酮體</b> <i class="en-term">ketone bodies</i>：<b>乙醯乙酸</b>、<b>β-羥丁酸</b>、<b>丙酮</b>。血中最多的是 <b>β-羥丁酸</b>；丙酮由肺呼出（水果味）。HMB（β-羥-β-甲基丁酸）不是酮體。</li>
+<li><b>使用</b>：大腦（長期飢餓時）、心肌、骨骼肌、腎臟。β-羥丁酸先氧化回乙醯乙酸，再由 <b>β-酮醯基輔酶 A 轉移酶</b>（琥珀醯輔酶 A：乙醯乙酸 CoA 轉移酶）接上 CoA，最後切成 2 個乙醯輔酶 A。</li>
+<li><b>肝臟缺 β-酮醯基輔酶 A 轉移酶</b>，所以自己做的酮體自己不能用，全部送出去。</li>
+<li>紅血球沒有粒線體，不能用酮體。</li>
+</ul>
+
+<h3 id="h42">酮酸中毒</h3>
+<p class="core">酮體是酸，大量累積會讓血液變酸；第 1 型糖尿病缺胰島素時最危險。</p>
+<ul class="dots">
+<li><b>糖尿病酮酸中毒</b>：胰島素極低 → 脂肪大量分解、酮體大量產生；同時血糖很高造成<b>滲透性利尿</b>、脫水；呼吸變深變快（排 CO₂ 代償）。</li>
+<li>長期飢餓、生酮飲食的酮體濃度通常較低（營養性酮症），但仍需注意。</li>
+</ul>
+<div class="nut"><b class="t">圖解頁</b>：<a href="https://2024jing.github.io/dietetics-quiz/ketone.html">酮體生成（圖解）</a>。</div>
+<div class="quiz"><h3 class="qhead">本節國考題 <span class="cnt"></span><button class="t" data-test="3.4">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="114-2-3102-32"></div><div class="q" data-id="113-2-3102-38"></div><div class="q" data-id="112-2-3102-12"></div><div class="q" data-id="112-2-3102-33"></div><div class="q" data-id="111-1-3102-28"></div></div></div>
+</section>
+<section class="sec" id="s5">
+<h2><span class="no">3.5</span>脂肪酸、三酸甘油酯與磷脂質的合成</h2>
+<div class="en">Synthesis of Fatty Acids, Triacylglycerols and Phospholipids</div>
+<div class="lead"><div><span class="lt">這節要說明什麼？</span>吃太多醣時，乙醯輔酶 A 怎麼從粒線體出來（<b>檸檬酸穿梭</b>）、由 <b>ACC</b> 和<b>脂肪酸合成酶</b>接成棕櫚酸；脂肪酸怎麼掛到<b>甘油-3-磷酸</b>上變成三酸甘油酯和磷脂質；脂肪肝怎麼來。</div><div><span class="lt lt2">為什麼接在這裡？</span>3.3 是「燒」，這節是反方向的「做」。兩者用不同地點、不同輔酶，國考最愛考它們的對照。</div></div>
+<div class="oneline">脂肪酸合成在細胞質：檸檬酸把乙醯輔酶 A 帶出粒線體，ACC（需生物素）做出 malonyl-CoA，脂肪酸合成酶每次加 2 碳、用 NADPH，做到 16 碳的棕櫚酸；再接到甘油-3-磷酸上成為三酸甘油酯。</div>
+<div class="think">吃太多白飯和含糖飲料，明明沒有吃油，為什麼也會胖、還會脂肪肝？</div>
+
+<h3 id="h51">原料：檸檬酸穿梭與 NADPH</h3>
+<p class="core">乙醯輔酶 A 在粒線體，不能直接出來；先和草醯乙酸做成檸檬酸送出，在細胞質由檸檬酸裂解酶切回乙醯輔酶 A。NADPH 來自五碳醣路徑和蘋果酸酶。</p>
+<figure class="pic"><svg viewBox="0 0 480 230" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,sans-serif">
+<defs><marker id="m36" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 z" fill="#374151"/></marker></defs>
+<rect x="4" y="120" width="472" height="104" rx="12" fill="#dbeafe" opacity=".6"/><text x="14" y="216" font-size="14" fill="#1d4ed8">粒線體</text><text x="14" y="22" font-size="14">細胞質</text>
+<g font-size="14.5" text-anchor="middle">
+<text x="100" y="170">乙醯輔酶 A＋草醯乙酸</text><text x="340" y="170" font-weight="700">檸檬酸</text>
+<text x="340" y="60" font-weight="700">檸檬酸</text><text x="150" y="60">乙醯輔酶 A</text><text x="150" y="104" font-size="14">→ malonyl-CoA → 脂肪酸</text></g>
+<g stroke="#374151" stroke-width="2"><path d="M196,166 L306,166" marker-end="url(#m36)"/><path d="M340,150 L340,72" marker-end="url(#m36)"/><path d="M304,56 L210,56" marker-end="url(#m36)"/><path d="M150,66 L150,84" marker-end="url(#m36)"/></g>
+<g font-size="13.5"><text x="250" y="190" text-anchor="middle" fill="#6b7280">檸檬酸合成酶</text><text x="348" y="112">運出</text><text x="258" y="44" text-anchor="middle" fill="#b91c1c">檸檬酸裂解酶（耗 ATP）</text></g>
+</svg><figcaption>同一個檸檬酸，在細胞質還會異位活化 ACC——「原料多了，就開工」。</figcaption></figure>
+
+<h3 id="h52">ACC 與脂肪酸合成酶</h3>
+<p class="core">ACC 是限速酶：乙醯輔酶 A＋CO₂ → malonyl-CoA（需生物素、ATP）。脂肪酸合成酶每輪接上 2 碳、用 2 NADPH，7 輪做出棕櫚酸（16:0）。</p>
+<ul class="dots">
+<li><b class="gl" data-gl="acc">乙醯輔酶 A 羧化酶 ACC</b> <i class="en-term">acetyl CoA carboxylase</i>：輔酶<b>生物素</b>；<b>檸檬酸活化</b>、長鏈脂醯輔酶 A 抑制；<b>胰島素</b>（去磷酸化）活化，升糖素、腎上腺素、AMPK（磷酸化）抑制。</li>
+<li><b>脂肪酸合成酶</b> <i class="en-term">fatty acid synthase</i>：多功能酵素，中間物掛在 <b>ACP</b>（醯基載體蛋白，活性部位來自泛酸）上。每輪：縮合（放出 CO₂）→ 還原（NADPH）→ 脫水 → 還原（NADPH）。</li>
+<li>產物：<b>棕櫚酸 16:0</b>。之後在內質網用<b>延長酶</b>加長、用 Δ9 去飽和酶加雙鍵。</li>
+<li>做 1 個棕櫚酸：8 乙醯輔酶 A、7 ATP、<b>14 NADPH</b>。</li>
+</ul>
+<div class="tblwrap stackwrap"><table class="stack"><tr class="thdr"><th></th><th>脂肪酸合成</th><th>β-氧化</th></tr><tr><td data-label="">地點</td><td data-label="脂肪酸合成">細胞質</td><td data-label="β-氧化">粒線體基質</td></tr><tr><td data-label="">輔酶</td><td data-label="脂肪酸合成"><b>NADPH</b>（被氧化）</td><td data-label="β-氧化">FAD、NAD⁺（被還原）</td></tr><tr><td data-label="">載體</td><td data-label="脂肪酸合成">ACP</td><td data-label="β-氧化">輔酶 A；進入要靠肉鹼</td></tr><tr><td data-label="">每次</td><td data-label="脂肪酸合成">加 2 碳（來自 malonyl-CoA）</td><td data-label="β-氧化">切 2 碳（乙醯輔酶 A）</td></tr><tr><td data-label="">開關</td><td data-label="脂肪酸合成">胰島素、檸檬酸</td><td data-label="β-氧化">升糖素；malonyl-CoA 抑制 CPT-I</td></tr></table></div>
+<div class="warn"><b class="t">易混淆</b>：脂肪酸合成「不用 NADH」，用 NADPH；β-氧化產生的才是 NADH 和 FADH₂。</div>
+
+<h3 id="h53">三酸甘油酯與磷脂質的合成</h3>
+<p class="core">甘油-3-磷酸＋2 個脂醯輔酶 A → 磷脂酸；去掉磷酸 → 雙酸甘油酯；再接第 3 個脂肪酸 → 三酸甘油酯。磷脂質由磷脂酸或雙酸甘油酯接上頭基。</p>
+<ul class="dots">
+<li><b>甘油-3-磷酸的兩個來源</b>：①糖解的 <b>DHAP</b> 經甘油-3-磷酸去氫酶還原（用 <b>NADH</b>）——肝臟和脂肪組織都可以；②<b>甘油</b>經<b>甘油激酶</b>磷酸化（用 <b>ATP</b>）——只有肝臟、腎臟有，<b>脂肪組織沒有甘油激酶</b>。所以甘油骨架主要來自葡萄糖，不是只來自胺基酸。</li>
+<li>順序：甘油-3-磷酸第 1、2 號碳先接脂肪酸 → <b>磷脂酸</b> → 去磷酸 → <b>雙酸甘油酯</b> → 第 <b>3</b> 號碳接最後一個脂肪酸。</li>
+<li><b>甘油新生</b> <i class="en-term">glyceroneogenesis</i>：用丙酮酸等經 PEPCK 做 DHAP → 甘油-3-磷酸。空腹時脂肪組織靠它把部分脂肪酸重新掛回去，減少血中游離脂肪酸。糖皮質素讓肝臟的甘油新生增加、脂肪組織的減少——兩邊方向不同。</li>
+<li><b>磷脂質</b>：雙酸甘油酯接上 CDP-膽鹼（或 CDP-乙醇胺）→ 磷脂醯膽鹼（或乙醇胺）；磷脂醯乙醇胺也可以經 SAM 給 3 個甲基變成磷脂醯膽鹼（肝臟）。</li>
+</ul>
+<div class="nut"><b class="t">營養連結：非酒精性脂肪肝</b>　長期吃太多葡萄糖、尤其<b>果糖</b>（繞過 PFK-1，第 2 章 2.2），肝臟大量做脂肪酸，<b>三酸甘油酯</b>堆在肝細胞裡；肝臟做 VLDL 送出的速度跟不上，就形成脂肪肝。</div>
+<div class="nut"><b class="t">圖解頁</b>：<a href="https://2024jing.github.io/dietetics-quiz/lipid-synthesis.html">脂肪酸合成與膽固醇（圖解）</a>。</div>
+<div class="quiz"><h3 class="qhead">本節國考題 <span class="cnt"></span><button class="t" data-test="3.5">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="115-2-3102-35"></div><div class="q" data-id="115-1-3102-34"></div><div class="q" data-id="114-2-3102-35"></div><div class="q" data-id="113-2-3102-37"></div><div class="q" data-id="113-1-3102-27"></div><div class="q" data-id="112-2-3102-34"></div><div class="q" data-id="112-1-3102-25"></div><div class="q" data-id="111-1-3102-24"></div></div></div>
+</section>
+
+<section class="sec" id="s6">
+<h2><span class="no">3.6</span>膽固醇的合成、調控與去向</h2>
+<div class="en">Cholesterol: Synthesis, Regulation and Fates</div>
+<div class="lead"><div><span class="lt">這節要說明什麼？</span>膽固醇怎麼從乙醯輔酶 A 做出來、限速酶 <b>HMG-CoA 還原酶</b>受哪些調控（<b>SREBP</b>、激素、statin）；膽固醇變成哪些東西（<b>膽酸、固醇類激素、維生素 D</b>），以及哪些<b>不是</b>膽固醇做的。</div><div><span class="lt lt2">為什麼接在合成後面？</span>膽固醇和脂肪酸、酮體都從乙醯輔酶 A 出發；這節把「HMG-CoA 的兩條路」講清楚。它也是近五年考最多的脂質主題。</div></div>
+<div class="oneline">膽固醇在細胞質和內質網由乙醯輔酶 A 經 HMG-CoA 做成；HMG-CoA 還原酶是限速酶：膽固醇多時 SREBP 不進細胞核、還原酶減少；胰島素活化、升糖素抑制。膽固醇再變成膽酸、固醇類激素和維生素 D。</div>
+<div class="think">吃很多蛋黃，血膽固醇不一定大幅上升；但吃降膽固醇藥 statin 效果卻很明顯，為什麼？</div>
+
+<h3 id="h61">合成：HMG-CoA 的兩條路</h3>
+<p class="core">3 個乙醯輔酶 A → HMG-CoA →（HMG-CoA 還原酶，用 2 NADPH）甲羥戊酸 → 異戊二烯單位 → 鯊烯 → 羊毛固醇 → 膽固醇。</p>
+<figure class="pic"><svg viewBox="0 0 480 250" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,sans-serif">
+<defs><marker id="m37" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 z" fill="#374151"/></marker></defs>
+<g font-size="14.5" text-anchor="middle">
+<rect x="160" y="8" width="160" height="34" rx="9" fill="#bbf7d0" stroke="#15803d"/><text x="240" y="30">乙醯輔酶 A</text>
+<rect x="170" y="70" width="140" height="34" rx="9" fill="#fde68a" stroke="#b45309"/><text x="240" y="92" font-weight="700">HMG-CoA</text>
+<rect x="8" y="140" width="190" height="44" rx="10" fill="#fef9c3" stroke="#ca8a04"/><text x="103" y="158">粒線體：裂解酶</text><text x="103" y="176" font-size="13.5">→ 酮體（3.4）</text>
+<rect x="282" y="140" width="190" height="44" rx="10" fill="#ede9fe" stroke="#7c3aed"/><text x="377" y="158">細胞質：還原酶</text><text x="377" y="176" font-size="13.5">→ 甲羥戊酸 → 膽固醇</text>
+<rect x="282" y="206" width="190" height="38" rx="10" fill="#fff" stroke="#9ca3af"/><text x="377" y="230" font-size="13.5">也做：輔酶 Q、多萜醇</text></g>
+<g stroke="#374151" stroke-width="2"><path d="M240,44 L240,66" marker-end="url(#m37)"/><path d="M210,106 L130,136" marker-end="url(#m37)"/><path d="M270,106 L350,136" marker-end="url(#m37)"/><path d="M377,186 L377,202" marker-end="url(#m37)"/></g>
+<text x="440" y="124" font-size="13.5" fill="#b91c1c" text-anchor="end">限速：statin 抑制</text>
+</svg><figcaption>都在肝臟：酮體在粒線體、膽固醇在細胞質（和內質網）。白胺酸分解也會產生 HMG-CoA。</figcaption></figure>
+
+<h3 id="h62">HMG-CoA 還原酶的調控</h3>
+<p class="core">①基因：膽固醇少 → SREBP 進細胞核 → 還原酶和 LDL 受體都增加。②磷酸化：胰島素去磷酸化活化；升糖素、AMPK 磷酸化抑制。③膽固醇、氧化固醇促進它被分解。④statin 競爭型抑制。</p>
+<ul class="dots">
+<li><b class="gl" data-gl="srebp">SREBP</b> <i class="en-term">sterol regulatory element-binding protein</i>：平常卡在內質網；細胞膽固醇<b>低</b>時被送到高基氏體切開，進入細胞核打開 HMG-CoA 還原酶、LDL 受體的基因。膽固醇高時相反。</li>
+<li>細胞膽固醇太多時：還原酶減少、<b>LDL 受體減少</b>（少收）、<b>ACAT</b> 把多的膽固醇酯化存起來（細胞內用 ACAT；LCAT 在血液 HDL 上）。</li>
+<li><b>LXR</b>（肝 X 受體）：被氧化固醇活化，促進膽固醇「排出」（ABCA1、膽酸合成），不是活化還原酶。</li>
+<li><b>Statin</b>：HMG-CoA 還原酶的<b>競爭型抑制劑</b>；肝細胞膽固醇變少 → SREBP 增加 LDL 受體 → 血中 LDL 下降。</li>
+</ul>
+
+<h3 id="h63">膽固醇的去向</h3>
+<p class="core">肝臟做成膽酸（唯一主要的排除途徑）；腎上腺、性腺做成固醇類激素（第一步：孕烯醇酮）；皮膚經紫外線做成維生素 D3；細胞膜和脂蛋白也需要它。</p>
+<div class="tblwrap stackwrap"><table class="stack"><tr class="thdr"><th>產物</th><th>在哪做</th><th>重點</th></tr><tr><td data-label="產物"><b>膽酸</b>（膽鹽）</td><td data-label="在哪做">肝臟</td><td data-label="重點">限速酶 7α-羥化酶；經腸肝循環回收；膳食纖維可增加膽酸排出、降膽固醇</td></tr><tr><td data-label="產物"><b>固醇類激素</b></td><td data-label="在哪做">腎上腺、性腺、胎盤</td><td data-label="重點">膽固醇 → <b>孕烯醇酮</b>（肝臟不做）→ 黃體素 → 皮質醇、醛固酮、睪固酮、雌激素；由<b>酵素轉換</b>產生，不是直接由基因表現出來的蛋白質</td></tr><tr><td data-label="產物"><b>維生素 D3</b>（膽鈣化醇）</td><td data-label="在哪做">皮膚</td><td data-label="重點">7-去氫膽固醇經紫外線 → 肝、腎羥化活化</td></tr><tr><td data-label="產物">膽固醇酯</td><td data-label="在哪做">細胞內（ACAT）、血中 HDL（LCAT）</td><td data-label="重點">儲存、運輸形式</td></tr></table></div>
+<div class="warn"><b class="t">易混淆：不是膽固醇做的</b>　<b>兒茶酚胺</b>（腎上腺素等）、<b>甲狀腺素</b>來自<b>酪胺酸</b>；胜肽、蛋白質激素（胰島素、生長激素、升糖素）由基因表現產生；<b>植物固醇</b>（穀固醇）人不會做，只能從植物油吃到。</div>
+<div class="quiz"><h3 class="qhead">本節國考題 <span class="cnt"></span><button class="t" data-test="3.6">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="115-2-3102-32"></div><div class="q" data-id="115-2-3102-34"></div><div class="q" data-id="114-1-3102-41"></div><div class="q" data-id="113-2-4102-17"></div><div class="q" data-id="113-2-3102-19"></div><div class="q" data-id="113-1-3102-40"></div><div class="q" data-id="112-2-3102-22"></div><div class="q" data-id="112-1-3102-23"></div><div class="q" data-id="111-1-3102-29"></div></div></div>
+</section>
+
+<section class="sec" id="s7">
+<h2><span class="no">3.7</span>脂質訊號與脂肪激素</h2>
+<div class="en">Lipid Signals and Adipokines</div>
+<div class="lead"><div><span class="lt">這節要說明什麼？</span>細胞膜磷脂切下的 <b>IP₃、DAG</b> 怎麼當第二信使；花生四烯酸做成的<b>類二十碳酸</b>（前列腺素、血栓素、白三烯）；脂肪組織分泌的<b>瘦體素、脂聯素</b>；糖尿病藥 <b>TZD</b> 怎麼透過 PPARγ 作用；各種激素對脂質代謝的影響。</div><div><span class="lt lt2">為什麼放最後？</span>前面講脂質是燃料和材料，這節講它們是「訊息」。它把脂質和第 2 章的血糖調控、第 5 章的訊息傳遞連在一起。</div></div>
+<div class="oneline">磷脂酶 C 把 PIP₂ 切成 IP₃（讓內質網放鈣）和 DAG（活化蛋白激酶 C）；花生四烯酸經環氧化酶做前列腺素、血栓素，經脂氧化酶做白三烯；脂肪組織分泌的脂聯素增加胰島素敏感性，肥胖時反而減少。</div>
+<div class="think">阿斯匹靈為什麼能止痛、退燒，又能預防血栓？</div>
+
+<h3 id="h71">磷脂做的第二信使</h3>
+<p class="core">激素 → G 蛋白 → 磷脂酶 C → PIP₂ 切成 IP₃＋DAG；IP₃ 讓內質網放 Ca²⁺，DAG 和 Ca²⁺ 一起活化蛋白激酶 C。</p>
+<ul class="dots">
+<li><b>IP₃</b>（三磷酸肌醇）：水溶性，擴散到內質網，打開鈣通道。</li>
+<li><b>DAG</b>（雙酸甘油酯）：留在膜上，活化 <b>PKC</b>。</li>
+<li>cAMP 活化的是 PKA，屬於另一條路（腺苷酸環化酶）。</li>
+</ul>
+
+<h3 id="h72">類二十碳酸</h3>
+<p class="core">磷脂酶 A₂ 從膜磷脂放出花生四烯酸（20 碳）；環氧化酶（COX）→ 前列腺素、前列環素、血栓素；脂氧化酶（LOX）→ 白三烯。</p>
+<figure class="pic"><svg viewBox="0 0 480 200" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,sans-serif">
+<defs><marker id="m38" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 z" fill="#374151"/></marker></defs>
+<g font-size="14.5" text-anchor="middle">
+<rect x="150" y="8" width="180" height="36" rx="9" fill="#fde68a" stroke="#b45309"/><text x="240" y="31">花生四烯酸</text>
+<rect x="10" y="100" width="210" height="90" rx="10" fill="#fee2e2" stroke="#dc2626"/><text x="115" y="124" font-weight="700">環氧化酶 COX</text><text x="115" y="148" font-size="13.5">前列腺素 PGE₂（發炎、發燒）</text><text x="115" y="166" font-size="13.5">前列環素 PGI₂（抗凝）</text><text x="115" y="184" font-size="13.5">血栓素 TXA₂（凝血）</text>
+<rect x="260" y="100" width="210" height="60" rx="10" fill="#e0e7ff" stroke="#4338ca"/><text x="365" y="124" font-weight="700">脂氧化酶 LOX</text><text x="365" y="146" font-size="13.5">白三烯 LTC₄ 等（氣喘）</text></g>
+<g stroke="#374151" stroke-width="2"><path d="M210,46 L130,96" marker-end="url(#m38)"/><path d="M270,46 L350,96" marker-end="url(#m38)"/></g>
+<text x="420" y="186" font-size="13.5" text-anchor="end" fill="#b91c1c">阿斯匹靈抑制 COX</text>
+</svg><figcaption>阿斯匹靈把 COX 乙醯化（不可逆），所以止痛、退燒、抗血小板凝集；白三烯不受影響。</figcaption></figure>
+<ul class="dots">
+<li>ω-3（EPA）做出的類二十碳酸發炎性較弱，這是魚油抗發炎的原理之一。</li>
+</ul>
+
+<h3 id="h73">脂肪組織的激素與 TZD</h3>
+<p class="core">瘦體素抑制食慾、增加能量消耗（肥胖時多但有阻抗）；脂聯素增加肝臟、肌肉的胰島素敏感性與脂肪酸氧化（肥胖時少）。TZD 活化 PPARγ，讓脂肪組織多收脂肪酸、改善胰島素敏感性。</p>
+<ul class="dots">
+<li><b class="gl" data-gl="adipo">脂聯素</b> <i class="en-term">adiponectin</i>：脂肪細胞分泌；增加肝臟、骨骼肌的胰島素敏感性和 β-氧化；和體脂肪<b>負相關</b>。</li>
+<li><b>瘦體素</b> <i class="en-term">leptin</i>：作用在<b>下視丘</b>，抑制食慾；也經交感神經增加棕色脂肪 UCP1。</li>
+<li><b>TZD</b> <i class="en-term">thiazolidinediones</i>：結合 <b>PPARγ</b>（核受體），促進脂肪細胞分化、增加脂肪組織吸收脂肪酸並存成 TG → 血中游離脂肪酸下降 → 肌肉、肝臟胰島素敏感性改善。</li>
+</ul>
+<div class="tblwrap stackwrap"><table class="stack"><tr class="thdr"><th>激素</th><th>對脂質代謝</th></tr><tr><td data-label="激素">胰島素</td><td data-label="對脂質代謝">促進脂肪酸、TG、膽固醇合成；活化 LPL；抑制 HSL</td></tr><tr><td data-label="激素">升糖素、腎上腺素</td><td data-label="對脂質代謝">活化 HSL（脂解）；抑制 ACC、HMG-CoA 還原酶</td></tr><tr><td data-label="激素">皮質醇、生長激素</td><td data-label="對脂質代謝">促進脂解</td></tr><tr><td data-label="激素">甲狀腺素</td><td data-label="對脂質代謝">增加 LDL 受體、促進脂解（甲狀腺低下 → 膽固醇高）</td></tr><tr><td data-label="激素">GLP-1</td><td data-label="對脂質代謝">促進胰島素、<b>抑制</b>升糖素；延緩胃排空</td></tr></table></div>
+<div class="quiz"><h3 class="qhead">本節國考題 <span class="cnt"></span><button class="t" data-test="3.7">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="114-1-3102-35"></div><div class="q" data-id="113-1-3102-38"></div><div class="q" data-id="112-2-3102-32"></div><div class="q" data-id="111-2-3102-31"></div><div class="q" data-id="111-2-3102-32"></div></div></div>
+</section>
+
+<section class="sec" id="s8">
+<h2>本章重點整理</h2>
+<div class="sum"><b class="t">必背</b><ul>
+<li>必需脂肪酸：亞麻油酸（ω-6）、α-次亞麻油酸（ω-3）；人缺 Δ12、Δ15 去飽和酶。</li>
+<li>卵磷脂＝膽鹼、腦磷脂＝乙醇胺、PAF 頭基膽鹼；鞘脂骨架是鞘胺醇。</li>
+<li>輔脂解酶不切，只固定胰脂解酶；乳糜微粒 apoB-48、LDL apoB-100、HDL apoA-I；apoC-II 活化 LPL。</li>
+<li>LPL 在微血管拆血中 TG（吃飽）；HSL 在脂肪細胞拆庫存（餓）；胰島素抑制 HSL。</li>
+<li>長鏈脂肪酸靠肉鹼進粒線體，CPT-I 被 malonyl-CoA 抑制；短鏈不需肉鹼；β-氧化每輪 14 ATP。</li>
+<li>酮體：肝臟粒線體做、HMG-CoA 裂解酶；血中最多 β-羥丁酸；肝臟缺轉移酶不能用。</li>
+<li>脂肪酸合成：細胞質、ACC（生物素、檸檬酸活化）、NADPH、ACP、產物棕櫚酸。</li>
+<li>膽固醇：細胞質、HMG-CoA 還原酶限速、SREBP、statin；去向：膽酸、孕烯醇酮→激素、維生素 D3；兒茶酚胺不是。</li>
+<li>COX → PG、PGI₂、TXA₂；LOX → 白三烯；脂聯素肥胖時下降；TZD 活化 PPARγ。</li>
+</ul></div>
+<h3 id="h81">讀完請自我檢查：我能不能……</h3>
+<ul class="dots">
+<li>畫出乳糜微粒、VLDL、LDL、HDL 的路線，標出 apoC-II、apoB-100、apoA-I 的作用？</li>
+<li>算出一輪 β-氧化和一個棕櫚酸各得多少 ATP？</li>
+<li>說出脂肪酸合成和 β-氧化在地點、輔酶、載體上的三個不同？</li>
+<li>說明 HMG-CoA 在粒線體和細胞質各變成什麼？</li>
+<li>列出膽固醇的三個產物，並說出兩個「不是膽固醇做的」激素？</li>
+</ul>
+</section>
+
+<button class="chtest" data-test="all">📝 做本章測驗（42 題，可選範圍、記錄成績）</button>
+<footer>內容依考選部營養師「生理學與生物化學」命題大綱與一般生化教科書整理，用詞以國考題為準；國考題與答案來自考選部試題及標準答案（含更正答案）。標「註」的題目請與老師確認。</footer>
+</main>
+<button class="lisfab" onclick="document.getElementById('lisBtn').click()" aria-label="從這裡開始聽讀">🎧 從這裡聽</button>
+<script>var CH_NO="03",CH_TITLE="第 3 章",D=[{"id": "115-1-3102-35", "s": "3.1", "l": "115-1 第 35 題", "t": "必需脂肪酸與去飽和酶", "q": "人類因缺乏何種酵素而無法由linoleic acid合成α-linolenic acid（ALA）？", "o": ["∆12 desaturase", "∆12 elongase", "∆15 desaturase", "∆15 elongase"], "a": "C", "e": "亞麻油酸要在第 15 號碳再加一個雙鍵才會變成 α-次亞麻油酸，這需要 ∆15 去飽和酶，只有植物才有。人類也缺乏 ∆12 去飽和酶，所以這兩種脂肪酸都必須從食物取得。", "x": ["A ✕ 人缺 Δ12 去飽和酶，但那是做亞麻油酸的", "B ✕ 延長酶不加雙鍵", "C ✓ 人缺 Δ15 去飽和酶", "D ✕ 延長酶不加雙鍵"], "w": "", "g": [["linoleic acid", "亞麻油酸"], ["α-linolenic acid", "α-次亞麻油酸"], ["ALA", "α-次亞麻油酸"], ["desaturase", "去飽和酶"], ["elongase", "延長酶"]]}, {"id": "115-1-3102-36", "s": "3.1", "l": "115-1 第 36 題", "t": "腦磷脂的組成", "q": "腦磷脂（cephalin）完全水解後，可產生磷酸、脂肪酸、甘油以及下列何種產物？", "o": ["sphingosine", "inositol", "choline", "ethanolamine"], "a": "D", "e": "腦磷脂就是磷脂醯乙醇胺，水解後得到甘油、脂肪酸、磷酸和乙醇胺（ethanolamine）。水解後得到膽鹼的是卵磷脂。", "x": ["A ✕ 神經鞘胺醇在鞘磷脂", "B ✕ 肌醇在磷脂醯肌醇", "C ✕ 膽鹼在卵磷脂", "D ✓ 乙醇胺"], "w": "", "g": [["sphingosine", "鞘胺醇"], ["inositol", "肌醇"], ["choline", "膽鹼"], ["ethanolamine", "乙醇胺"]]}, {"id": "114-1-3102-32", "s": "3.1", "l": "114-1 第 32 題", "t": "血小板活化因子", "q": "有關血小板活化因子（platelet-activating factor, PAF）的分子結構和特性，下列何者錯誤？", "o": ["PAF和縮醛磷脂（plasmalogen）都是醚脂質（ether lipid）", "其結構中包含磷酸根及乙醇胺（ethanolamine）", "能促進血小板釋放血清素（serotonin）", "可由嗜鹼性細胞（basophils）分泌而造成血小板凝集"], "a": "B", "e": "PAF 的頭基是膽鹼（choline），不是乙醇胺。", "x": ["A ✕ 正確", "B ✓ 錯誤：是膽鹼", "C ✕ 正確", "D ✕ 正確"], "w": "", "g": [["PAF", "血小板活化因子"]]}, {"id": "113-2-3102-39", "s": "3.1", "l": "113-2 第 39 題", "t": "鞘脂質", "q": "關於神經磷脂質（sphingolipid）的敘述，下列何者錯誤？", "o": ["神經磷脂質結構組成是以甘油作為骨架", "存在於腦部組織中，為構成神經細胞膜的主要成分", "結構碳骨架上接有脂肪酸", "腦磷脂（ceramide）與神經節糖苷（ganglioside）都是屬於神經磷脂質類別"], "a": "A", "e": "鞘脂質以鞘胺醇（sphingosine）為骨架，不是甘油；鞘胺醇接上脂肪酸形成神經醯胺（ceramide），再接上磷酸膽鹼形成鞘磷脂，接上醣類形成腦苷脂與神經節苷脂。題目把 ceramide 譯為腦磷脂，一般譯為神經醯胺。", "x": ["A ✓ 錯誤：骨架是鞘胺醇", "B ✕ 正確", "C ✕ 正確", "D ✕ 題目寫法有誤但視為正確"], "w": "", "g": []}, {"id": "115-2-3102-31", "s": "3.2", "l": "115-2 第 31 題", "t": "活化 LPL 的 apo", "q": "下列何項 apolipoprotein（Apo）為 lipoprotein lipase 的活化因子（activator）？", "o": ["ApoB-100", "ApoC-Ⅱ", "ApoD", "ApoE"], "a": "B", "e": "apoC-II 是打開脂蛋白脂解酶（LPL）的鑰匙。", "x": ["A ✕ apoB-100 是 VLDL／LDL 的骨架，認 LDL 受體", "B ✓ apoC-II", "C ✕ apoD 不是", "D ✕ apoE 讓殘體回肝"], "w": "", "g": [["apolipoprotein", "脂蛋白元"], ["Apo", "脂蛋白元"], ["lipoprotein lipase", "脂蛋白脂解酶"], ["ApoB-100", "脂蛋白元 B-100"], ["ApoC-Ⅱ", "脂蛋白元 C-Ⅱ"], ["ApoD", "脂蛋白元 D"], ["ApoE", "脂蛋白元 E"]]}, {"id": "113-2-3102-40", "s": "3.2", "l": "113-2 第 40 題", "t": "LDL 受體的辨識", "q": "下列那一個apolipoprotein發生突變，將造成細胞無法獲取（uptake）低密度脂蛋白，導致高膽固醇血症？", "o": ["apolipoprotein A-1", "apolipoprotein B-48", "apolipoprotein B-100", "apolipoprotein E"], "a": "C", "e": "LDL 上唯一的脂蛋白元是 apoB-100，它是 LDL 受體辨識的配體；apoB-100 突變（家族性 apoB-100 缺陷）會使 LDL 無法被細胞攝入而造成高膽固醇血症。apoB-48 在乳糜微粒上；apoE 主要讓殘餘顆粒被肝臟攝取。", "x": ["A ✕ HDL 的", "B ✕ 乳糜微粒的", "C ✓ LDL 的", "D ✕ 殘體的"], "w": "", "g": [["apolipoprotein", "脂蛋白元"], ["apolipoprotein A-1", "脂蛋白元 A-I"], ["apolipoprotein B-48", "脂蛋白元 B-48"], ["apolipoprotein B-100", "脂蛋白元 B-100"], ["apolipoprotein E", "脂蛋白元 E"]]}, {"id": "113-1-3102-41", "s": "3.2", "l": "113-1 第 41 題", "t": "活化 LPL 的 apo", "q": "下列那一個apolipoprotein與血管內皮細胞的脂蛋白脂解酶（lipoprotein lipase）活化有關？", "o": ["apolipoprotein A-1", "apolipoprotein B-48", "apolipoprotein C-2", "apolipoprotein E"], "a": "C", "e": "apoC-II 是打開脂蛋白脂解酶的鑰匙。", "x": ["A ✕ apoA-I 活化 LCAT", "B ✕ apoB-48 是乳糜微粒的骨架", "C ✓ apoC-II", "D ✕ apoE 讓殘體回肝"], "w": "", "g": [["apolipoprotein", "脂蛋白元"], ["apolipoprotein A-1", "脂蛋白元 A-I"], ["apolipoprotein B-48", "脂蛋白元 B-48"], ["apolipoprotein C-2", "脂蛋白元 C-Ⅱ"], ["apolipoprotein E", "脂蛋白元 E"]]}, {"id": "112-2-3102-35", "s": "3.2", "l": "112-2 第 35 題", "t": "脂蛋白的功能", "q": "關於脂蛋白的敘述，下列何者錯誤？", "o": ["脂蛋白為脂質單層膜，內含脂溶性物質，包括膽固醇酯與三酸甘油酯", "一般飲食在進食半小時後，血液中主要運送脂質的脂蛋白是乳糜微粒（chylomicron）", "肝臟中三酸甘油酯可由 VLDL 運送到週邊組織利用", "LDL 與 HDL 運送的膽固醇回到肝臟後代謝為膽酸再利用"], "a": "D", "e": "LDL 是把膽固醇送到周邊；把周邊膽固醇送回肝臟做成膽酸的是 HDL。", "x": ["A ✕ 正確：單層磷脂外殼", "B ✕ 考選部視為正確", "C ✕ 正確", "D ✓ 錯誤：LDL 主要送到周邊"], "w": "", "g": [["VLDL", "極低密度脂蛋白"], ["LDL", "低密度脂蛋白"], ["HDL", "高密度脂蛋白"]]}, {"id": "111-2-3102-33", "s": "3.2", "l": "111-2 第 33 題", "t": "逆向膽固醇運送", "q": "逆向的膽固醇運送（reverse cholesterol transport）是透過那一個脂蛋白將膽固醇由週邊細胞輸送到肝臟？", "o": ["乳糜微粒（chylomicron）", "極低密度脂蛋白（VLDL）", "低密度脂蛋白（LDL）", "高密度脂蛋白（HDL）"], "a": "D", "e": "HDL 把周邊多的膽固醇收回肝臟。", "x": ["A ✕ 乳糜微粒載飲食脂肪", "B ✕ VLDL 載肝臟的 TG 到周邊", "C ✕ LDL 把膽固醇送到周邊", "D ✓ HDL"], "w": "", "g": []}, {"id": "111-1-3102-27", "s": "3.2", "l": "111-1 第 27 題", "t": "脂解酶的分工", "q": "下列關於脂解酶（lipase）生化代謝之敘述，何者錯誤？", "o": ["胃的 gastric lipase，可切解部分三酸甘油酯 sn3 位置，生成雙酸甘油酯", "小腸中胰脂解酶（pancreatic lipase），可切解三酸甘油酯的 sn1 或 sn3 位置，生成雙酸甘油酯", "輔脂解酶（colipase），是將雙酸甘油酯切解成單酸甘油酯與脂肪酸", "磷脂解酶（phospholipase）A2，可將卵磷脂（lecithin）切解為脫脂卵磷脂（lysolecithin）與脂肪酸"], "a": "C", "e": "輔脂解酶（colipase）不會剪東西，是把胰脂解酶固定在油滴表面。", "x": ["A ✕ 正確：胃脂解酶剪 sn-3", "B ✕ 正確：胰脂解酶剪 sn-1、sn-3", "C ✓ 錯誤：colipase 不切解", "D ✕ 正確：PLA2 → 溶血卵磷脂＋脂肪酸"], "w": "", "g": [["gastric lipase", "胃脂解酶"]]}, {"id": "114-2-3102-31", "s": "3.3", "l": "114-2 第 31 題", "t": "脂肪酸的活化與進入粒線體", "q": "有關脂肪酸進行氧化作用的敘述，下列何者正確？", "o": ["脂肪酸為高活化能分子，需換成較低活化能的fatty acyl-CoA始能進入粒線體", "脂肪酸透過fatty acyl-CoA synthetase可轉換成fatty acyl-CoA，轉換過程需要ATP分子", "fatty acyl-CoA經由carnitine acyltransferase和肉鹼（carnitine）結合能進入粒線體間膜進行氧化", "carnitine acyltransferase為脂肪酸分解的速率關鍵酵素，會受到acetyl-CoA回饋抑制"], "a": "B", "e": "脂肪酸在細胞質由醯基輔酶 A 合成酶活化成醯基輔酶 A，消耗 ATP（轉為 AMP 與焦磷酸）。醯基經肉鹼醯基轉移酶 I 接到肉鹼上進入粒線體「基質」；CPT-I 是速率決定步驟，受丙二醯輔酶 A 抑制，不是乙醯輔酶 A。", "x": ["A ✕ 是活化（提高能量），不是降低", "B ✓ 消耗 ATP", "C ✕ 進入的是基質，不是膜間隙", "D ✕ CPT-I 受 malonyl-CoA 抑制，不是乙醯輔酶 A"], "w": "", "g": [["fatty acyl-CoA", "脂醯輔酶 A"], ["fatty acyl-CoA synthetase", "脂醯輔酶 A 合成酶"], ["ATP", "三磷酸腺苷"], ["carnitine acyltransferase", "肉鹼醯基轉移酶"], ["acetyl-CoA", "乙醯輔酶 A"]]}, {"id": "114-1-3102-33", "s": "3.3", "l": "114-1 第 33 題", "t": "短鏈脂肪酸", "q": "關於短鏈脂肪酸（short-chain fatty acids, SCFA）代謝的敘述，下列何者錯誤？", "o": ["大腸中水溶性纖維經細菌發酵後可產生SCFA", "SCFA不須透過和膽鹽形成micelle而可在腸道被吸收", "SCFA被大腸吸收後可提供腸道細胞能量", "當SCFA進入粒線體進行氧化需要carnitine協助"], "a": "D", "e": "短鏈、中鏈脂肪酸可以直接穿過粒線體膜，不需要肉鹼；只有長鏈要。", "x": ["A ✕ 正確", "B ✕ 正確：水溶性高", "C ✕ 正確：大腸細胞的主要燃料", "D ✓ 錯誤：不需要肉鹼"], "w": "", "g": [["SCFA", "短鏈脂肪酸"], ["micelle", "微膠粒"], ["carnitine", "肉鹼"]]}, {"id": "113-1-3102-39", "s": "3.3", "l": "113-1 第 39 題", "t": "抑制 HSL 的激素", "q": "脂肪組織中hormone-sensitive lipase（HSL）可將三酸甘油酯分解釋出脂肪酸，下列何種荷爾蒙可抑制HSL 活性？", "o": ["Adrenocorticotropic hormone（ACTH）", "Epinephrine", "Glucagon", "Insulin"], "a": "D", "e": "胰島素讓 HSL 去磷酸化而失活，脂肪不拆。", "x": ["A ✕ ACTH 促進", "B ✕ 腎上腺素促進", "C ✕ 升糖素促進", "D ✓ 胰島素抑制"], "w": "", "g": [["hormone-sensitive lipase", "激素敏感性脂解酶"], ["HSL", "激素敏感性脂解酶"], ["Adrenocorticotropic hormone", "促腎上腺皮質素"], ["ACTH", "促腎上腺皮質素"], ["Epinephrine", "腎上腺素"], ["Glucagon", "升糖素"], ["Insulin", "胰島素"]]}, {"id": "112-1-3102-24", "s": "3.3", "l": "112-1 第 24 題", "t": "脂肪細胞內的脂解", "q": "下列何種酵素未參與脂肪細胞內三酸甘油酯的分解？", "o": ["荷爾蒙敏感性脂解酶（hormone sensitive lipase）", "脂蛋白脂解酶（lipoprotein lipase）", "三酸甘油酯脂解酶（triacylglycerol lipase）", "單酸甘油酯脂解酶（monoacylglycerol lipase）"], "a": "B", "e": "脂肪細胞「裡面」拆 TG 用 ATGL、HSL、單酸甘油酯脂解酶；LPL 在微血管壁剪脂蛋白上的 TG。", "x": ["A ✕ HSL 參與", "B ✓ LPL 不在細胞內", "C ✕ 三酸甘油酯脂解酶（ATGL）參與第一步", "D ✕ 單酸甘油酯脂解酶做最後一步"], "w": "", "g": []}, {"id": "112-1-3102-32", "s": "3.3", "l": "112-1 第 32 題", "t": "β-氧化每一輪的 ATP", "q": "以每個 NADH 及 FADH2 完全氧化可分別產生 2.5 及 1.5 分子 ATP 計算，偶數碳飽和脂肪酸每個回合（cycle）的 β-氧化（β-oxidation）可產生多少分子 ATP？", "o": ["12", "14", "16", "18"], "a": "B", "e": "每一輪產生 1 FADH₂（1.5）＋ 1 NADH（2.5）＋ 1 乙醯輔酶 A（進 TCA 得 10）＝ 14。", "x": ["A ✕ 少算", "B ✓ 1.5 ＋ 2.5 ＋ 10 ＝ 14", "C ✕", "D ✕"], "w": "", "g": [["NADH", "還原態 NAD"], ["FADH2", "還原態 FAD"], ["ATP", "三磷酸腺苷"], ["oxidation", "氧化作用"]]}, {"id": "114-2-3102-32", "s": "3.4", "l": "114-2 第 32 題", "t": "酮體的合成與利用", "q": "有關人體合成及利用酮體（ketone bodies）的敘述，下列何者正確？", "o": ["肝臟細胞的細胞質為合成酮體的場所，所產生酮體再運送至肝外組織作能量來源", "酮體合成材料是acetyl-CoA和malonyl-CoA，生成的中間產物為3-hydroxy-3-methylglutaryl-CoA（HMG-CoA）", "人體產生的酮體包括acetone、acetoacetate、β-hydroxylmethylbutyrate", "酮體運送至肝外組織後會分解為acetyl-CoA而進入檸檬酸循環"], "a": "D", "e": "酮體在肝臟粒線體由乙醯輔酶 A 經 HMG-CoA 合成，包括乙醯醋酸、β-羥丁酸與丙酮。肝外組織把乙醯醋酸活化成乙醯醋醯輔酶 A，再分解為兩個乙醯輔酶 A 進入檸檬酸循環。丙二醯輔酶 A 是脂肪酸合成的原料；β-羥基-β-甲基丁酸（HMB）是白胺酸的代謝物，不是酮體。", "x": ["A ✕ 在粒線體", "B ✕ 不需要 malonyl-CoA", "C ✕ 應為 β-羥丁酸", "D ✓"], "w": "", "g": [["acetyl-CoA", "乙醯輔酶 A"], ["malonyl-CoA", "丙二醯輔酶 A"], ["3-hydroxy-3-methylglutaryl-CoA", "3-羥-3-甲基戊二醯輔酶 A"], ["HMG-CoA", "3-羥-3-甲基戊二醯輔酶 A"], ["acetone", "丙酮"], ["acetoacetate", "乙醯乙酸"], ["β-hydroxymethylbutyrate", "β-羥-β-甲基丁酸（HMB）"]]}, {"id": "113-2-3102-38", "s": "3.4", "l": "113-2 第 38 題", "t": "血液中的酮體", "q": "酮體於肝臟合成後，會透過血液循環送至肝外組織，血液中的酮體主要型態為何？", "o": ["乙醯輔酶A（acetyl-CoA）", "乙醯乙酸（acetoacetate）", "β-羥基丁酸（β-hydroxybutyric acid）", "β-羥甲基丁酸（β-hydroxymethylbutyric acid）"], "a": "C", "e": "肝臟產生的乙醯乙酸大部分被還原成 β-羥丁酸，血液中的酮體以 β-羥丁酸為主（約占 70～80%），飢餓與糖尿病酮酸中毒時比例更高。", "x": ["A ✕ 不是酮體", "B ✕ 量較少", "C ✓ β-羥丁酸最多", "D ✕ 那是 HMB，不是酮體"], "w": "", "g": [["β-hydroxybutyric acid", "β-羥丁酸"], ["β-hydroxymethylbutyric acid", "β-羥-β-甲基丁酸（HMB）"]]}, {"id": "112-2-3102-12", "s": "3.4", "l": "112-2 第 12 題", "t": "長期禁食的脂肪酸去向", "q": "關於長時間禁食狀態下脂肪酸代謝的敘述，下列何者正確？", "o": ["乙醯輔酶 A 進入克氏循環，代謝成二氧化碳和水", "脂肪酸轉換成酮體，提供全身能源", "脂肪酸與白蛋白結合，提供神經組織代謝", "脂肪酸轉換成酮酸，作為葡萄糖來源"], "a": "B", "e": "長期禁食時肝臟把脂肪酸變成酮體，送去給大腦、肌肉當燃料。", "x": ["A ✕ 肝臟的乙醯輔酶 A 多到 TCA 消化不了，轉去做酮體", "B ✓ 變成酮體", "C ✕ 脂肪酸過不了血腦障壁", "D ✕ 酮體不能變葡萄糖"], "w": "", "g": []}, {"id": "112-2-3102-33", "s": "3.4", "l": "112-2 第 33 題", "t": "肝臟不能用酮體", "q": "肝臟缺乏下列何者酵素，使得酮體無法代謝為乙醯輔酶 A（acetyl-CoA），故無法以酮體作為能量來源？", "o": ["HMG-CoA lyase", "β-3-hydroxybutyrate dehydrogenase", "β-3-ketoacyl-CoA transferase", "thiolase"], "a": "C", "e": "肝臟沒有 β-酮醯基輔酶 A 轉移酶，不能把乙醯乙酸接上 CoA，所以自己做的酮體自己不能用。", "x": ["A ✕ 裂解酶是做酮體用的", "B ✕ 肝臟有", "C ✓ 肝臟缺這個", "D ✕ 肝臟有"], "w": "", "g": [["acetyl-CoA", "乙醯輔酶 A"], ["HMG-CoA lyase", "HMG-CoA 裂解酶"], ["β-hydroxybutyrate dehydrogenase", "β-羥丁酸去氫酶"], ["β-ketoacyl-CoA transferase", "β-酮醯基輔酶 A 轉移酶"], ["thiolase", "硫解酶"]]}, {"id": "111-1-3102-28", "s": "3.4", "l": "111-1 第 28 題", "t": "膽固醇和酮體的合成地點", "q": "膽固醇與酮體的合成起始物質皆為 acetyl-CoA（乙醯輔酶 A），但是兩者發生的場所不同，分別在何處進行？", "o": ["膽固醇：肝臟細胞的粒線體；酮體：肝臟細胞的細胞質", "膽固醇：肝臟細胞的細胞質；酮體：肝臟細胞的粒線體", "膽固醇：脂肪細胞的粒線體；酮體：骨骼肌細胞的細胞質", "膽固醇：肝臟細胞的細胞質；酮體：骨骼肌細胞的粒線體"], "a": "B", "e": "兩者都從乙醯輔酶 A 做到 HMG-CoA：膽固醇在肝細胞的細胞質，酮體在肝細胞的粒線體。", "x": ["A ✕ 剛好相反", "B ✓ 膽固醇細胞質；酮體粒線體", "C ✕ 不是在脂肪細胞、骨骼肌", "D ✕ 酮體在肝臟做，骨骼肌只是使用"], "w": "", "g": []}, {"id": "115-2-3102-35", "s": "3.5", "l": "115-2 第 35 題", "t": "脂肪酸合成的原料", "q": "下列何者不參與脂肪酸的合成？", "o": ["biotin", "CO2", "malonyl-CoA", "NADH"], "a": "D", "e": "脂肪酸合成要：乙醯輔酶 A、CO₂ ＋生物素（做 malonyl-CoA）、NADPH。用的是 NADPH，不是 NADH。", "x": ["A ✕ 生物素參與（ACC 的輔酶）", "B ✕ CO₂ 參與", "C ✕ malonyl-CoA 參與", "D ✓ NADH 不參與"], "w": "", "g": [["biotin", "生物素"], ["CO2", "二氧化碳"], ["malonyl-CoA", "丙二醯輔酶 A"], ["NADH", "還原態 NAD"]]}, {"id": "115-1-3102-34", "s": "3.5", "l": "115-1 第 34 題", "t": "三酸甘油酯與磷脂質的合成", "q": "有關合成三酸甘油酯或磷脂質的過程，下列何者錯誤？", "o": ["合成三酸甘油酯或磷脂質都需要先將glycerol-3-phosphate轉換成磷脂酸（phosphatidic acid）", "合成三酸甘油酯時，可將雙酸甘油酯（diacylglycerol）的甘油骨架第1號碳接上脂肪酸", "合成磷脂質時，可透過cytidine diphosphate作為雙酸甘油酯（diacylglycerol）的活化載體", "合成磷脂質的phosphatidylcholine（PC）需要S-腺核苷甲硫胺酸（S-adenosylmethionine）提供甲基來源"], "a": "B", "e": "三酸甘油酯的合成是先在甘油骨架的第 1、2 號碳接上脂肪酸形成磷脂酸，去掉磷酸成為雙酸甘油酯，最後一個脂肪酸是接在第 3 號碳上，不是第 1 號碳。其餘三項正確。", "x": ["A ✕ 正確", "B ✓ 錯誤：最後一條接在第 3 號碳", "C ✕ 正確", "D ✕ 正確"], "w": "", "g": [["glycerol-3-phosphate", "甘油-3-磷酸"], ["cytidine diphosphate", "二磷酸胞苷"], ["phosphatidylcholine", "磷脂醯膽鹼"], ["PC", "磷脂醯膽鹼（卵磷脂）"]]}, {"id": "114-2-3102-35", "s": "3.5", "l": "114-2 第 35 題", "t": "脂肪酸合成", "q": "關於脂肪酸合成的敘述，下列何者錯誤？", "o": ["脂肪酸合成酶（fatty acid synthase）為一複合體，其中含有acyl carrier protein（ACP）", "合成時一次以兩個碳為單位進行延長，每增加兩個碳消耗兩分子NADPH", "合成過程的活化位置ACP的輔酶為葉酸", "乙醯輔酶A（acetyl-CoA）合成malonyl-CoA過程，需要生物素作為輔酶"], "a": "C", "e": "ACP 的活化位置是 4′-磷酸泛醯巰乙胺，來自泛酸，不是葉酸。脂肪酸合成酶每延長兩個碳消耗 2 個 NADPH；乙醯輔酶 A 羧化成丙二醯輔酶 A 需要生物素。", "x": ["A ✕ 正確", "B ✕ 正確", "C ✓ 錯誤：來自泛酸", "D ✕ 正確"], "w": "", "g": [["acyl carrier protein", "醯基載體蛋白"], ["ACP", "醯基載體蛋白"], ["NADPH", "還原態 NADP"], ["malonyl-CoA", "丙二醯輔酶 A"]]}, {"id": "113-2-3102-37", "s": "3.5", "l": "113-2 第 37 題", "t": "非酒精性脂肪肝", "q": "長期高量葡萄糖或果糖攝取，會導致肝臟何種脂質的堆積，造成非酒精性脂肪肝的生成？", "o": ["蠟脂", "磷脂質", "三酸甘油酯", "肌醇三磷酸"], "a": "C", "e": "長期吃太多葡萄糖或果糖，肝臟把多餘的醣轉成脂肪酸（果糖繞過磷酸果糖激酶的調控，更容易生成脂肪），合成三酸甘油酯堆積在肝細胞中。", "x": ["A ✕", "B ✕", "C ✓ 三酸甘油酯", "D ✕"], "w": "", "g": []}, {"id": "113-1-3102-27", "s": "3.5", "l": "113-1 第 27 題", "t": "甘油新生的調節", "q": "甘油生合成途徑（glyceroneogenesis）與細胞能量消耗需求有關，因此受到嚴密調節，下列敘述何者錯誤？", "o": ["糖皮質激素可影響肝臟甘油生合成的速率", "脂肪組織的甘油生合成途徑受抑制時，會增加血液游離脂肪酸之濃度", "肝臟與脂肪細胞會一致且同步進行甘油生合成途徑", "甘油可藉由二羥基丙酮磷酸（dihydroxyacetone phosphate）轉換成甘油-3-磷酸（glycerol-3phosphate）參與三酸甘油酯之合成"], "a": "C", "e": "糖皮質素讓肝臟的甘油新生增加，脂肪組織的反而減少——兩邊不同步。", "x": ["A ✕ 正確", "B ✕ 正確：衣架少 → 脂肪酸掛不回去 → 血中游離脂肪酸增加", "C ✓ 錯誤：不同步", "D ✕ 正確"], "w": "", "g": []}, {"id": "112-2-3102-34", "s": "3.5", "l": "112-2 第 34 題", "t": "甘油-3-磷酸的來源", "q": "關於磷酸甘油酯（phosphatidylglycerol）生化代謝的敘述，下列何者錯誤？", "o": ["磷酸甘油酯的前驅物是 glycerol-3-phosphate 與 fatty acyl-CoA", "glycerol-3-phosphate 可由甘油耗掉一分子 NADH 後生成", "當磷酸甘油酯經 phosphatase 轉換成 phosphatidic acid 後，再加上膽鹼後可轉換成卵磷脂（phosphatidylcholine）", "當磷酸甘油酯經 phosphatase 轉換成 phosphatidic acid 後，再加上 acyl-CoA 可轉換成三酸甘油酯"], "a": "B", "e": "甘油 → 甘油-3-磷酸是甘油激酶消耗 ATP；消耗 NADH 的是 DHAP 那條路。", "x": ["A ✕ 正確", "B ✓ 錯誤：甘油那條路耗 ATP，不是 NADH", "C ✕ 考選部視為正確", "D ✕ 考選部視為正確"], "w": "", "g": [["glycerol-3-phosphate", "甘油-3-磷酸"], ["fatty acyl-CoA", "脂醯輔酶 A"], ["NADH", "還原態 NAD"], ["phosphatase", "磷酸酶"], ["phosphatidic acid", "磷脂酸"], ["acyl-CoA", "醯基輔酶 A"]]}, {"id": "112-1-3102-25", "s": "3.5", "l": "112-1 第 25 題", "t": "ACC 反應", "q": "脂肪酸合成途徑中乙醯輔酶 A（acetyl-CoA）會生成丙二醯輔酶 A（malonyl-CoA），下列敘述何者錯誤？", "o": ["此過程需要二氧化碳參與", "此過程需要醯基載體蛋白質（acyl carrier protein, ACP）協助", "檸檬酸具有促進此生成途徑之作用", "每次合成丙二醯輔酶 A（malonyl-CoA）都會消耗 ATP"], "a": "B", "e": "乙醯輔酶 A ＋ CO₂ → malonyl-CoA，要生物素和 ATP，檸檬酸促進；這一步還不用 ACP。", "x": ["A ✕ 正確：要 CO₂", "B ✓ 錯誤：不需要 ACP", "C ✕ 正確：檸檬酸促進", "D ✕ 正確：每次消耗 ATP"], "w": "", "g": [["acetyl-CoA", "乙醯輔酶 A"], ["malonyl-CoA", "丙二醯輔酶 A"], ["ACP", "醯基載體蛋白"], ["ATP", "三磷酸腺苷"]]}, {"id": "111-1-3102-24", "s": "3.5", "l": "111-1 第 24 題", "t": "三酸甘油酯的甘油骨架", "q": "下列關於合成三酸甘油酯（triglyceride）過程的敘述，何者錯誤？", "o": ["磷脂酸（phosphatidic acid）是三酸甘油酯合成時必要的中間產物", "三酸甘油酯合成時的甘油骨架僅來自於胺基酸脫胺後的代謝產物", "脂肪酸需以脂肪醯基-輔酶 A（fatty acyl-CoA）型式參與合成", "雙酸甘油酯是合成三酸甘油酯的前身"], "a": "B", "e": "甘油骨架主要來自葡萄糖（DHAP → 甘油-3-磷酸），肝臟還能用甘油；不是「只」來自胺基酸。", "x": ["A ✕ 正確：磷脂酸是必經中間產物", "B ✓ 錯誤：主要來自葡萄糖，不是只靠胺基酸", "C ✕ 正確：脂肪酸要先活化成脂肪醯輔酶 A", "D ✕ 正確：雙酸甘油酯再接第 3 條就是 TG"], "w": "", "g": [["fatty acyl-CoA", "脂醯輔酶 A"]]}, {"id": "115-2-3102-32", "s": "3.6", "l": "115-2 第 32 題", "t": "膽固醇太多時的調控", "q": "當細胞內膽固醇含量過高時的調控機制，下列何者正確？", "o": ["促進 LDL receptor 的基因轉錄表現（transcriptional expression）", "促進 LCAT（lecithin-cholesterol acyltransferase）活性而增加膽固醇酯化", "抑制 HMG-CoA 還原酶（HMG-CoA reductase）而降低內生性膽固醇的製造", "抑制接合蛋白依賴之胞吞作用（connexin-dependent endocytosis）而降低膽固醇的吸收"], "a": "C", "e": "細胞膽固醇多 → SREBP 不進細胞核 → HMG-CoA 還原酶、LDL 受體都減少；多的膽固醇由 ACAT 酯化存起來（LCAT 在血液 HDL 上）。", "x": ["A ✕ LDL 受體會減少", "B ✕ 細胞內是 ACAT；LCAT 在血液", "C ✓", "D ✕ 不是靠 connexin（那是間隙接合蛋白）"], "w": "", "g": [["LDL receptor", "LDL 受體"], ["LCAT", "卵磷脂膽固醇醯基轉移酶"], ["lecithin-cholesterol acyltransferase", "卵磷脂膽固醇醯基轉移酶"], ["HMG-CoA", "3-羥-3-甲基戊二醯輔酶 A"]]}, {"id": "115-2-3102-34", "s": "3.6", "l": "115-2 第 34 題", "t": "膽固醇的衍生物", "q": "膽固醇在體內可代謝轉換成荷爾蒙或生理活性物質，但不包含下列何者？", "o": ["雌激素（estrogen）", "維生素 D3（vitamin D3）", "腎上腺兒茶酚胺（adrenal catecholamine）", "膽酸（bile acid）"], "a": "C", "e": "膽固醇可變成固醇類激素（雌激素等）、維生素 D3、膽酸；兒茶酚胺來自酪胺酸。", "x": ["A ✕ 雌激素是", "B ✕ 維生素 D3 是", "C ✓ 兒茶酚胺來自酪胺酸", "D ✕ 膽酸是"], "w": "", "g": [["vitamin D3", "維生素 D3"]]}, {"id": "114-1-3102-41", "s": "3.6", "l": "114-1 第 41 題", "t": "活化 HMG-CoA 還原酶", "q": "哺乳動物體內生合成膽固醇（cholesterol）的關鍵酵素HMG-CoA reductase會受到多層面及多種因素的調控。下列何者可增加HMG-CoA reductase的酵素反應，進而促成膽固醇的生合成？", "o": ["升糖素（glucagon）", "胰島素（insulin）", "低ATP含量（low ATP levels）", "氧化固醇（oxysterol）"], "a": "B", "e": "胰島素讓還原酶去磷酸化 → 活化，促進膽固醇合成。", "x": ["A ✕ 升糖素使它磷酸化失活", "B ✓ 胰島素", "C ✕ 低 ATP 時 AMPK 會抑制它", "D ✕ 氧化固醇抑制它"], "w": "", "g": [["HMG-CoA reductase", "HMG-CoA 還原酶"], ["ATP", "三磷酸腺苷"]]}, {"id": "113-2-4102-17", "s": "3.6", "l": "113-2 營養學 第 17 題", "t": "由膽固醇衍生的物質", "q": "在人體代謝中，下列何者不是以膽固醇為先質（precursor）所合成之物質？", "o": ["cortisone", "phytosterol", "estradiol", "cholecalciferol"], "a": "B", "e": "可體松、雌二醇是類固醇激素，膽鈣化醇（維生素 D3）由皮膚的 7-去氫膽固醇生成，都來自膽固醇。植物固醇是植物自己合成的，人體不會由膽固醇製造。", "x": ["A ✕ 來自膽固醇", "B ✓ 植物固醇人不會做", "C ✕ 來自膽固醇", "D ✕ 來自膽固醇"], "w": "", "g": [["cortisone", "可體松"], ["phytosterol", "植物固醇"], ["estradiol", "雌二醇"], ["cholecalciferol", "膽鈣化醇（維生素 D3）"]]}, {"id": "113-2-3102-19", "s": "3.6", "l": "113-2 第 19 題", "t": "類固醇激素的合成", "q": "下列何種賀爾蒙的生合成是由酵素轉換而非基因表達而來？", "o": ["醛固酮（aldosterone）", "昇糖素（glucagon）", "生長激素（growth hormone）", "泌乳素（prolactin）"], "a": "A", "e": "醛固酮是類固醇激素，由膽固醇經一連串酵素（側鏈切割酶、羥化酶等）轉換而成，不是直接由基因轉譯出來。升糖素、生長激素、泌乳素是胜肽或蛋白質激素，由基因轉錄轉譯產生。", "x": ["A ✓ 醛固酮由膽固醇經酵素轉換", "B ✕ 胜肽激素，基因表現", "C ✕ 蛋白質激素，基因表現", "D ✕ 蛋白質激素，基因表現"], "w": "", "g": []}, {"id": "113-1-3102-40", "s": "3.6", "l": "113-1 第 40 題", "t": "HMG-CoA 還原酶的調節", "q": "關於膽固醇合成過程關鍵酵素HMG CoA reductase活性的調節，下列敘述何者正確？", "o": ["胰島素（insulin）透過將HMG CoA reductase磷酸化使其活化", "昇糖素（glucagon）透過將HMG CoA reductase去磷酸化使其活化", "細胞內膽固醇濃度低時，會經由SREBP（sterol regulatory element-binding proteins）活化HMG CoA reductase的轉錄作用", "細胞內膽固醇濃度高時，會經由LXR（liver X receptor）活化HMG CoA reductase的轉錄作用"], "a": "C", "e": "細胞膽固醇少 → SREBP 進入細胞核，打開還原酶（和 LDL 受體）的基因。", "x": ["A ✕ 胰島素是「去」磷酸化活化", "B ✕ 升糖素是磷酸化使它失活", "C ✓ SREBP", "D ✕ LXR 促進膽固醇排出，不是活化還原酶"], "w": "", "g": [["HMG CoA reductase", "HMG-CoA 還原酶"], ["SREBP", "固醇調節元件結合蛋白"], ["sterol regulatory element-binding proteins", "固醇調節元件結合蛋白"], ["LXR", "肝 X 受體"], ["liver X receptor", "肝 X 受體"]]}, {"id": "112-2-3102-22", "s": "3.6", "l": "112-2 第 22 題", "t": "肝臟不做的膽固醇衍生物", "q": "下列何者不是在肝臟中合成的膽固醇衍生物？", "o": ["膽酸（bile acid）", "孕烯醇酮（pregnenolone）", "膽固醇酯（cholesteryl ester）", "膽汁膽固醇（biliary cholesterol）"], "a": "B", "e": "孕烯醇酮是做固醇類激素的第一步，在腎上腺、性腺做，肝臟不做。", "x": ["A ✕ 膽酸在肝臟做", "B ✓ 孕烯醇酮", "C ✕ 膽固醇酯肝臟會做", "D ✕ 膽汁中的膽固醇由肝臟排出"], "w": "", "g": []}, {"id": "112-1-3102-23", "s": "3.6", "l": "112-1 第 23 題", "t": "膽固醇的代謝產物", "q": "下列那一個不是膽固醇的代謝產物？", "o": ["cortisol", "β-sitosterol", "bile acid", "β-estradiol"], "a": "B", "e": "β-穀固醇是植物固醇，不是人體由膽固醇做的。", "x": ["A ✕ 皮質醇來自膽固醇", "B ✓ 植物固醇", "C ✕ 膽酸來自膽固醇", "D ✕ 雌二醇來自膽固醇"], "w": "", "g": [["cortisol", "皮質醇"], ["sitosterol", "穀固醇"], ["bile acid", "膽酸"], ["estradiol", "雌二醇"]]}, {"id": "111-1-3102-29", "s": "3.6", "l": "111-1 第 29 題", "t": "膽固醇回饋抑制還原酶", "q": "肝臟中膽固醇含量過多時，會如何影響 HMG-CoA reductase？", "o": ["無影響", "促進 HMG-CoA reductase 活性", "抑制 HMG-CoA reductase 活性", "提高 HMG-CoA reductase 蛋白質含量"], "a": "C", "e": "肝細胞膽固醇太多 → 抑制 HMG-CoA 還原酶（少做），也減少這個酵素的量。", "x": ["A ✕ 有影響", "B ✕ 是抑制不是促進", "C ✓ 回饋抑制", "D ✕ 酵素量會減少"], "w": "", "g": [["HMG-CoA reductase", "HMG-CoA 還原酶"]]}, {"id": "114-1-3102-35", "s": "3.7", "l": "114-1 第 35 題", "t": "激素與脂質代謝", "q": "關於荷爾蒙（hormone）和脂質代謝的關係，下列何者錯誤？", "o": ["胰島素會促進肝臟將過多的果糖轉換成三酸甘油酯", "飢餓時升糖素會增加脂解作用，並增加酮體的生成", "皮質醇（cortisol）刺激脂肪組織的脂解作用", "類升糖素胜肽（GLP）-1透過增加升糖素作用而抑制胰脂解酶活性"], "a": "D", "e": "GLP-1 是「抑制」升糖素分泌（促進胰島素），而且和胰脂解酶無關。", "x": ["A ✕ 正確", "B ✕ 正確", "C ✕ 正確", "D ✓ 錯誤"], "w": "", "g": []}, {"id": "113-1-3102-38", "s": "3.7", "l": "113-1 第 38 題", "t": "IP₃ 釋放鈣", "q": "細胞膜磷脂質（phospholipid）的中間代謝產物可以作為二級傳訊者，何者可促進內質網中鈣離子釋放？", "o": ["雙酸甘油酯（diacylglycerol）", "膽鹼（choline）", "肌醇三磷酸（inositol 1,4,5-triphosphate）", "蛋白質激酶 A（protein kinase A）"], "a": "C", "e": "磷脂酶 C 切 PIP₂ → IP₃（讓內質網放鈣）＋ DAG（活化蛋白激酶 C）。", "x": ["A ✕ DAG 活化蛋白激酶 C", "B ✕", "C ✓ IP₃", "D ✕ PKA 是 cAMP 的下游"], "w": "", "g": [["triphosphate", "三磷酸"], ["protein kinase A", "蛋白激酶 A"]]}, {"id": "112-2-3102-32", "s": "3.7", "l": "112-2 第 32 題", "t": "脂聯素", "q": "下列何者脂肪激素（adipokine）可促進肝臟與骨骼肌胰島素敏感性（insulin sensitivity）？", "o": ["瘦素（leptin）", "脂聯素（adiponectin）", "胰島素（insulin）", "升糖素（glucagon）"], "a": "B", "e": "脂聯素提高肝臟、骨骼肌的胰島素敏感性；肥胖時反而減少。", "x": ["A ✕ 瘦體素主要作用在下視丘", "B ✓ 脂聯素", "C ✕ 胰島素不是脂肪激素", "D ✕ 升糖素不是脂肪激素"], "w": "", "g": []}, {"id": "111-2-3102-31", "s": "3.7", "l": "111-2 第 31 題", "t": "環氧化酶與脂氧化酶的產物", "q": "下列那一個類二十碳衍生物（eicosanoids），並非花生四烯酸（arachidonic acid）透過環氧化酶（cyclooxygenase）作用的代謝產物？", "o": ["Prostaglandin E2（PGE2）", "Prostaglandin I2（PGI2）", "Thromboxane A2（TXA2）", "Leukotriene C4（LTC4）"], "a": "D", "e": "白三烯（LT）由脂氧化酶（LOX）做；PG、PGI、TX 由環氧化酶（COX）做。", "x": ["A ✕ PGE2 來自 COX", "B ✕ PGI2 來自 COX", "C ✕ TXA2 來自 COX", "D ✓ LTC4 來自 LOX"], "w": "", "g": [["Prostaglandin E2", "前列腺素 E2"], ["PGE2", "前列腺素 E2"], ["Prostaglandin I2", "前列環素"], ["PGI2", "前列環素"], ["Thromboxane A2", "血栓素 A2"], ["TXA2", "血栓素 A2"], ["Leukotriene C4", "白三烯 C4"], ["LTC4", "白三烯 C4"]]}, {"id": "111-2-3102-32", "s": "3.7", "l": "111-2 第 32 題", "t": "TZD 的作用", "q": "TZD（thiazolidinediones）可結合於 PPAR 受器（peroxisome proliferator activator receptor），用於治療糖尿病之生化機制，下列敘述何者錯誤？", "o": ["促進脂肪組織 PPARγ 活性而增加 PEP carboxykinase 活性", "增加脂肪組織甘油新生（glyceroneogenesis）前驅物質的生成", "減少血液脂肪酸攝入（uptake）到脂肪組織而降低三酸甘油酯的合成", "增加 GLUT4 表現及提高胰島素敏感性"], "a": "C", "e": "TZD 活化 PPARγ，讓脂肪組織多「收」脂肪酸、存成 TG，血中脂肪酸下降，胰島素敏感性變好。", "x": ["A ✕ 正確：PEPCK 增加 → 甘油新生", "B ✕ 正確", "C ✓ 錯誤：是增加脂肪酸攝入、增加 TG 合成", "D ✕ 正確：GLUT4 ↑、胰島素敏感性 ↑"], "w": "", "g": [["TZD", "噻唑烷二酮類（糖尿病藥）"], ["thiazolidinediones", "噻唑烷二酮類"], ["PPAR", "過氧化體增殖活化受體"], ["PEP carboxykinase", "磷酸烯醇丙酮酸羧激酶"], ["GLUT4", "第 4 型葡萄糖轉運蛋白"]]}],GL={"efa": {"t": "必需脂肪酸 essential fatty acid", "d": "身體做不出來、一定要從食物吃的脂肪酸。", "w": "植物油（亞麻油酸）、亞麻仁油、核桃、深綠蔬菜（α-次亞麻油酸）。", "f": "做細胞膜，並延長成花生四烯酸、EPA、DHA，再做類二十碳酸。", "e": "缺乏時皮膚乾燥脫屑、傷口癒合差、兒童生長遲緩。", "m": "人缺 Δ12、Δ15 去飽和酶：甲基端附近的雙鍵加不上去。", "en": "essential fatty acid|必需脂肪酸;linoleic acid|亞麻油酸;α-linolenic acid|α-次亞麻油酸;desaturase|去飽和酶;elongase|延長酶"}, "hdl": {"t": "HDL 高密度脂蛋白", "d": "把周邊多的膽固醇收回肝臟的脂蛋白（「好」膽固醇）。", "w": "肝臟和小腸做出，在血液中慢慢裝滿膽固醇。", "f": "apoA-I 活化 LCAT，把膽固醇酯化裝進來，最後送回肝臟做成膽酸——逆向膽固醇運送。", "e": "規律運動、戒菸可以提高 HDL。", "m": "HDL＝Happy（好）；LDL＝Lousy（壞）。", "en": "high-density lipoprotein|高密度脂蛋白;reverse cholesterol transport|逆向膽固醇運送;lecithin-cholesterol acyltransferase|卵磷脂膽固醇醯基轉移酶"}, "apoc2": {"t": "apoC-II 脂蛋白元 C-II", "d": "打開脂蛋白脂解酶（LPL）的鑰匙。", "w": "乳糜微粒、VLDL 表面（從 HDL 借來）。", "f": "活化微血管壁上的 LPL，把脂蛋白裡的三酸甘油酯拆成脂肪酸給組織用。", "e": "先天缺 apoC-II 或 LPL：乳糜微粒清不掉，血中三酸甘油酯極高。", "m": "C-II 開 LPL；A-I 開 LCAT；B-100 認 LDL 受體；E 讓殘體回肝。", "en": "apolipoprotein C-II|脂蛋白元 C-II;lipoprotein lipase|脂蛋白脂解酶;chylomicron|乳糜微粒"}, "hsl": {"t": "激素敏感性脂解酶 HSL", "d": "脂肪細胞裡拆庫存脂肪的酵素。", "w": "脂肪細胞內。", "f": "被腎上腺素、升糖素（cAMP、PKA）磷酸化而活化；胰島素讓它失活。", "e": "空腹、運動時脂肪酸被放進血液給肌肉用。", "m": "「激素敏感」：看激素臉色——餓了開、吃飽關。", "en": "hormone-sensitive lipase|激素敏感性脂解酶;adipose triglyceride lipase|脂肪三酸甘油酯脂解酶;lipolysis|脂解作用"}, "carnitine": {"t": "肉鹼穿梭 carnitine shuttle", "d": "把長鏈脂肪酸送進粒線體的接駁車。", "w": "粒線體外膜（CPT-I）、內膜（轉位酶、CPT-II）。", "f": "脂醯輔酶 A 換成脂醯肉鹼才能穿過內膜，進去再換回脂醯輔酶 A 做 β-氧化。", "e": "短鏈、中鏈脂肪酸不需要肉鹼，可直接進入。", "m": "CPT-I 被 malonyl-CoA 抑制：做脂肪時不燒脂肪。", "en": "carnitine|肉鹼;carnitine palmitoyltransferase I|肉鹼棕櫚醯轉移酶 I;malonyl-CoA|丙二醯輔酶 A"}, "betaox": {"t": "β-氧化 beta-oxidation", "d": "把脂肪酸每次切下 2 個碳的燃燒過程。", "w": "粒線體基質（極長鏈先在過氧化體切短）。", "f": "每輪產生 1 FADH₂、1 NADH、1 乙醯輔酶 A，約 14 ATP。", "e": "棕櫚酸 16 碳：7 輪、8 乙醯輔酶 A，約 106 ATP。", "n": "在 β 碳（第 3 號碳）氧化。", "m": "氧化（FAD）→ 加水 → 氧化（NAD⁺）→ 硫解。", "en": "beta-oxidation|β-氧化;acyl-CoA dehydrogenase|醯基輔酶 A 去氫酶;thiolase|硫解酶;propionyl-CoA|丙醯輔酶 A"}, "ketone": {"t": "酮體 ketone bodies", "d": "肝臟用多的乙醯輔酶 A 做成、送給別的器官當燃料的小分子。", "w": "肝臟粒線體做；大腦、心臟、肌肉、腎臟用。", "f": "長期飢餓時提供大腦能量，減少蛋白質分解。", "e": "糖尿病酮酸中毒：酮體太多，血液變酸，呼出丙酮水果味。", "m": "三個：乙醯乙酸、β-羥丁酸（最多）、丙酮；肝臟不能用。", "en": "ketone bodies|酮體;acetoacetate|乙醯乙酸;β-hydroxybutyrate|β-羥丁酸;acetone|丙酮;ketoacidosis|酮酸中毒"}, "acc": {"t": "乙醯輔酶 A 羧化酶 ACC", "d": "脂肪酸合成的總開關（限速酶）。", "w": "細胞質（肝臟、脂肪組織）。", "f": "乙醯輔酶 A＋CO₂ → malonyl-CoA；需要生物素和 ATP。", "e": "吃太多醣：胰島素高、檸檬酸多 → ACC 打開 → 做脂肪。", "m": "檸檬酸、胰島素開；升糖素、AMPK、長鏈脂醯輔酶 A 關。", "en": "acetyl-CoA carboxylase|乙醯輔酶 A 羧化酶;biotin|生物素;fatty acid synthase|脂肪酸合成酶;palmitate|棕櫚酸"}, "srebp": {"t": "SREBP 固醇調節元件結合蛋白", "d": "看細胞膽固醇夠不夠、決定要不要多做膽固醇的轉錄因子。", "w": "平常在內質網，膽固醇少時移到細胞核。", "f": "打開 HMG-CoA 還原酶、LDL 受體等基因。", "e": "吃 statin → 肝細胞膽固醇變少 → SREBP 增加 LDL 受體 → 血中 LDL 下降。", "m": "膽固醇少 → SREBP 進核 → 多做、多收。", "en": "sterol regulatory element-binding protein|固醇調節元件結合蛋白;HMG-CoA reductase|HMG-CoA 還原酶;statin|史他汀;LDL receptor|LDL 受體"}, "adipo": {"t": "脂聯素 adiponectin", "d": "脂肪細胞分泌、讓身體對胰島素更敏感的激素。", "w": "脂肪組織分泌，作用在肝臟、骨骼肌。", "f": "增加胰島素敏感性和脂肪酸 β-氧化，抗發炎。", "e": "肥胖、第 2 型糖尿病的人脂聯素反而偏低。", "m": "脂肪越多、脂聯素越少（負相關）；瘦體素則相反。", "en": "adiponectin|脂聯素;leptin|瘦體素;adipokine|脂肪激素;insulin sensitivity|胰島素敏感性"}},IDX={"a-i": "793e3c747e", "acat": "985d2ad2ba", "acc": "e667d97c6b", "acp": "5de0048452", "acth": "5b98065a92", "ala": "0736379379", "amp": "3b7cc3743d", "ampk": "b47c6a5697", "atgl": "08d8e7ed43", "atp": "0fbae538fe", "adrenocorticotropic hormone": "871ac3ab8b", "apo": "4718b51704", "apob-100": "47ba0cd95a", "apoc": "a943bbc0a9", "apod": "27b8e1538d", "apoe": "5eed3a33eb", "c-ii": "556ad3c963", "cox": "8af91f48d8", "cpt-i": "083d3da0f0", "cpt-ii": "fa7393c81d", "coa": "dcf6225dee", "dag": "aef99b7b0f", "dha": "c70b0704f6", "dhap": "2e42c489d1", "epa": "94797b522c", "epinephrine": "39e38c19ca", "fad": "ece3b16d15", "glp": "714c95315b", "glp-1": "32e7ded370", "glucagon": "b2e06d877b", "hdl": "77fc922fe8", "hmb": "ad12ae5d12", "hmg coa reductase": "a5f8c11975", "hmg-coa": "05f5f34d61", "hmg-coa lyase": "6591852115", "hmg-coa reductase": "a5f8c11975", "hsl": "e1da855056", "happy": "ef97b40b22", "insulin": "9db488ea44", "lcat": "74b46cc3dc", "ldl": "ac33dfac8a", "ldl receptor": "e39802b9d2", "lox": "07a3872782", "lpl": "ea7e87737f", "lt": "deccf6f9b4", "lxr": "813ee9d837", "leukotriene c4": "260df5e034", "lousy": "bf003b5543", "nadh": "9684ca2ab1", "nadph": "a3df9b09ef", "paf": "62628127cd", "pc": "591adf04ff", "pep carboxykinase": "36438ed3bc", "pepck": "c029c4043b", "pg": "6683ff3bba", "pgi": "194ba18f94", "pka": "38ecefb428", "ppar": "97e6745822", "pparγ": "5cd269d4c4", "prostaglandin e2": "cd43d488e8", "prostaglandin i2": "f2f1d790c3", "s-adenosylmethionine": "62ea991814", "scfa": "0c8f6e828f", "srebp": "7d3974c583", "tca": "71903641c4", "tg": "ba41dc289c", "tx": "e77f3541b1", "tzd": "b95d344950", "thromboxane a2": "d78a40e041", "vldl": "cc2eaccba9", "acetoacetate": "ea1fe40fc2", "acetone": "d6b0054ebc", "acetyl coa carboxylase": "ace62fd283", "acetyl-coa": "19f164fcf7", "acetyl-coa carboxylase": "ace62fd283", "activator": "976ea5525b", "acyl carrier protein": "c63e9cb0eb", "acyl carrier protein, acp": "ae1d2d905f", "acyl-coa": "5438bf14f6", "acyl-coa dehydrogenase": "b13ccbbbfa", "adipokine": "1e050b7631", "adiponectin": "e85421411a", "adipose triglyceride lipase": "ee88a430db", "adrenal catecholamine": "d50f9493ec", "aldosterone": "72540019d2", "apoa-i": "8a7b334ef0", "apob-48": "be8243389d", "apoc-ii": "277dc5e2af", "apolipoprotein": "231c8b3446", "apolipoprotein a-1": "5f4f314fa7", "apolipoprotein b-100": "8d7d93f88a", "apolipoprotein b-48": "494ec61446", "apolipoprotein c-2": "a74b3f0aa4", "apolipoprotein c-ii": "b82bf2b6c9", "apolipoprotein e": "e176eb5771", "arachidonic acid": "bd2fb56a99", "basophils": "d6410ee1a4", "beta-oxidation": "2a416c575f", "bile acid": "788fecc28f", "biliary cholesterol": "3f6f157662", "biotin": "3121dc8f0c", "camp": "b619bc7fb7", "carnitine": "2bc8ff75f4", "carnitine acyltransferase": "9bb74fdcce", "carnitine palmitoyltransferase i": "5d580501f1", "carnitine shuttle": "4a9f631692", "cephalin": "12a92ffecc", "ceramide": "7dc0f92fb8", "cholecalciferol": "8f03b5a0b8", "cholesterol": "6b2aa5ed34", "cholesteryl ester": "d1acbb0336", "choline": "455533906f", "chylomicron": "528870913c", "colipase": "0c6e58ca6b", "connexin": "70f30451b0", "connexin-dependent endocytosis": "a32a4aa542", "cortisol": "f375dc4039", "cortisone": "949e62025a", "cycle": "9a4c07402c", "cyclooxygenase": "f3e41a9ae7", "cytidine diphosphate": "8f2c5c957f", "desaturase": "705e00df60", "diacylglycerol": "2a7613e72e", "dihydroxyacetone phosphate": "954346d2b3", "eicosanoids": "d7858cb259", "elongase": "491b0b44ec", "essential fatty acid": "de8ec6a3f4", "estradiol": "0a5c943f04", "estrogen": "36b63c4f01", "ethanolamine": "f8d46fa981", "ether lipid": "bff1e3ad4e", "fatty acid synthase": "0c882c0445", "fatty acyl-coa": "66901738a5", "fatty acyl-coa synthetase": "73f7ee03ca", "ganglioside": "8ac15d2c51", "gastric lipase": "df1cf67351", "glycerol-3-phosphate": "fd93f58f13", "glycerol-3phosphate": "3a07b38e09", "glyceroneogenesis": "7507600ee0", "growth hormone": "e1890d3ec0", "high-density lipoprotein": "758468d3cc", "hormone": "071122295b", "hormone sensitive lipase": "290648673a", "hormone-sensitive lipase": "290648673a", "hydroxy-3-methylglutaryl-coa": "25cd490fc9", "inositol": "b8a55260a0", "inositol 1,4,5-triphosphate": "b778cad149", "insulin sensitivity": "258057e958", "ketoacidosis": "fc070a4ba8", "ketone bodies": "688f4b8c60", "lecithin": "fdab690632", "lecithin-cholesterol acyltransferase": "ab96e545a9", "leptin": "eb7afe3ccb", "linoleic acid": "6f5d040603", "lipase": "907db76836", "lipolysis": "ea6670e945", "lipoprotein lipase": "d2d130fc4e", "liver x receptor": "25dfebb1ac", "low atp levels": "a7aeb29a7e", "lysolecithin": "eb19346e0f", "malonyl-coa": "148400fabe", "micelle": "d4b025ff3b", "monoacylglycerol lipase": "d202f20995", "oxidation": "413f3a95ae", "oxysterol": "c8a809016e", "palmitate": "6e4ab52b52", "pancreatic lipase": "071cec0db8", "peroxisome proliferator activator receptor": "11b39c9337", "phosphatase": "2d0303975d", "phosphatidic acid": "8d20abec72", "phosphatidylcholine": "0543604f71", "phosphatidylglycerol": "7751e89637", "phospholipase": "4b9dd91a41", "phospholipid": "dc0d4ba948", "phytosterol": "ee3083fe92", "plasmalogen": "d97b4d1397", "platelet-activating factor, paf": "5f21e88a22", "precursor": "492f26f3a5", "pregnenolone": "8ccd950e62", "prolactin": "2646324a5f", "propionyl-coa": "f0f9985b63", "protein kinase a": "959d76c7a2", "reverse cholesterol transport": "5919f84c87", "serotonin": "00835b7765", "short-chain fatty acids, scfa": "f051186a4e", "sitosterol": "1172f2e4b1", "sn-1": "125fc99f42", "sn-3": "9d5acda523", "sn1": "a60714c69f", "sn3": "f69392e5fd", "sphingolipid": "9600640abb", "sphingosine": "23d9665fe9", "statin": "1ca021554f", "sterol regulatory element-binding protein": "2c9858a62c", "sterol regulatory element-binding proteins": "6602fea204", "thiazolidinediones": "d6e817616c", "thiolase": "40e1625bd6", "transcriptional expression": "f16d1c15dd", "triacylglycerol lipase": "6411f83333", "triglyceride": "c4d2a362ae", "triphosphate": "515f4ef28d", "uptake": "b2ab0aa875", "vitamin d3": "4ca7af0987", "α-linolenic acid": "30ea76f1df", "β-3-hydroxybutyrate dehydrogenase": "cfcc93a30b", "β-3-ketoacyl-coa transferase": "adb2a829d9", "β-estradiol": "e6826e2b47", "β-hydroxybutyrate": "84d2c05502", "β-hydroxybutyrate dehydrogenase": "13117f7575", "β-hydroxybutyric acid": "2e316e6166", "β-hydroxylmethylbutyrate": "b961d02430", "β-hydroxymethylbutyrate": "63e968dce6", "β-hydroxymethylbutyric acid": "981064ded2", "β-ketoacyl-coa transferase": "fc95259319", "β-oxidation": "2a416c575f", "β-sitosterol": "7cba4be912"},SECN={"3.1": "脂質的種類與必需脂肪酸", "3.2": "消化吸收與脂蛋白", "3.3": "脂解與 β-氧化", "3.4": "酮體", "3.5": "脂肪酸與三酸甘油酯合成", "3.6": "膽固醇", "3.7": "脂質訊號與脂肪激素"};
+/* 生化導讀共用：名詞小卡、英文發音、每節國考題（作答＋紀錄）、本章測驗 */
+var L='ABCD',M={};D.forEach(function(d){M[d.id]=d});
+var KEY='bio-'+CH_NO,S={},W={},H=[];
+try{S=JSON.parse(localStorage.getItem(KEY)||'{}');W=JSON.parse(localStorage.getItem(KEY+'-last')||'{}');H=JSON.parse(localStorage.getItem(KEY+'-tests')||'[]')}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S));localStorage.setItem(KEY+'-last',JSON.stringify(W));localStorage.setItem(KEY+'-tests',JSON.stringify(H))}catch(e){}}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+
+/* ---------- 英文發音（預錄音檔，第一次用時才下載） ---------- */
+var RUN=/[A-Za-zα-ωΔ][A-Za-z0-9α-ωΔ'’\-,:\/\.₀-₉⁰-⁹⁺⁻]*(?:\s[A-Za-z0-9α-ωΔ][A-Za-z0-9α-ωΔ'’\-,:\/\.₀-₉⁰-⁹⁺⁻]*)*/g;
+function trimRun(w){return w.replace(/^[\s,.:\/\-]+|[\s,.:\/\-]+$/g,'')}
+function enw(s){s=String(s);var out='',last=0;s.replace(RUN,function(m,i){var w=trimRun(m),j=i+m.indexOf(w),k=IDX[w.toLowerCase()];
+  if(!k||!w)return m;out+=esc(s.slice(last,j+w.length))+'<button class="sp" data-k="'+k+'" aria-label="發音">🔊<\/button>';last=j+w.length;return m});return out+esc(s.slice(last))}
+var audState=0,audWait=[],curA=null;
+function loadAud(cb){if(window.BIO_AUD&&BIO_AUD[CH_NO])return cb&&cb();if(cb)audWait.push(cb);if(audState)return;audState=1;var sc=document.createElement('script');sc.src='bio_aud_'+CH_NO+'.js';
+  sc.onload=function(){var w=audWait;audWait=[];w.forEach(function(f){f()})};sc.onerror=function(){audState=0;var w=audWait;audWait=[];w.forEach(function(f){f(true)})};document.head.appendChild(sc)}
+function playKey(k,btn,done){loadAud(function(){var A=window.BIO_AUD&&BIO_AUD[CH_NO],b=A&&A[k];
+  if(!b){if(done)done();return}try{if(curA)curA.pause()}catch(e){}var a=new Audio('data:audio/mpeg;base64,'+b);curA=a;if(btn)btn.classList.add('play');
+  var fin=function(){if(btn)btn.classList.remove('play');if(done){var d=done;done=null;d()}};a.onended=a.onerror=fin;var p=a.play();if(p&&p.catch)p.catch(fin)})}
+/* 內文的 <i class="en-term"> 和 名詞小卡英文：加上 🔊 */
+function addSay(root){(root||document).querySelectorAll('i.en-term').forEach(function(el){if(el.dataset.done)return;el.dataset.done=1;el.innerHTML=enw(el.textContent)})}
+
+/* ---------- 名詞小卡 ---------- */
+var sheet=document.createElement('div');sheet.id='glsheet';sheet.innerHTML='<div class="glbox"><button class="glx" aria-label="關閉">✕<\/button><div class="glin"><\/div><\/div>';document.body.appendChild(sheet);
+var GLAB=[['d','白話','n1'],['w','在哪裡','n2'],['f','做什麼','n3'],['e','例子','n4'],['n','名稱由來','n5'],['m','記法','n7']];
+function openGl(id){var g=GL[id];if(!g)return;var h='<div class="glt">'+esc(g.t)+'<\/div>';
+  GLAB.forEach(function(x){if(g[x[0]])h+='<div class="glrow"><span class="gllab '+x[2]+'">'+x[1]+'<\/span><div>'+enw(g[x[0]])+'<\/div><\/div>'});
+  if(g.en){h+='<div class="glrow"><span class="gllab n8">國考英文<\/span><div class="saybar">'+g.en.split(';').map(function(p){var a=p.split('|'),k=IDX[a[0].toLowerCase()];
+    return '<button class="say"'+(k?' data-k="'+k+'"':'')+'>'+esc(a[0])+(k?' 🔊':'')+' <small class="sayzh">'+esc(a[1]||'')+'<\/small><\/button>'}).join('')+'<\/div><\/div>'}
+  sheet.querySelector('.glin').innerHTML=h;sheet.classList.add('show');sheet.dataset.id=id}
+function closeGl(){sheet.classList.remove('show')}
+
+/* ---------- 每節國考題 ---------- */
+function expHtml(d,p){var ok=d.a.indexOf(p)>=0;
+  return '<div class="exp"><div class="v '+(ok?'ok':'no')+'">'+(ok?'答對了':'答錯了，正確答案是 '+d.a.split('').join('、'))+'<\/div><p>'+enw(d.e)+'<\/p><ul>'+d.x.map(function(s){return '<li>'+enw(s)+'<\/li>'}).join('')+'<\/ul>'
+   +(d.g&&d.g.length?'<div class="glz"><b>英文中譯<\/b>：'+d.g.map(function(g){return enw(g[0])+' ＝ '+esc(g[1])}).join('；')+'<\/div>':'')
+   +(d.w?'<div class="warn">註：'+enw(d.w)+'<\/div>':'')+'<\/div>'}
+function qHtml(d,p){var h='<div class="lb">'+esc(d.l)+'<\/div><div class="tp">考點：'+esc(d.t)+'<\/div><div class="st">'+enw(d.q)+'<\/div>'+(d.fig?'<div class="fig">附圖說明（原卷是圖，改寫成文字）：'+enw(d.fig)+'<\/div>':'');
+  d.o.forEach(function(o,i){var c='';if(p!==undefined){if(d.a.indexOf(L[i])>=0)c=' ok';else if(L[i]===p)c=' no'}h+='<div class="o'+c+'" role="button" tabindex="0" data-i="'+i+'"><b>'+L[i]+'<\/b>'+enw(o)+'<\/div>'});
+  if(p!==undefined)h+=expHtml(d,p);return h}
+function draw(el){var d=M[el.dataset.id],p=S[d.id];el.innerHTML=qHtml(d,p);el.classList.toggle('done',p!==undefined);el.classList.toggle('wrong',W[d.id]===false)}
+function secCount(){document.querySelectorAll('.qs').forEach(function(box){var qs=box.querySelectorAll('.q'),n=0,c=0;qs.forEach(function(q){var p=S[q.dataset.id];if(p!==undefined){n++;if(M[q.dataset.id].a.indexOf(p)>=0)c++}});
+  var t=box.parentElement.querySelector('.qhead .cnt');if(t)t.textContent=n?'已做 '+n+'／'+qs.length+'，答對 '+c:'共 '+qs.length+' 題'})}
+function answer(el,i){var id=el.dataset.id;if(S[id]!==undefined)return;var d=M[id];S[id]=L[i];W[id]=d.a.indexOf(L[i])>=0;save();draw(el);secCount();if(window.bioLis)bioLis.answered(el)}
+document.querySelectorAll('main .q').forEach(draw);secCount();addSay();
+
+document.addEventListener('click',function(e){
+  var sp=e.target.closest('.sp,.say[data-k]');if(sp){e.preventDefault();e.stopPropagation();playKey(sp.dataset.k,sp);return}
+  var g=e.target.closest('[data-gl]');if(g&&!e.target.closest('#tm')){e.preventDefault();openGl(g.dataset.gl);return}
+  if(e.target.closest('.glx')||e.target===sheet){closeGl();return}
+  var o=e.target.closest('main .q .o');if(o){answer(o.closest('.q'),+o.dataset.i);return}
+  var r=e.target.closest('.redo');if(r){r.closest('.quiz').querySelectorAll('.q').forEach(function(el){delete S[el.dataset.id];draw(el)});save();secCount();return}
+  var tb=e.target.closest('[data-test]');if(tb){Test.open(tb.dataset.test);return}
+},true);
+
+/* ---------- 📝 本章測驗 ---------- */
+var Test=(function(){var box=document.createElement('div');box.id='tm';box.innerHTML='<div class="in"><\/div>';document.body.appendChild(box);var inn=box.firstChild,cfg={r:'all',n:10},list=[],k=0,ans={};
+  function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+  function pool(){var r=cfg.r;return D.filter(function(d){if(r==='all')return true;if(r==='wrong')return W[d.id]===false;if(r==='todo')return S[d.id]===undefined;return d.s===r})}
+  function rname(r){if(r==='all')return '本章全部';if(r==='wrong')return '答錯過的';if(r==='todo')return '還沒做過的';return r+' '+(SECN[r]||'')}
+  function top(t){return '<div class="top"><b>'+t+'<\/b><button data-x="close">✕ 關閉<\/button><\/div>'}
+  function setup(){var h=top('📝 '+CH_TITLE+' 測驗')+'<p class="lead2">一題一題作答，答錯會馬上看到說明；做完會記錄分數。<\/p><h4>範圍<\/h4><div class="pick" data-g="r">';
+    [['all','本章全部'],['wrong','只考答錯過的'],['todo','還沒做過的']].forEach(function(x){h+='<button data-v="'+x[0]+'"'+(cfg.r===x[0]?' class="on"':'')+'>'+x[1]+'<\/button>'});
+    h+='<\/div><div class="pick" data-g="r">';Object.keys(SECN).forEach(function(s){h+='<button data-v="'+s+'"'+(cfg.r===s?' class="on"':'')+'>'+s+' '+SECN[s]+'<\/button>'});
+    h+='<\/div><h4>題數<\/h4><div class="pick" data-g="n">';[10,20,0].forEach(function(n){h+='<button data-v="'+n+'"'+(cfg.n===n?' class="on"':'')+'>'+(n?n+' 題':'全部')+'<\/button>'});
+    var P=pool().length;h+='<\/div><p class="lead2">這個範圍有 <b>'+P+'<\/b> 題，順序會打亂。<\/p><button class="go" data-x="start"'+(P?'':' disabled')+'>開始測驗<\/button>';
+    if(H.length){h+='<h4>成績紀錄<\/h4><table class="hist">';H.slice(-20).reverse().forEach(function(x){h+='<tr><td>'+x.d+'<\/td><td>'+esc(x.r)+'<\/td><td><b>'+x.c+'／'+x.n+'<\/b>（'+Math.round(x.c/x.n*100)+' 分）<\/td><\/tr>'});h+='<\/table><p><button class="redo2" data-x="clrh">清除成績紀錄<\/button><\/p>'}
+    inn.innerHTML=h}
+  function show(){var d=list[k],p=ans[d.id];var h=top('第 '+(k+1)+'／'+list.length+' 題')+'<div class="tprog"><i style="width:'+(k/list.length*100)+'%"><\/i><\/div><div class="q" data-id="'+d.id+'">'+qHtml(d,p)+'<\/div>';
+    if(p!==undefined)h+='<button class="go" data-x="next">'+(k+1<list.length?'下一題 →':'看成績')+'<\/button>';inn.innerHTML=h;box.scrollTop=0}
+  function finish(){var c=0,wr=[];list.forEach(function(d){if(d.a.indexOf(ans[d.id])>=0)c++;else wr.push(d)});var t=new Date(),ds=(t.getMonth()+1)+'/'+t.getDate()+' '+('0'+t.getHours()).slice(-2)+':'+('0'+t.getMinutes()).slice(-2);
+    H.push({d:ds,r:rname(cfg.r),n:list.length,c:c});if(H.length>100)H=H.slice(-100);save();
+    var h=top('測驗結果')+'<div class="score">'+c+'／'+list.length+'<\/div><p style="text-align:center">'+Math.round(c/list.length*100)+' 分　'+esc(rname(cfg.r))+'<\/p>';
+    if(wr.length)h+='<h4>答錯的題目（點一下看說明）<\/h4><ol class="wl">'+wr.map(function(d){return '<li><a href="#" data-w="'+d.id+'">'+esc(d.l)+'：'+esc(d.t)+'<\/a><\/li>'}).join('')+'<\/ol><button class="go" data-x="retry">只重考這 '+wr.length+' 題<\/button>';
+    else h+='<p style="text-align:center">全部答對！<\/p>';h+='<button class="go gray" data-x="setup">回到測驗設定<\/button>';inn.innerHTML=h;box.scrollTop=0;list._wr=wr}
+  box.addEventListener('click',function(e){var b=e.target.closest('button,a,.o');if(!b||b.classList.contains('sp'))return;
+    var g=b.parentElement&&b.parentElement.dataset.g;if(g){cfg[g]=g==='n'?+b.dataset.v:b.dataset.v;setup();return}
+    var x=b.dataset.x;
+    if(x==='close'){box.classList.remove('show');document.body.style.overflow='';document.querySelectorAll('main .q').forEach(draw);secCount();return}
+    if(x==='start'){list=shuffle(pool().slice());if(cfg.n)list=list.slice(0,cfg.n);k=0;ans={};show();return}
+    if(x==='next'){k++;if(k<list.length)show();else finish();return}
+    if(x==='retry'){list=shuffle(list._wr.slice());k=0;ans={};show();return}
+    if(x==='setup'){setup();return}
+    if(x==='clrh'){if(confirm('清除這一章的測驗成績紀錄？')){H=[];save();setup()}return}
+    if(b.dataset.w){e.preventDefault();var d=M[b.dataset.w],div=b.parentElement.querySelector('.q');if(div){div.remove();return}div=document.createElement('div');div.className='q';div.innerHTML=qHtml(d,ans[d.id]);b.parentElement.appendChild(div);return}
+    if(b.classList.contains('o')){var d2=list[k];if(ans[d2.id]!==undefined)return;var p=L[+b.dataset.i];ans[d2.id]=p;W[d2.id]=d2.a.indexOf(p)>=0;if(S[d2.id]===undefined)S[d2.id]=p;save();show()}});
+  return {open:function(r){cfg.r=r||'all';box.classList.add('show');document.body.style.overflow='hidden';setup()}}})();
+
+/* 🎧 聽讀：參考《人體生理學導讀》的聽讀模式。整頁連續念；按 🎤 可以打斷說指令；國考題照原文念（英文用英文發音）。 */
+(function(){
+  var ss=window.speechSynthesis,SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+  var segs=[],cur=-1,state='off',rate=1,voice=null,voiceName='',cont=true,qmode='auto',micOn=true,rec=null,recTries=0,queue=[],afterSpeak=null,gapT=null,asked=false,wake=null,bar=null,waitQ=null;
+  try{rate=+localStorage.getItem('bioLisRate')||1;cont=localStorage.getItem('bioLisCont')!=='0';qmode=localStorage.getItem('bioLisQ')||'auto';voiceName=localStorage.getItem('bioLisVoice')||'';micOn=localStorage.getItem('bioLisMic')!=='0'}catch(_){}
+  function st(k,v){try{localStorage.setItem(k,v)}catch(_){}}
+
+  /* ---------- 文字轉成念的句子 ---------- */
+  var MAP=[[/NADH\s*[＋+]\s*H\+/g,'NADH 加氫離子'],[/NADP\+/g,'NADP'],[/NAD\+/g,'NAD'],[/Na\+/g,'鈉離子'],[/K\+/g,'鉀離子'],[/H\+/g,'氫離子'],[/NAD⁺/g,'NAD'],[/NADP⁺/g,'NADP'],[/Na⁺\/K⁺/g,'鈉鉀'],[/Na⁺/g,'鈉離子'],[/K⁺/g,'鉀離子'],[/Ca²⁺/g,'鈣離子'],[/Mg²⁺/g,'鎂離子'],[/Fe²⁺/g,'亞鐵離子'],[/Zn²⁺/g,'鋅離子'],[/Mn²⁺/g,'錳離子'],[/Cu²⁺/g,'銅離子'],[/Fe³⁺/g,'三價鐵離子'],[/Cl⁻/g,'氯離子'],[/H⁺/g,'氫離子'],[/HCO₃⁻/g,'碳酸氫根'],
+    [/CO₂/g,'二氧化碳'],[/H₂O₂/g,'過氧化氫'],[/H₂O/g,'水'],[/PO₂/g,'氧分壓'],[/O₂/g,'氧氣'],[/NH₃/g,'氨'],[/COO⁻/g,'羧酸根'],[/–COOH|-COOH/g,'羧基'],[/–OH|-OH/g,'羥基'],[/–SH|-SH/g,'硫醇基'],
+    [/M⁻¹s⁻¹/g,'每莫耳每秒'],[/s⁻¹|sec⁻¹/g,'每秒'],[/mol\/L/g,'莫耳每公升'],[/kJ\/mol/g,'千焦耳每莫耳'],[/mmHg/g,'毫米汞柱'],[/\bmL\b/g,'毫升'],[/°C/g,'度'],
+    [/⇌/g,'可逆變成'],[/→/g,'，變成'],[/←/g,'，來自'],[/↑/g,'增加'],[/↓/g,'減少'],[/≈|≒/g,'約'],[/＞|>/g,'大於'],[/＜|<\/g,'小於'],[/(\d)\s*[–\-～~]\s*(\d)/g,'$1到$2'],[/×/g,'乘以'],[/÷/g,'除以'],[/＋/g,'加'],[/＝|=/g,'等於'],[/／/g,'或'],[/\bvs\.?\b/gi,'相對於'],
+    [/α/g,'阿法'],[/β/g,'貝塔'],[/γ/g,'伽瑪'],[/δ/g,'德爾塔'],[/ω/g,'歐米伽'],[/Δ/g,'德爾塔'],[/′/g,'撇'],
+    [/[₀-₉]/g,function(c){return '0123456789'['₀₁₂₃₄₅₆₇₈₉'.indexOf(c)]}],[/[⁰¹²³⁴⁵⁶⁷⁸⁹]/g,function(c){return '0123456789'['⁰¹²³⁴⁵⁶⁷⁸⁹'.indexOf(c)]}],[/[⁺⁻]/g,''],
+    [/[✓]/g,'對，'],[/[✕]/g,'錯，'],[/💡|📌|⚠|🔊|•|·/g,''],[/[|｜]/g,'，']];
+  // 講義（非考題）：括號裡全是英文就略過，其他括號改成逗號
+  function sayNote(t){for(var g=0;g<3;g++)t=t.replace(/[（(]([^（）()]*)[）)]/g,function(m,x){x=x.trim();if(!/[一-鿿]/.test(x))return '';return '，'+x+'，'});
+    return fix(t)}
+  // 考題：照原文念，括號改成停頓
+  function sayExam(t){t=t.replace(/[（(]/g,'，').replace(/[）)]/g,'，');return fix(t)}
+  function fix(t){MAP.forEach(function(p){t=t.replace(p[0],p[1])});
+    t=t.replace(/[，、]\s*。/g,'。').replace(/([？！。；])\s*[。，]/g,'$1');return t.replace(/，\s*([。；：！？、」])/g,'$1').replace(/(，\s*){2,}/g,'，').replace(/^[，、\s]+/,'').replace(/\s+/g,' ').trim()}
+  function tidy(t){return t.replace(/[，、]\s*。/g,'。').replace(/([？！。；])\s*[。，]+/g,'$1').replace(/。{2,}/g,'。')}
+  function plain(el){var c=el.cloneNode(true);c.querySelectorAll('.sp,.en-term,.en,button,svg').forEach(function(x){x.remove()});c.querySelectorAll('br').forEach(function(x){x.replaceWith(plain.br||' ')});return c.textContent}
+
+  /* ---------- 把整頁切成一段一段（參考人體生理學導讀） ---------- */
+  var NUM='一二三四五六七八九十';
+  var SEL='h2,.lead>div,.lead,.oneline,.think,h3,p,li,.eg,.nut,.warn,tr,figcaption,.path .step,.path .arr,.q';
+  function rowText(tr){var cs=tr.cells;if(!cs.length||[].every.call(cs,function(c){return c.tagName==='TH'}))return '';var tb=tr.closest('table'),hd=tb.rows[0],lab=[].map.call(hd.cells,function(c){return sayNote(plain(c).replace(/[（(][^）)]*[）)]/g,''))});
+    var first=tr===tb.rows[1];return (first?'我們用表格整理一下。':'')+[].map.call(cs,function(c,i){var v=sayNote(plain(c)).replace(/[。，\s]+$/,'');if(!v||v==='—')return '';return i===0?v+'，':(lab[i]&&cs.length>2?lab[i]+'是':'')+v+'。'}).join('').replace(/。，/g,'，').replace(/。{2,}/g,'。')}
+  function collect(){var out=[],main=document.querySelector('main'),h3n=0,pn=0;
+    var all=[].slice.call(main.querySelectorAll(SEL)).filter(function(el){return !el.closest('nav.toc,.qhead,.sum ~ ul,#tm')&&!(el.closest('.q')&&!el.classList.contains('q'))&&!(el.tagName==='P'&&el.closest('li,td,.eg,.nut,.warn,.lead,.sum'))&&!(el.tagName==='LI'&&el.closest('.q'))});
+    all=all.filter(function(el){return !(el.matches('.lead')&&el.querySelector('div'))});var set=new Set(all);
+    all=all.filter(function(el){var inner=el.querySelectorAll(SEL);for(var i=0;i<inner.length;i++)if(set.has(inner[i])&&inner[i]!==el&&!el.classList.contains('q'))return false;return true});
+    all.forEach(function(el,idx){var t='',kind='n',tag=el.tagName;
+      if(tag==='H2'){var no=el.querySelector('.no');var c=el.cloneNode(true);var n0=c.querySelector('.no');if(n0)n0.remove();var ti=sayNote(plain(c));
+        if(/本章地圖/.test(ti))t='我們先看這一章的地圖。';else if(/重點整理/.test(ti))t='最後，我們把這一章的重點整理一下。';else t=no?'好，我們進入第 '+no.textContent.trim()+' 節，'+ti+'。':'我們來看，'+ti+'。'}
+      else if(el.matches('.lead>div')){var c2=el.cloneNode(true);c2.querySelectorAll('.lt').forEach(function(x){var q=x.textContent.trim();x.textContent=/^這節要說明什麼/.test(q)?'這一節要講什麼呢？':/^為什麼/.test(q)?q.replace(/？?$/,'？'):q+'，'});t=sayNote(c2.textContent)}
+      else if(el.matches('.lead'))t=sayNote(plain(el).replace(/^破題\s*/,''));
+      else if(el.matches('.oneline'))t='簡單講一句話，'+sayNote(plain(el));
+      else if(el.matches('.think'))t='先想一個問題喔，'+sayNote(plain(el));
+      else if(tag==='H3'){var ti3=sayNote(plain(el));t=['接下來看「'+ti3+'」。','再來講「'+ti3+'」。','下一個重點，「'+ti3+'」。','我們來看「'+ti3+'」。'][h3n++%4]}
+      else if(el.matches('p.core'))t='先講重點，'+sayNote(plain(el));
+      else if(tag==='P'){t=sayNote(plain(el));if(/^V₀|^1\/V₀|^E ＋/.test(plain(el).trim()))t='公式是，'+t}
+      else if(tag==='LI'){var list=el.parentElement,items=[].filter.call(list.children,function(x){return x.tagName==='LI'}),k=items.indexOf(el),n=items.length;
+        t=(n<2?'':k===0?(n>=3?'分幾點來說。首先，':''):k===n-1?'最後，':['再來，','另外，','還有，'][k%3])+sayNote(plain(el))}
+      else if(el.matches('.eg,.nut,.warn')){var bt=el.querySelector('b.t'),lb=bt?bt.textContent.trim():'',c3=el.cloneNode(true);var b3=c3.querySelector('b.t');if(b3)b3.remove();
+        t=(/易混淆/.test(lb)?'這裡很容易搞混喔，':/營養連結/.test(lb)?'跟營養學連起來看，':/算算看/.test(lb)?'我們來算算看，':/考試/.test(lb)?'考試怎麼考呢？':lb?lb+(/[？?]$/.test(lb)?'':'，'):'')+sayNote(plain(c3).replace(/^[：:]\s*/,''))}
+      else if(tag==='TR')t=rowText(el);
+      else if(tag==='FIGCAPTION')t='我們看一下圖，'+sayNote(plain(el));
+      else if(el.matches('.path .step')){plain.br='。';t=sayNote(plain(el).replace(/^(\d\.\d)/,'第 $1 節，'));plain.br=''}
+      else if(el.matches('.path .arr'))t='接著，'+sayNote(plain(el).replace(/^[\s↓]+/,''));
+      else if(el.classList.contains('q'))kind='q';
+      if(kind==='q'||t.replace(/[，。\s]/g,'').length>1)out.push({el:el,kind:kind,text:t,sig:el.dataset.id||(tag+'|'+plain(el).replace(/\s/g,'').slice(0,24))})});
+    return out}
+  function qIntro(d){var m=d.l.match(/^(\d+)-(\d)\s*(營養學)?\s*第\s*(\d+)\s*題/);return '我們來做國考題。'+(m?m[1]+' 年第'+NUM[+m[2]-1]+'次'+(m[3]?'營養學':'')+'，第 '+m[4]+' 題。':'')}
+  function qText(d){var t=sayExam(d.q)+'。';if(d.fig)t+='附圖說明，'+sayNote(d.fig)+'。';d.o.forEach(function(o,i){t+='選項 '+'ABCD'[i]+'，'+sayExam(o)+'。'});return tidy(t)}
+  function expText(d,p){var ok=p===undefined?null:d.a.indexOf(p)>=0;var t=(ok===null?'':(ok?'答對了！':'答錯了喔。'))+'正確答案是 '+d.a.split('').join('、')+'。'+sayNote(d.e)+'。';
+    d.x.forEach(function(x){var m=x.match(/^([ABCD])\s*([✓✕])\s*(.*)$/);if(m)t+='選項 '+m[1]+(m[2]==='✓'?'，對，':'，錯，')+sayNote(m[3])+'。'});
+    if(d.w)t+='特別注意，'+sayNote(d.w)+'。';return tidy(t)}
+
+  /* ---------- 說話（中文用中文聲音，英文優先用錄好的發音） ---------- */
+  function zhVoices(){var v=(ss&&ss.getVoices())||[];var tw=v.filter(function(x){return /zh[-_]TW|cmn[-_]Hant|zh[-_]Hant/i.test(x.lang)}),ot=v.filter(function(x){return /^(zh|cmn)/i.test(x.lang)&&tw.indexOf(x)<0});
+    var g=function(x){return /Natural|Neural|Online|Premium|Enhanced/i.test(x.name)?0:/Google/i.test(x.name)?1:2};return tw.sort(function(a,b){return g(a)-g(b)}).concat(ot.sort(function(a,b){return g(a)-g(b)}))}
+  function pickVoice(){var z=zhVoices();voice=(voiceName&&z.filter(function(x){return x.name===voiceName})[0])||z[0]||null}
+  var enV=null;function pickEn(){var v=(ss&&ss.getVoices())||[];enV=v.filter(function(x){return /^en[-_]US/i.test(x.lang)&&/Google|Samantha|Aria|Jenny/i.test(x.name)})[0]||v.filter(function(x){return /^en[-_]US/i.test(x.lang)})[0]||v.filter(function(x){return /^en/i.test(x.lang)})[0]||null}
+  if(ss){pickVoice();if(ss.addEventListener)ss.addEventListener('voiceschanged',pickVoice);else ss.onvoiceschanged=pickVoice}
+  var RUN=/[A-Za-zα-ωΔ][A-Za-z0-9α-ωΔ'’\-,:\/\.₀-₉⁰-⁹⁺⁻]*(?:\s[A-Za-z0-9α-ωΔ][A-Za-z0-9α-ωΔ'’\-,:\/\.₀-₉⁰-⁹⁺⁻]*)*/g;
+  function spell(w){return w.split(/\s+/).map(function(x){var up=(x.match(/[A-Z]/g)||[]).length;return (up>=2||(/\d/.test(x)&&up>=1))&&x.length<=8?x.replace(/-/g,'').split('').join(' '):x}).join(' ')}
+  function pieces(t){var out=[];t.split(/(?<=[。！？；])/).forEach(function(p){p=p.trim();if(!p)return;
+      while(p.length>110){var k=p.lastIndexOf('，',110);if(k<20)k=110;out.push(p.slice(0,k+1));p=p.slice(k+1)}if(p)out.push(p)});
+    var res=[];out.forEach(function(c){var last=0;c.replace(RUN,function(m,i){var w=m.replace(/^[\s,.:\/\-]+|[\s,.:\/\-]+$/g,'');if(w.replace(/[^A-Za-z]/g,'').length<2)return m;var j=i+m.indexOf(w);
+        if(j>last)res.push({t:c.slice(last,j)});res.push({t:w,en:true,k:IDX[w.toLowerCase()]});last=j+w.length;return m});if(last<c.length)res.push({t:c.slice(last)})});
+    return res.filter(function(x){return x.en||/[一-鿿0-9]/.test(x.t)})}
+  function speak(text,done){stopRec();ss.cancel();try{curA&&curA.pause()}catch(_){}queue=pieces(text);afterSpeak=done;next()}
+  function busy(){return state==='speaking'||state==='card'}
+  function next(){if(!busy())return;if(!queue.length){var d=afterSpeak;afterSpeak=null;d&&d();return}
+    var it=queue.shift();
+    if(it.en&&it.k&&window.BIO_AUD&&BIO_AUD[CH_NO]&&BIO_AUD[CH_NO][it.k]){playKey(it.k,null,function(){setTimeout(function(){if(busy())next()},60)});return}
+    var u=new SpeechSynthesisUtterance(it.en?spell(it.t):it.t.replace(/、/g,'，'));
+    if(it.en){if(!enV)pickEn();if(enV){u.voice=enV;u.lang=enV.lang}u.rate=Math.max(.6,rate*.9)}else{if(voice){u.voice=voice;u.lang=voice.lang}else u.lang='zh-TW';u.rate=rate}
+    u.onend=function(){setTimeout(function(){if(busy())next()},80)};
+    u.onerror=function(e){if(e.error!=='interrupted'&&e.error!=='canceled'){ui('語音播放失敗（'+e.error+'），請改用 Chrome 開啟。');setTimeout(function(){if(busy())next()},300)}};
+    window._bioU=u;ss.speak(u)}
+
+  /* ---------- 流程 ---------- */
+  function mark(){document.querySelectorAll('.lisnow').forEach(function(x){x.classList.remove('lisnow')});var s=segs[cur];if(!s)return;
+    var det=s.el.closest('details');if(det)det.open=true;
+    s.el.classList.add('lisnow');var r=s.el.getBoundingClientRect();if(r.top<70||r.bottom>innerHeight-180)s.el.scrollIntoView({block:'center',behavior:'smooth'})}
+  function savePos(){var s=segs[cur];if(s)st('bioLisPos'+CH_NO,s.sig)}
+  function clearGap(){if(gapT){clearTimeout(gapT);gapT=null}}
+  function after(){if(cont){var nx=segs[cur+1];gapT=setTimeout(function(){gapT=null;if(state==='speaking')play(cur+1)},nx&&/^H[23]$/.test(nx.el.tagName)?1000:450)}else{state='wait';ui();listen()}}
+  function play(i){clearGap();asked=false;waitQ=null;if(i<0)i=0;
+    if(i>=segs.length){try{localStorage.removeItem('bioLisPos'+CH_NO)}catch(_){}state='card';ui();speak('這一章念完囉，辛苦了！',function(){stop()});return}
+    cur=i;mark();state='speaking';ui();savePos();var s=segs[cur];
+    if(s.kind!=='q')return speak(s.text,after);
+    var d=M[s.el.dataset.id],p=S[d.id];
+    speak(qIntro(d)+qText(d),function(){
+      if(p!==undefined)return speak('你之前選的是 '+p+'。'+expText(d,p),after);
+      if(qmode==='wait'){state='wait';waitQ=s.el;ui('請點選答案，或按 🎤 說「選 A」。');speak0('想好了就選答案。');listen();return}
+      state='card';ui('想一想答案…');gapT=setTimeout(function(){gapT=null;state='speaking';ui();speak(expText(d),after)},3500)})}
+  function speak0(t){var keep=state;state='card';speak(t,function(){state=keep;ui()})}
+  function answeredBy(el){if(state==='off')return;var s=segs[cur];if(!s||s.el!==el)return;var d=M[el.dataset.id];clearGap();waitQ=null;stopRec();state='speaking';ui();speak(expText(d,S[d.id]),after)}
+  function interrupt(){clearGap();ss.cancel();try{curA&&curA.pause()}catch(_){}queue=[];afterSpeak=null;state='wait';asked=true;ui();if(SR&&micOn)listen();else ui('沒有麥克風可用，按 ▶ 繼續。')}
+  function resume(){if(waitQ)return play(cur);play(asked?cur:cur+1)}
+  function nextSection(){for(var i=cur+1;i<segs.length;i++)if(/^H[23]$/.test(segs[i].el.tagName))return play(i);play(segs.length)}
+  function nextQ(){for(var i=cur+1;i<segs.length;i++)if(segs[i].kind==='q')return play(i)}
+  function setRate(r){rate=Math.round(r*100)/100;st('bioLisRate',rate)}
+  function command(raw){var t=raw.replace(/\s/g,'').toUpperCase();ui('聽到：「'+raw+'」');
+    var m=t.match(/(?:選|答案是?|我選)?([ABCD])$/)||t.match(/^(?:選|答案是?|我選)([ABCD]|[一二三四])/);
+    if(m&&waitQ){var i='ABCD'.indexOf(m[1]);if(i<0)i='一二三四'.indexOf(m[1]);var el=waitQ;waitQ=null;answer(el,i);return}
+    var mm=raw.replace(/\s/g,'').match(/(?:什麼是|甚麼是|小卡|解釋)(.+)/)||raw.replace(/\s/g,'').match(/(.+?)(?:是什麼|是甚麼|的意思)/);
+    if(mm){var id=findCard(mm[1]);if(id)return readCard(id);ui('找不到「'+mm[1]+'」的小卡。');return speak0('找不到這張小卡。')}
+    if(/停止|停|結束|關掉|不聽/.test(t))return stop();
+    if(/從頭|重頭|第一段/.test(t))return play(0);
+    if(/上一段|前一段|上一個|回去/.test(t))return play(cur-1);
+    if(/重複|再一次|再念|重念|沒聽清楚|再說一次/.test(t))return play(cur);
+    if(/下一題|跳到題目|做題/.test(t))return nextQ();
+    if(/下一節|下一個標題|跳過/.test(t))return nextSection();
+    if(/快一點|快點|加快/.test(t)){setRate(Math.min(1.6,rate+.15));return play(cur)}
+    if(/慢一點|慢點|放慢/.test(t)){setRate(Math.max(.6,rate-.15));return play(cur)}
+    if(/公布答案|看答案|答案/.test(t)&&waitQ){var s=segs[cur];waitQ=null;state='speaking';return speak(expText(M[s.el.dataset.id]),after)}
+    if(/繼續|下一段|下一個|好|可以|OK|往下|沒事/.test(t))return resume();
+    ui('沒聽懂「'+raw+'」。可以說：繼續、重複、上一段、下一節、下一題、選 A、什麼是○○、停');speak0('沒聽懂，請再說一次。');setTimeout(listen,1800)}
+
+  function findCard(q){var best=null,bl=0;for(var id in GL){var n=GL[id].t.split(/\s/)[0].replace(/[（(].*$/,'');if(n.length>=2&&(q.indexOf(n)>=0||n.indexOf(q)>=0)&&n.length>bl){bl=n.length;best=id}}return best}
+  function readCard(id){var g=GL[id];if(window.openGl)openGl(id);var t='小卡，'+sayNote(g.t.split(/\s/)[0])+'。'+sayNote(g.d)+'。'+(g.f?'它的作用是，'+sayNote(g.f)+'。':'')+(g.m?'記法，'+sayNote(g.m)+'。':'');
+    clearGap();state='card';ui('正在念小卡');speak(t,function(){try{closeGl()}catch(_){}if(cont&&segs.length){speak('好，我們接著剛剛的地方。',function(){state='speaking';play(cur)})}else{state='wait';ui();listen()}})}
+  /* ---------- 語音指令 ---------- */
+  function stopRec(){if(rec){rec.onend=null;try{rec.abort()}catch(_){}rec=null}}
+  function listen(){if(!SR||!micOn||state!=='wait')return ui();recTries=0;startRec()}
+  function startRec(){stopRec();if(state!=='wait')return;try{rec=new SR();rec.lang='zh-TW';rec.interimResults=false;rec.maxAlternatives=3;rec.continuous=false}catch(_){return}
+    var got=false;rec.onresult=function(e){got=true;var r=e.results[0],alts=[];for(var i=0;i<r.length;i++)alts.push(r[i].transcript);command(alts.filter(function(a){return /繼續|下一|重複|上一|停|選|答案|[ABCDabcd]|快|慢|從頭|什麼|小卡/.test(a)})[0]||alts[0])};
+    rec.onerror=function(e){if(e.error==='not-allowed'||e.error==='service-not-allowed'){micOn=false;ui('麥克風沒有開放，請用下面的按鈕操作。')}};
+    rec.onend=function(){rec=null;if(!got&&state==='wait'&&micOn){var lim=(cont&&asked&&!waitQ)?3:25;if(++recTries<lim)setTimeout(startRec,250);else if(cont&&asked&&!waitQ){ui('沒聽到指令，接著念。');resume()}else ui('等太久了，麥克風先關掉。按 ▶ 繼續。')}else ui()};
+    try{rec.start();ui()}catch(_){}}
+
+  /* ---------- 播放列 ---------- */
+  function ensureBar(){if(bar)return;bar=document.createElement('div');bar.id='lisbar';
+    bar.innerHTML='<div class="lisst"><\/div><div class="lisbtns"><button data-a="prev">⏮<span>上一段<\/span><\/button><button data-a="go" class="lisgo">⏸<span>暫停<\/span><\/button><button data-a="sec">⏭<span>下一節<\/span><\/button><button data-a="mic" class="lismic">🎤<span>發問<\/span><\/button><button data-a="set">⚙<span>設定<\/span><\/button><button data-a="stop">✕<span>結束<\/span><\/button><\/div>'
+      +'<div class="lisset" hidden><button data-a="cont" class="liscont"><\/button><button data-a="qm" class="lisq"><\/button><button data-a="rate" class="lisrate"><\/button><button data-a="voice" class="lisvoice"><\/button><\/div>';
+    document.body.appendChild(bar);document.body.classList.add('listening');
+    bar.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var a=b.dataset.a;
+      if(a==='go'){if(busy()){clearGap();ss.cancel();try{curA&&curA.pause()}catch(_){}queue=[];afterSpeak=null;state='wait';asked=true;stopRec();ui('已暫停。按 ▶ 從這段接著念。')}else resume()}
+      else if(a==='prev')play(cur-1);else if(a==='sec')nextSection();else if(a==='stop')stop();
+      else if(a==='mic'){if(busy()||(state==='wait'&&!rec))interrupt();else{stopRec();ui()}}
+      else if(a==='set'){var p=bar.querySelector('.lisset');p.hidden=!p.hidden;ui()}
+      else if(a==='cont'){cont=!cont;st('bioLisCont',cont?'1':'0');ui()}
+      else if(a==='qm'){qmode=qmode==='auto'?'wait':'auto';st('bioLisQ',qmode);ui()}
+      else if(a==='rate'){setRate(rate>=1.3?0.8:Math.round((rate+0.1)*10)/10);ui()}
+      else if(a==='voice'){var z=zhVoices();if(z.length<2){alert('這支手機只有一個中文聲音。可到手機「設定 → 文字轉語音」安裝其他中文（台灣）聲音。');return}
+        var i=0;z.forEach(function(x,j){if(voice&&x.name===voice.name)i=j});voice=z[(i+1)%z.length];voiceName=voice.name;st('bioLisVoice',voiceName);ui();speak0('你好，這是現在的聲音。')}})}
+  function ui(msg){if(!bar)return;var s=bar.querySelector('.lisst'),pos=segs.length?(cur+1)+'／'+segs.length:'';
+    bar.querySelector('.lisgo').innerHTML=busy()?'⏸<span>暫停<\/span>':'▶<span>繼續<\/span>';
+    var mic=bar.querySelector('.lismic');mic.classList.toggle('on',!!rec);mic.style.display=SR?'':'none';
+    bar.querySelector('.liscont').textContent=cont?'▶▶ 連續念':'⏯ 逐段停';
+    bar.querySelector('.lisq').textContent=qmode==='auto'?'題目：自動公布答案':'題目：等我作答';
+    bar.querySelector('.lisrate').textContent='速度 '+rate.toFixed(1)+'x';
+    bar.querySelector('.lisvoice').textContent='聲音：'+(voice?voice.name.replace(/Google|Microsoft|\(.*?\)|-.*$/g,'').trim().slice(0,10)||voice.name:'預設');
+    s.innerHTML=msg||(state==='speaking'?'🔊 '+pos+'　念讀中… 想說指令按 🎤':state==='card'?'🔊 '+pos:state==='wait'?(waitQ?'✋ 請點選答案，或按 🎤 說「選 A」「公布答案」':rec?'🎤 請說：繼續、重複、上一段、下一節、選 A…':'⏸ '+pos+'　已暫停'):'')}
+  function lockOn(){try{if(navigator.wakeLock&&!wake)navigator.wakeLock.request('screen').then(function(w){wake=w}).catch(function(){})}catch(_){}}
+  function stop(){lockOn=lockOn;try{wake&&wake.release()}catch(_){}wake=null;clearGap();state='off';stopRec();ss&&ss.cancel();try{curA&&curA.pause()}catch(_){}queue=[];waitQ=null;
+    document.querySelectorAll('.lisnow').forEach(function(x){x.classList.remove('lisnow')});if(bar){bar.remove();bar=null}document.body.classList.remove('listening')}
+  function start(){if(!ss||!window.SpeechSynthesisUtterance){alert('這個瀏覽器不支援朗讀。請點右上角「⋯」選「用預設瀏覽器開啟」，改用 Chrome 開啟。');return}
+    if(state!=='off'){stop();return}
+    pickVoice();pickEn();loadAud();segs=collect();
+    var i=-1;segs.some(function(s,j){if(s.el.getBoundingClientRect().top>=60&&s.el.offsetParent){i=j;return true}});if(i<0)i=0;
+    ensureBar();lockOn();var sv=null;try{sv=localStorage.getItem('bioLisPos'+CH_NO)}catch(_){}
+    var j=-1;if(sv)segs.some(function(s,k){if(s.sig===sv){j=k;return true}});
+    if(j>0&&window.scrollY<400){cur=j;state='card';ui('接著上次聽到的地方念。想從頭開始，按 🎤 說「從頭開始」。');speak('接著上次聽到的地方繼續。',function(){play(j)});return}
+    play(i)}
+  document.getElementById('lisBtn').addEventListener('click',start);
+  window.bioLis={start:start,stop:stop,on:function(){return state!=='off'},answered:answeredBy,speakExp:function(d,p){},_segs:function(){return segs},_cmd:command,_text:function(){return collect().map(function(s){return s.kind==='q'?qIntro(M[s.el.dataset.id])+qText(M[s.el.dataset.id])+' ‖ '+expText(M[s.el.dataset.id]):s.text})}};
+})();
+</script>
+</body></html>

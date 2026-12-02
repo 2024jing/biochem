@@ -1,0 +1,1082 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>生化導讀｜第 2 章　醣類代謝與生物能量</title><style>  :root{
+    --ink:#1f2937; --sub:#4b5563; --line:#e5e7eb; --bg:#fafaf9; --card:#ffffff;
+    --rose:#e11d48; --rose-bg:#fff1f2; --blue:#2563eb; --blue-bg:#eff6ff;
+    --amber:#b45309; --amber-bg:#fffbeb; --purple:#7c3aed; --purple-bg:#f5f3ff;
+    --teal:#0f766e; --teal-bg:#f0fdfa; --green:#15803d; --green-bg:#f0fdf4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+       color:var(--ink);background:var(--bg);line-height:1.85;font-size:17px}
+  header{background:linear-gradient(135deg,#be123c,#7c3aed);color:#fff;padding:28px 18px 22px}
+  header .book{font-size:14px;opacity:.9}
+  header h1{margin:6px 0 4px;font-size:26px;line-height:1.35}
+  header .en{font-size:15px;opacity:.9}
+  main{max-width:820px;margin:0 auto;padding:0 14px 60px}
+  .note{background:var(--amber-bg);border-left:4px solid var(--amber);padding:12px 14px;border-radius:8px;
+        font-size:15px;margin:18px 0;color:#78350f}
+  nav.toc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:18px 0}
+  nav.toc b{display:block;margin-bottom:6px}
+  nav.toc a{display:block;color:var(--blue);text-decoration:none;padding:3px 0}
+  nav.toc a.sub{padding-left:18px;font-size:15px;color:var(--sub)}
+  section.sec{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 16px;margin:26px 0}
+  h2{font-size:22px;margin:0 0 4px;color:#9f1239}
+  h2 .no{display:inline-block;background:#9f1239;color:#fff;border-radius:6px;padding:0 8px;margin-right:6px;font-size:17px}
+  h2 + .en{color:var(--sub);font-size:14px;margin-bottom:10px}
+  h3{font-size:19px;margin:26px 0 6px;color:#1e3a8a;border-bottom:2px solid var(--blue-bg);padding-bottom:3px}
+  h4{font-size:17px;margin:18px 0 4px;color:#374151}
+  .oneline{background:var(--rose-bg);border-radius:10px;padding:10px 14px;margin:10px 0 14px;font-weight:600;color:#881337}
+  .oneline::before{content:"一句話先懂　";color:var(--rose);font-weight:700}
+  .think{background:var(--purple-bg);border-radius:10px;padding:10px 14px;margin:12px 0;color:#4c1d95;font-size:16px}
+  .think::before{content:"讀前先想　";font-weight:700;color:var(--purple)}
+  .eg{background:var(--teal-bg);border-left:4px solid var(--teal);border-radius:8px;padding:10px 14px;margin:12px 0;font-size:16px}
+  .eg b.t{color:var(--teal)}
+  .nut{background:var(--green-bg);border-left:4px solid var(--green);border-radius:8px;padding:10px 14px;margin:12px 0;font-size:16px}
+  .nut b.t{color:var(--green)}
+  .warn{background:#fef2f2;border-left:4px solid #dc2626;border-radius:8px;padding:10px 14px;margin:12px 0;font-size:16px}
+  .warn b.t{color:#b91c1c}
+  .en-term{color:var(--sub);font-size:.88em;font-style:normal}
+  .key{background:linear-gradient(transparent 60%,#fde68a 60%)}
+  table{width:100%;border-collapse:collapse;margin:10px 0;font-size:15px;background:#fff}
+  th,td{border:1px solid var(--line);padding:7px 8px;vertical-align:top;text-align:left}
+  th{background:#f3f4f6}
+  .tblwrap{overflow-x:auto}
+  details.stop{border:1px dashed var(--purple);border-radius:10px;padding:8px 12px;margin:14px 0;background:#fff}
+  details.stop summary{cursor:pointer;color:var(--purple);font-weight:600}
+  details.stop summary::before{content:"停下來想一想："}
+  details.stop div{margin-top:8px;color:#374151}
+  .sum{background:#fef9c3;border-radius:10px;padding:10px 14px 4px;margin:18px 0 4px}
+  .sum b.t{color:#854d0e}
+  .sum ul{margin:6px 0 8px;padding-left:22px}
+  .terms{margin-top:14px}
+  .terms summary{cursor:pointer;font-weight:600;color:var(--blue)}
+  figure{margin:14px 0;text-align:center}
+  figure svg{max-width:100%;height:auto}
+  figcaption{font-size:14px;color:var(--sub);margin-top:4px}
+  ol.steps li, ul.dots li{margin:4px 0}
+  /* quiz */
+  .q{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:14px 0;background:#fff}
+  .q .qt{font-weight:600;margin-bottom:8px}
+  .q button{display:block;width:100%;text-align:left;margin:6px 0;padding:9px 12px;border:1px solid #d1d5db;
+            border-radius:9px;background:#f9fafb;font-size:16px;font-family:inherit;cursor:pointer;color:var(--ink)}
+  .q button.ok{background:#dcfce7;border-color:#16a34a}
+  .q button.ng{background:#fee2e2;border-color:#dc2626}
+  .q .exp{display:none;margin-top:8px;padding:10px 12px;border-radius:9px;background:var(--blue-bg);font-size:15px}
+  .score{font-weight:700;text-align:center;margin:10px 0;color:#9f1239}
+  footer{text-align:center;color:var(--sub);font-size:13px;padding:20px}
+  .top{position:fixed;right:14px;bottom:16px;background:#9f1239;color:#fff;border-radius:50%;width:44px;height:44px;
+       display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:20px;box-shadow:0 2px 6px #0003}
+  /* 精簡／完整模式 */
+  .modebar{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line);padding:8px 12px;
+           display:flex;gap:8px;justify-content:center;align-items:center;box-shadow:0 1px 4px #0001}
+  .modebar span{font-size:14px;color:var(--sub)}
+  .modebar button{border:1px solid #9f1239;background:#fff;color:#9f1239;border-radius:20px;padding:5px 14px;
+                  font-size:15px;font-family:inherit;cursor:pointer}
+  .modebar button.on{background:#9f1239;color:#fff}
+  .briefhint{display:none;background:var(--blue-bg);border-radius:8px;padding:8px 12px;font-size:14px;color:#1e3a8a;margin:14px 0}
+  body.brief .briefhint{display:block}
+  .core{display:none;background:#f8fafc;border-left:4px solid #94a3b8;border-radius:6px;padding:8px 12px;font-size:16px}
+  body.brief .core{display:block}
+  body.brief .sec.open .core{display:none}
+  body.brief .sec.det:not(.open) p:not(.core), body.brief .sec.det:not(.open) ul.dots, body.brief .sec.det:not(.open) ol.steps,
+  body.brief .sec.det:not(.open) .eg, body.brief .sec.det:not(.open) .nut, body.brief .sec.det:not(.open) .think,
+  body.brief .sec.det:not(.open) details.stop{display:none}
+  .secbtn{display:none;margin:4px 0 10px;border:1px dashed var(--blue);background:var(--blue-bg);color:var(--blue);
+          border-radius:8px;padding:6px 12px;font-size:14px;font-family:inherit;cursor:pointer}
+  body.brief .secbtn{display:inline-block}
+  figure.pic{background:#fff;border-radius:10px;cursor:zoom-in}
+  figure.pic svg{width:100%}
+  figure.pic figcaption{text-align:left;font-size:15px;color:#374151;padding:0 4px}
+  figure.zoom{overflow-x:auto;cursor:zoom-out}
+  figure.zoom svg{width:720px;max-width:none}
+  .pichint{font-size:13px;color:var(--sub);text-align:center;margin:-4px 0 8px}
+  @media (max-width:520px){ main{padding:0 6px 60px} section.sec{padding:14px 10px} }
+  [data-gl]{cursor:pointer}
+  .gl{border-bottom:2px dotted #2563eb;cursor:pointer}
+  .gl::after{content:"ⓘ";font-size:.7em;color:#2563eb;margin-left:2px;vertical-align:super;font-weight:normal}
+  #glsheet{position:fixed;inset:0;background:#0006;display:none;z-index:20;align-items:flex-end;justify-content:center}
+  #glsheet.show{display:flex}
+  .glbox{background:#fff;width:100%;max-width:640px;max-height:75vh;overflow-y:auto;border-radius:16px 16px 0 0;padding:18px 16px 24px;position:relative;font-size:16px;line-height:1.75}
+  .glx{position:absolute;right:10px;top:8px;border:none;background:#f3f4f6;border-radius:50%;width:34px;height:34px;font-size:16px;cursor:pointer}
+  .glt{font-weight:700;font-size:18px;color:#9f1239;margin:0 40px 10px 0}
+  .glrow{display:flex;gap:10px;margin:8px 0}
+  .gllab{flex:0 0 auto;font-size:13px;font-weight:700;border-radius:6px;padding:1px 7px;height:fit-content;margin-top:3px}
+  .l1{background:#eff6ff;color:#1d4ed8}.l2{background:#f0fdfa;color:#0f766e}.l3{background:#fffbeb;color:#b45309}
+  .l4{background:#fff1f2;color:#be123c}.l0{background:#fef3c7;color:#92400e}.l6{background:#ecfdf5;color:#047857}.l5{background:#f5f3ff;color:#6d28d9}
+  .lead{background:#fff7ed;border:2px solid #fb923c;border-radius:12px;padding:10px 14px;margin:10px 0 12px;font-size:16px;line-height:1.8}
+  .lead > div + div{margin-top:6px}
+  .lead .lt{display:inline-block;background:#ea580c;color:#fff;border-radius:6px;padding:0 8px;font-size:14px;font-weight:700;margin-right:6px}
+  .lead .lt2{background:#9a3412}
+  .path{margin:10px 0}
+  .path .step{display:flex;gap:10px;align-items:flex-start;background:#fff;border:1px solid #fdba74;border-radius:10px;padding:8px 12px}
+  .path .sn{flex:0 0 auto;background:#9f1239;color:#fff;border-radius:6px;padding:0 8px;font-weight:700;margin-top:3px}
+  .path .sq{font-size:15px;color:#4b5563}
+  .path .arr{color:#c2410c;font-size:14px;padding:4px 0 4px 18px}
+  .chnav{display:flex;justify-content:space-between;gap:8px;margin:24px 0;font-size:15px}
+  .chnav a{color:#9f1239;text-decoration:none;border:1px solid #fecdd3;border-radius:10px;padding:8px 10px;background:#fff}
+/* 章節選單 */
+.modebar .chbtn{background:#9f1239;color:#fff}
+.chfab{position:fixed;right:14px;bottom:70px;background:#fff;color:#9f1239;border:2px solid #9f1239;border-radius:50%;width:44px;height:44px;font-size:20px;box-shadow:0 2px 6px #0003;z-index:6}
+#chsheet{position:fixed;inset:0;background:#0006;display:none;z-index:30;align-items:flex-end;justify-content:center}
+#chsheet.show{display:flex}
+#chsheet .box{background:#fff;width:100%;max-width:640px;max-height:80vh;border-radius:16px 16px 0 0;display:flex;flex-direction:column}
+#chsheet .hd{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-bottom:1px solid #eee}
+#chsheet .x{border:0;background:none;font-size:20px;width:44px;height:44px}
+#chsheet .tabs{display:flex;gap:8px;padding:10px 16px}
+#chsheet .tabs button{flex:1;border:1px solid #9f1239;background:#fff;color:#9f1239;border-radius:20px;padding:8px;font-size:15px}
+#chsheet .tabs button.on{background:#9f1239;color:#fff}
+#chsheet .pane{overflow-y:auto;padding:4px 16px 20px}
+#chsheet .pane a,#chsheet .pane span{display:block;padding:11px 4px;border-bottom:1px solid #f1f1f1;color:#1d4ed8;text-decoration:none;font-size:16px;cursor:pointer}
+#chsheet .pane a.sub{padding-left:20px;font-size:15px;color:#4b5563}
+#chsheet .pane .cur{color:#9f1239;font-weight:bold}
+#chsheet .pane .no{color:#9ca3af}
+.modebar button{white-space:nowrap}
+@media(max-width:480px){.modebar span{display:none}.modebar{gap:6px;padding:8px 8px}.modebar button{padding:5px 10px;font-size:14px}}
+  .bio{background:var(--purple-bg);border:1px solid #c4b5fd;border-radius:10px;padding:10px 14px;margin:14px 0}
+  .bio .bh{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+  .bio .bt{color:var(--purple);font-weight:700;font-size:15px}
+  .lv{display:inline-block;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;font-weight:600;margin:0 2px}
+  .lv.l1{background:#ccfbf1;color:#115e59}.lv.l2{background:#fde68a;color:#78350f}.lv.l3{background:#ddd6fe;color:#4c1d95}
+  .lv.l4{background:#bfdbfe;color:#1e3a8a}.lv.l5{background:#fecdd3;color:#881337}
+  .bio .pg{margin-left:auto;font-size:12px;color:var(--sub)}
+  .bio .b1{margin:6px 0 2px}
+  .bio summary{cursor:pointer;color:var(--purple);font-size:14px;padding:4px 0}
+  .bio .eq{background:#fff;border:1px dashed #a78bfa;border-radius:8px;padding:8px 10px;margin:8px 0;text-align:center;font-size:15px}
+  .bio .eq small{color:var(--sub);font-size:13px}
+  .bt2{width:100%;border-collapse:collapse;font-size:15px;margin:8px 0;background:#fff}
+  .bt2 th{width:30%;text-align:left;vertical-align:top;background:#ede9fe;color:#4c1d95;padding:6px 8px;border:1px solid #ddd6fe;font-weight:600}
+  .bt2 td{padding:6px 8px;border:1px solid #ddd6fe;vertical-align:top}
+  .bex{background:var(--rose-bg);border-radius:8px;padding:6px 10px;font-size:14px;margin-top:6px}
+  .lvkey{font-size:14px}.bnote{font-size:13px;color:var(--sub)}
+  td.nw{white-space:nowrap;font-size:13px}
+  .lv{white-space:nowrap} #biosum td .lv{display:block;width:max-content;margin:2px 0}
+.modebar .srbtn{padding:5px 10px}
+.srfab{bottom:124px}
+.srbar{display:block;width:100%;margin:16px 0 4px;padding:12px 14px;border:2px solid #9f1239;border-radius:12px;background:#fff;color:#9f1239;font-size:16px;text-align:left}
+#srsheet{position:fixed;inset:0;background:#0006;display:none;z-index:30;align-items:flex-end;justify-content:center}
+#srsheet.show{display:flex}
+#srsheet .box{background:#fff;width:100%;max-width:640px;height:85vh;border-radius:16px 16px 0 0;display:flex;flex-direction:column}
+#srsheet .hd{display:flex;gap:6px;align-items:center;padding:10px 12px;border-bottom:1px solid #eee}
+#srsheet input{flex:1;font-size:17px;padding:9px 12px;border:2px solid #9f1239;border-radius:10px;min-width:0}
+#srsheet .x{border:0;background:none;font-size:20px;width:44px;height:44px}
+#srsheet .flt{padding:8px 16px;font-size:14px;background:#fff7ed}
+#srsheet .flt button{border:1px solid #b45309;background:#fff;color:#b45309;border-radius:14px;padding:2px 10px;margin-left:6px}
+#srsheet .res{overflow-y:auto;padding:4px 14px 24px}
+#srsheet .tip{color:var(--sub);font-size:14px}
+#srsheet .grp{display:flex;justify-content:space-between;margin:14px 0 4px;font-weight:700;color:#9f1239;font-size:15px}
+#srsheet .grp span{font-weight:400;color:var(--sub);font-size:13px}
+#srsheet a{display:block;padding:9px 6px;border-bottom:1px solid #f1f1f1;color:var(--ink);text-decoration:none;font-size:15px;line-height:1.6;cursor:pointer}
+#srsheet a small{display:block;color:#2563eb;font-size:12px}
+#srsheet a.more{display:none}
+#srsheet a.glr{color:#1d4ed8}
+#srsheet mark{background:#fde68a;padding:0 1px}
+#srsheet .mr{margin:6px 0;border:1px dashed #9ca3af;background:#fff;border-radius:10px;padding:6px 12px;font-size:14px;color:var(--sub)}
+mark.hit{background:#fde047;padding:0 2px;border-radius:3px}
+.hitblk{outline:3px solid #facc15;outline-offset:3px;border-radius:4px;transition:outline-color 1s}
+.backpill{position:fixed;left:12px;bottom:16px;z-index:25;display:none;align-items:center;background:#1d4ed8;border-radius:24px;box-shadow:0 2px 8px #0004}
+.backpill.show{display:flex}
+.backpill button{border:0;background:none;color:#fff;font-size:15px;padding:10px 6px 10px 14px}
+.backpill .bx{padding:10px 12px 10px 6px;opacity:.8}
+.glsr{display:block;width:100%;margin-top:10px;padding:10px;border:1px solid #2563eb;border-radius:10px;background:#eff6ff;color:#1d4ed8;font-size:15px}
+a.glch{color:#1d4ed8;text-decoration:underline;cursor:pointer}
+.n1{background:#dcfce7;color:#166534}.n2{background:#e0e7ff;color:#3730a3}.n3{background:#ede9fe;color:#5b21b6}
+.n4{background:#fae8ff;color:#86198f}.n5{background:#e0f2fe;color:#075985}.n6{background:#ffe4e6;color:#9f1239}
+.gltag{display:inline-block;font-size:12px;background:#166534;color:#fff;border-radius:999px;padding:0 8px;margin-right:6px;vertical-align:middle}
+.n7{background:#fef9c3;color:#854d0e}
+/* 國考英文＋發音 */
+.gllab.n8{background:#e8eefc;color:#2b4a9a}
+.saybar{display:flex;flex-wrap:wrap;gap:6px}
+.say{display:inline-flex;align-items:baseline;gap:4px;border:1px solid #c9d6f5;background:#f5f8ff;color:#1d2f5e;border-radius:14px;padding:4px 10px;font:inherit;font-size:.92em;cursor:pointer;text-align:left}
+.say:active{background:#dde7ff}
+.say small{color:#5a6a8a;font-weight:400}
+.say .sayzh{color:#777}
+.sayi{font-size:.9em}
+@media (prefers-color-scheme:dark){.say{background:#1f2738;border-color:#34405a;color:#dbe5ff}.say small{color:#9fb0d0}.gllab.n8{background:#25314d;color:#bcd0ff}}
+#foxtip{position:fixed;left:12px;right:12px;bottom:18px;z-index:9999;background:#222;color:#fff;border-radius:12px;padding:12px 14px;font-size:.95em;line-height:1.6;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+/* 手機閱讀改善（2026-11-25） */
+.tblwrap{-webkit-overflow-scrolling:touch;position:relative}
+.tblwrap th,.tblwrap td{min-width:4.2em}
+.tblwrap th:first-child,.tblwrap td:first-child{min-width:7.5em}
+.tblhint{display:none;font-size:13px;color:var(--sub);text-align:right;margin:-6px 0 8px}
+.tblwrap.scroll + .tblhint{display:block}
+h3 .h3en{display:block;font-size:.66em;font-weight:500;color:var(--sub);margin-top:2px;line-height:1.35}
+.modebar .fzbtn{border-color:#64748b;color:#334155;padding-left:10px;padding-right:10px}
+body.fz-s main{zoom:.88} body.fz-l main{zoom:1.12}
+@media(max-width:600px){
+  .chfab{display:none}              /* 章節與搜尋都在上方工具列，手機不再浮在內文上 */
+  .top{width:38px;height:38px;right:10px;bottom:12px;opacity:.85}
+  .backpill{left:8px;bottom:12px;max-width:calc(100% - 70px)}
+  .backpill button{font-size:14px;padding:8px 4px 8px 12px}
+  .backpill .bx{padding:8px 10px 8px 4px}
+  .tblwrap table{font-size:14px}
+  .tblwrap th,.tblwrap td{padding:6px 6px}
+  h2{font-size:20px} h3{font-size:18px}
+  .modebar{overflow-x:auto;justify-content:flex-start;flex-wrap:nowrap}
+  .modebar button{flex:0 0 auto}
+}
+/* 手機字級統一與卡片式表格（2026-11-25 第二版） */
+@media(max-width:600px){
+  body{font-size:16px;line-height:1.75}
+  .core{font-size:15.5px}
+  table.tnum{font-size:13.5px}
+  table.tnum th,table.tnum td{min-width:3.2em}
+  table.tnum th:first-child,table.tnum td:first-child{min-width:6em}
+  .tblwrap.stackwrap{overflow:visible}
+  table.stack,table.stack tbody,table.stack thead,table.stack tr,table.stack td,table.stack th{display:block;width:auto;min-width:0!important}
+  table.stack{border:0;background:none;font-size:15px;margin:8px 0}
+  table.stack tr.thdr{display:none}
+  table.stack tr.tcap{background:none;border:0;padding:0;margin:4px 0 6px}
+  table.stack tr.tcap th{font-weight:700;color:#9f1239;padding:0}
+  table.stack tr:not(.thdr):not(.tcap){background:#fff;border:1px solid var(--line);border-left:4px solid #9f1239;border-radius:8px;margin:0 0 8px;padding:5px 10px;line-height:1.6}
+  table.stack td,table.stack th{border:0;padding:2px 0;text-align:left;background:none}
+  table.stack tr:not(.tcap)>:first-child{font-weight:700;color:#1e3a8a;font-size:15.5px;border-bottom:1px dashed var(--line);padding-bottom:3px;margin-bottom:2px}
+  table.stack td[data-label]:not(:first-child)::before{content:attr(data-label) "｜";font-size:13px;color:#9f1239;font-weight:700}
+  table.stack.two td[data-label]:not(:first-child)::before{display:none}
+}
+@media(max-width:600px){ table.stack td.sh,table.stack th.sh{display:inline-block;margin-right:16px} }
+/* 🎧 聽讀模式 */
+.modebar .lisbtn{border-color:#0f766e;color:#0f766e;font-weight:700}
+.lisnow{background:#fef9c3!important;outline:3px solid #facc15;outline-offset:3px;border-radius:6px;transition:background .2s}
+tr.lisnow td,tr.lisnow th{background:#fef9c3!important}
+#lisbar{position:fixed;left:0;right:0;bottom:0;z-index:9000;background:#0f172a;color:#fff;padding:8px 10px calc(8px + env(safe-area-inset-bottom));box-shadow:0 -4px 16px rgba(0,0,0,.25)}
+#lisbar .lisst{font-size:14px;line-height:1.5;min-height:21px;margin-bottom:6px;color:#e2e8f0}
+#lisbar .lisst b{color:#fde047}
+#lisbar .lisbtns{display:flex;gap:6px;justify-content:space-between}
+#lisbar button{flex:1 1 0;min-width:0;background:#1e293b;color:#fff;border:1px solid #334155;border-radius:10px;padding:6px 2px;font-size:18px;line-height:1.1;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px}
+#lisbar button span{font-size:11.5px;color:#cbd5e1}
+#lisbar .lisgo{background:#0f766e;border-color:#14b8a6;flex:1.4 1 0}
+#lisbar .lismic.on{background:#b91c1c;border-color:#f87171;animation:lispulse 1.2s infinite}
+#lisbar .lismic.off{opacity:.45}
+#lisbar .lisrate{font-size:13px}
+@keyframes lispulse{50%{box-shadow:0 0 0 4px rgba(248,113,113,.35)}}
+body.listening{padding-bottom:120px}
+body.listening .top,body.listening .backpill,body.listening .chfab{display:none!important}
+.glsay{display:block;width:100%;margin:8px 0 0;padding:9px;border:1px solid #14b8a6;background:#f0fdfa;color:#0f766e;border-radius:10px;font:inherit;font-size:15px;cursor:pointer}
+#lisbar .lisset{display:flex;gap:6px;margin-top:6px}
+#lisbar .lisset[hidden]{display:none}
+#lisbar .lisset button{font-size:13px;padding:8px 4px;flex-direction:row;justify-content:center}
+#lisbar .lisset2{display:flex;margin-top:6px}
+#lisbar .lisset2 button{font-size:14px;padding:9px 4px;flex-direction:row;justify-content:center;background:#334155}
+#lisbar .lisset[hidden]+.lisset2{display:none}
+
+/* 生化導讀追加 */
+.core{display:block!important}.modebar,.briefhint,.secbtn{display:none!important}
+header .tools{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+header .tools button,header .tools a{border:0;background:rgba(255,255,255,.2);color:inherit;border-radius:14px;padding:3px 12px;font-size:14px;text-decoration:none}
+.sp{display:inline-block;border:0;background:none;padding:0 2px;margin:0 1px;font-size:.8em;line-height:1;vertical-align:1px;cursor:pointer;opacity:.7}
+.sp.play,.say.play{opacity:1;filter:drop-shadow(0 0 2px #2563eb)}
+i.en-term{cursor:default}
+.quiz{border-top:3px solid #9f1239;margin-top:22px;padding-top:4px}
+.qhead{display:flex;flex-wrap:wrap;align-items:center;gap:8px;color:#9f1239}
+.qhead .cnt{font-size:13px;color:#6b7280;font-weight:400}
+.qhead button{font-size:13px;border:1px solid #9f1239;background:#fff;color:#9f1239;border-radius:12px;padding:1px 10px}
+.qhead button.t{background:#9f1239;color:#fff}
+main .q,#tm .q{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:10px 12px;margin:10px 0}
+.q .lb{font-size:13px;color:#9f1239;font-weight:700}.q .tp{font-size:13px;color:#6b7280}.q .st{margin:4px 0 8px}
+.q .o{display:block;text-align:left;background:#f8fafc;border:1px solid #e5e7eb;border-radius:9px;padding:7px 10px;margin:6px 0;font-size:16px;cursor:pointer}
+.q .o b{color:#9f1239;margin-right:6px}.q .o.ok{background:#dcfce7;border-color:#16a34a}.q .o.no{background:#fee2e2;border-color:#dc2626}
+.q.done .o{cursor:default}
+.q .exp{border-top:1px dashed #d1d5db;margin-top:8px;padding-top:6px;font-size:15.5px}
+.q .exp ul{list-style:none;padding-left:2px;margin:6px 0}.q .exp li{margin:3px 0}
+.v{font-weight:700}.v.ok{color:#16a34a}.v.no{color:#dc2626}
+.fig{background:#f3f4f6;border-radius:8px;padding:6px 10px;font-size:14.5px;color:#4b5563;margin:4px 0 6px}
+.glz{background:#eff6ff;border-radius:8px;padding:6px 10px;margin-top:6px;font-size:14.5px}.glz b{color:#1d4ed8}
+#tm{position:fixed;inset:0;background:#fafaf9;z-index:25;overflow:auto;display:none}#tm.show{display:block}
+#tm .in{max-width:760px;margin:0 auto;padding:12px 14px 120px}
+#tm .top{position:sticky;top:0;background:#9f1239;color:#fff;margin:-12px -14px 12px;padding:8px 14px;display:flex;align-items:center;gap:8px;z-index:2}
+#tm .top b{flex:1}#tm .top button{background:rgba(255,255,255,.2);color:#fff;border:0;border-radius:14px;padding:3px 12px;font-size:14px}
+.pick{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 12px}.pick button{border:1px solid #9f1239;background:#fff;color:#9f1239;border-radius:14px;padding:4px 12px;font-size:14.5px}
+.pick button.on{background:#9f1239;color:#fff}
+.go{display:block;width:100%;border:0;background:#9f1239;color:#fff;border-radius:12px;padding:10px;font-size:17px;margin:12px 0}.go.gray{background:#6b7280}
+.tprog{height:6px;background:#e5e7eb;border-radius:3px;margin:6px 0 10px;overflow:hidden}.tprog i{display:block;height:100%;background:#16a34a}
+.hist{width:100%;border-collapse:collapse;font-size:14px}.hist td{border-bottom:1px solid #e5e7eb;padding:4px 2px}
+.score{font-size:34px;font-weight:700;color:#9f1239;text-align:center;margin:10px 0 0}
+.redo2{font-size:13px;border:1px solid #6b7280;background:#fff;border-radius:12px;padding:2px 10px}
+.lead2{color:#4b5563}
+.chtest{display:block;width:100%;border:0;background:#9f1239;color:#fff;border-radius:12px;padding:10px;font-size:16px;margin:16px 0}
+.q button.sp,#tm .q button.sp{display:inline-block;width:auto;margin:0 1px;padding:0 2px;border:0;background:none;font-size:.8em;min-height:0}
+.lisfab{position:fixed;right:14px;bottom:18px;z-index:15;border:0;background:#9f1239;color:#fff;border-radius:24px;padding:10px 16px;font-size:16px;box-shadow:0 2px 10px rgba(0,0,0,.25)}
+body.listening .lisfab{display:none}
+
+.q .exp{display:block!important}</style></head>
+<body id="top" data-ch="2">
+<header>
+  <div class="book">營養師國考・生物化學導讀（依考選部命題大綱整理）</div>
+  <h1>第 2 章　醣類代謝與生物能量</h1>
+  <div class="en">Chapter 2 Carbohydrate Metabolism and Bioenergetics</div>
+  <div class="tools"><button id="lisBtn">🎧 聽讀</button><button data-test="all">📝 本章測驗（69 題）</button><a href="index.html">全部章節</a><a href="#s0">本章目錄</a></div>
+</header>
+<main>
+<nav class="toc"><b>本章目錄</b><a href="#s0">本章地圖：一顆葡萄糖的旅程</a><a href="#s1">2.1 醣類的結構、消化與吸收</a><a class="sub" href="#h11">單醣、雙醣、多醣</a><a class="sub" href="#h12">膳食纖維與葡胺聚醣</a><a class="sub" href="#h13">醣類的消化</a><a class="sub" href="#h14">單醣的吸收與葡萄糖運輸蛋白</a><a href="#s2">2.2 糖解作用</a><a class="sub" href="#h21">十步反應：投資期與回收期</a><a class="sub" href="#h22">三個調控點</a><a class="sub" href="#h23">丙酮酸的去路：乳酸與無氧</a><a class="sub" href="#h24">紅血球的糖解：2,3-BPG 與丙酮酸激酶缺乏</a><a class="sub" href="#h25">果糖與半乳糖怎麼進入糖解</a><a href="#s3">2.3 丙酮酸去氫酶與檸檬酸循環</a><a class="sub" href="#h31">丙酮酸去氫酶複合體</a><a class="sub" href="#h32">檸檬酸循環：繞一圈</a><a class="sub" href="#h33">算一算：一個葡萄糖做多少 ATP</a><a class="sub" href="#h34">檸檬酸循環是原料站</a><a href="#s4">2.4 電子傳遞鏈與氧化磷酸化</a><a class="sub" href="#h41">電子的路線</a><a class="sub" href="#h42">化學滲透：質子梯度推動 ATP 合成酶</a><a class="sub" href="#h43">抑制劑與去偶合劑</a><a href="#s5">2.5 糖質新生</a><a class="sub" href="#h51">原料與地點</a><a class="sub" href="#h52">三個繞道</a><a class="sub" href="#h53">糖解與糖質新生的切換</a><a href="#s6">2.6 肝醣的合成與分解</a><a class="sub" href="#h61">合成：肝醣生成</a><a class="sub" href="#h62">分解：肝醣分解</a><a class="sub" href="#h63">肝臟和肌肉的不同</a><a class="sub" href="#h64">調控：磷酸化開關</a><a href="#s7">2.7 五碳醣磷酸路徑與其他支路</a><a class="sub" href="#h71">兩個階段</a><a class="sub" href="#h72">NADPH 的用途與蠶豆症</a><a class="sub" href="#h73">多元醇途徑與葡萄糖-6-磷酸樞紐</a><a href="#s8">2.8 血糖調控與整合代謝</a><a class="sub" href="#h81">胰島素與升糖素</a><a class="sub" href="#h82">不同狀態下的燃料</a><a class="sub" href="#h83">三大營養素的交會點</a><a href="#s9">本章重點整理</a><a class="sub" href="#h91">讀完請自我檢查：我能不能……</a></nav>
+<div class="note">怎麼讀：先看橘色框「這節要說明什麼」和粉紅色「一句話先懂」，再往下讀；<span class="gl" data-gl="glut4">藍色虛線</span>的名詞點一下會跳出小卡；英文旁的 🔊 可以聽發音（第一次按會下載發音檔）；每節最後有近五年國考題，選完才會出現解析。</div>
+<section class="sec" id="s0">
+<h2>本章地圖：一顆葡萄糖的旅程</h2>
+<div class="en">Big picture — 先懂這一章要說什麼</div>
+<div class="lead"><b>破題</b> 我們吃下的醣類，最後幾乎都變成葡萄糖進入血液。葡萄糖進了細胞，有三條主要的路：<span class="key">拆開來做 ATP（糖解 → 檸檬酸循環 → 電子傳遞鏈）、存起來（肝醣）、轉去做 NADPH 和核糖（五碳醣磷酸路徑）</span>；肚子餓的時候，肝臟還會反過來用乳酸、甘油、胺基酸做出新的葡萄糖（糖質新生）。這一章就是沿著這趟旅程走一遍，最後再看胰島素和升糖素怎麼指揮交通。</div>
+<figure class="pic"><svg viewBox="0 0 480 330" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,sans-serif">
+<defs><marker id="m20" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#374151"/></marker></defs>
+<rect x="150" y="8" width="180" height="38" rx="10" fill="#fde68a" stroke="#b45309"/><text x="240" y="33" font-size="16" text-anchor="middle" font-weight="700">葡萄糖</text>
+<path d="M240,48 L240,78" stroke="#374151" stroke-width="2.5" marker-end="url(#m20)"/>
+<rect x="140" y="82" width="200" height="38" rx="10" fill="#fff7ed" stroke="#ea580c"/><text x="240" y="107" font-size="15" text-anchor="middle">葡萄糖-6-磷酸（樞紐）</text>
+<path d="M140,101 L72,101 L72,140" fill="none" stroke="#374151" stroke-width="2" marker-end="url(#m20)"/>
+<rect x="10" y="144" width="124" height="44" rx="10" fill="#dbeafe" stroke="#2563eb"/><text x="72" y="163" font-size="14" text-anchor="middle">肝醣</text><text x="72" y="181" font-size="14" text-anchor="middle">（存起來）2.6</text>
+<path d="M340,101 L408,101 L408,140" fill="none" stroke="#374151" stroke-width="2" marker-end="url(#m20)"/>
+<rect x="346" y="144" width="124" height="44" rx="10" fill="#ede9fe" stroke="#7c3aed"/><text x="408" y="163" font-size="14" text-anchor="middle">NADPH、核糖</text><text x="408" y="181" font-size="14" text-anchor="middle">（五碳醣）2.7</text>
+<path d="M240,122 L240,150" stroke="#374151" stroke-width="2.5" marker-end="url(#m20)"/>
+<text x="250" y="142" font-size="14">糖解 2.2</text>
+<rect x="170" y="154" width="140" height="36" rx="10" fill="#fde68a" stroke="#b45309"/><text x="240" y="178" font-size="15" text-anchor="middle">丙酮酸</text>
+<path d="M240,192 L240,220" stroke="#374151" stroke-width="2.5" marker-end="url(#m20)"/>
+<rect x="160" y="224" width="160" height="36" rx="10" fill="#bbf7d0" stroke="#15803d"/><text x="240" y="248" font-size="15" text-anchor="middle">乙醯輔酶 A</text>
+<path d="M240,262 L240,286" stroke="#374151" stroke-width="2.5" marker-end="url(#m20)"/>
+<rect x="110" y="290" width="260" height="34" rx="10" fill="#fee2e2" stroke="#dc2626"/><text x="240" y="312" font-size="14" text-anchor="middle">檸檬酸循環 → 電子傳遞鏈 → ATP（2.3、2.4）</text>
+<path d="M168,172 C100,190 70,215 72,250" fill="none" stroke="#9a3412" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#m20)"/>
+<text x="10" y="268" font-size="14" fill="#9a3412">餓了：乳酸、甘油、</text><text x="10" y="286" font-size="14" fill="#9a3412">胺基酸 → 新葡萄糖 2.5</text>
+<path d="M168,166 C120,140 118,120 140,108" fill="none" stroke="#9a3412" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#m20)"/>
+</svg><figcaption>葡萄糖-6-磷酸是十字路口：往下走糖解產能、往左存成肝醣、往右走五碳醣路徑；餓的時候，虛線那條糖質新生把原料送回十字路口，再變成葡萄糖。</figcaption></figure>
+<div class="path">
+<div class="step"><span class="sn">2.1</span><div><b>醣類的結構、消化與吸收</b><br><span class="sq">單醣、雙醣、多醣；α 與 β 鍵；膳食纖維；葡萄糖怎麼進到細胞（GLUT、SGLT）。</span></div></div>
+<div class="arr">↓ 葡萄糖進了細胞，第一件事是拆開來產能</div>
+<div class="step"><span class="sn">2.2</span><div><b>糖解作用</b><br><span class="sq">十步反應、三個不可逆酵素、淨得 2 ATP＋2 NADH；乳酸與紅血球。</span></div></div>
+<div class="arr">↓ 有氧時丙酮酸進粒線體，繼續拆</div>
+<div class="step"><span class="sn">2.3</span><div><b>丙酮酸去氫酶與檸檬酸循環</b><br><span class="sq">丙酮酸 → 乙醯輔酶 A；檸檬酸循環每轉一圈的產物與調控。</span></div></div>
+<div class="arr">↓ 拆下來的電子（NADH、FADH₂）要換成 ATP</div>
+<div class="step"><span class="sn">2.4</span><div><b>電子傳遞鏈與氧化磷酸化</b><br><span class="sq">四個複合體、輔酶 Q、細胞色素 c、ATP 合成酶；抑制劑與去偶合劑。</span></div></div>
+<div class="arr">↓ 肚子餓的時候，反過來做葡萄糖</div>
+<div class="step"><span class="sn">2.5</span><div><b>糖質新生</b><br><span class="sq">原料、三個繞道、在肝臟和腎臟、怎麼和糖解互相切換。</span></div></div>
+<div class="arr">↓ 吃飽了，多的葡萄糖先存起來</div>
+<div class="step"><span class="sn">2.6</span><div><b>肝醣的合成與分解</b><br><span class="sq">UDP-葡萄糖、肝醣合成酶、磷解酶、肝臟與肌肉的不同。</span></div></div>
+<div class="arr">↓ 另一條支路：不產 ATP，專做 NADPH</div>
+<div class="step"><span class="sn">2.7</span><div><b>五碳醣磷酸路徑與其他支路</b><br><span class="sq">G6PD、NADPH 的用途、蠶豆症；果糖、半乳糖、多元醇途徑。</span></div></div>
+<div class="arr">↓ 最後，誰在指揮這些路？</div>
+<div class="step"><span class="sn">2.8</span><div><b>血糖調控與整合代謝</b><br><span class="sq">胰島素 vs 升糖素；吃飽、飢餓、運動、糖尿病時各器官用什麼燃料。</span></div></div>
+</div>
+<div class="nut"><b class="t">考試怎麼考</b>：111～115 年國考，這一章的範圍共 <b>69 題</b>，是生化最大的一塊。最常考：丙酮酸去氫酶與檸檬酸循環（12 題）、血糖調控與整合代謝（11 題）、糖質新生（10 題）、肝醣（9 題）。命題大綱把醣類寫成「化學結構與物化性質、糖解作用、糖質新生、五碳糖磷酸循環、肝醣合成與異化」，檸檬酸循環和電子傳遞放在「酵素、能量」那一類，這裡合在一起讀。</div>
+</section>
+
+<section class="sec" id="s1">
+<h2><span class="no">2.1</span>醣類的結構、消化與吸收</h2>
+<div class="en">Carbohydrates: Structure, Digestion and Absorption</div>
+<div class="lead"><div><span class="lt">這節要說明什麼？</span>單醣、雙醣、多醣怎麼分；<b>α 鍵和 β 鍵</b>為什麼決定人能不能消化；膳食纖維與葡胺聚醣；醣類在口腔、小腸怎麼被切開、葡萄糖靠哪些<b>運輸蛋白</b>進入細胞。</div><div><span class="lt lt2">為什麼放第一節？</span>所有醣類代謝的起點都是「單醣進到細胞裡」。先知道吃進去的是什麼、怎麼變成葡萄糖，後面的路徑才有原料。</div></div>
+<div class="oneline">醣類由單醣接成：人只能切 α 鍵（澱粉、肝醣），β 鍵（纖維素）交給腸道菌；最後以單醣的形式在小腸吸收。</div>
+<div class="think">饅頭和紙（纖維素）都是由葡萄糖接成的，為什麼一個吃了有熱量，另一個吃了卻直接排出來？</div>
+
+<h3 id="h11">單醣、雙醣、多醣</h3>
+<p class="core">單醣是最小單位（葡萄糖、果糖、半乳糖）；雙醣是兩個單醣（蔗糖、乳糖、麥芽糖）；多醣是很多個（澱粉、肝醣、纖維素）。</p>
+<div class="tblwrap stackwrap"><table class="stack"><tr class="thdr"><th>種類</th><th>組成</th><th>鍵結</th><th>在哪裡</th></tr><tr><td data-label="種類"><b>蔗糖</b> <i class="en-term">sucrose</i></td><td data-label="組成">葡萄糖＋果糖</td><td data-label="鍵結">α1→β2</td><td data-label="在哪裡">砂糖</td></tr><tr><td data-label="種類"><b>乳糖</b> <i class="en-term">lactose</i></td><td data-label="組成">半乳糖＋葡萄糖</td><td data-label="鍵結">β1→4</td><td data-label="在哪裡">奶類</td></tr><tr><td data-label="種類"><b>麥芽糖</b> <i class="en-term">maltose</i></td><td data-label="組成">葡萄糖＋葡萄糖</td><td data-label="鍵結">α1→4</td><td data-label="在哪裡">澱粉分解產物</td></tr><tr><td data-label="種類"><b>直鏈澱粉</b> <i class="en-term">amylose</i></td><td data-label="組成">葡萄糖長鏈，不分支</td><td data-label="鍵結">α1→4</td><td data-label="在哪裡">植物</td></tr><tr><td data-label="種類"><b>支鏈澱粉</b> <i class="en-term">amylopectin</i></td><td data-label="組成">有分支（約 24～30 個一支）</td><td data-label="鍵結">α1→4＋α1→6 分支</td><td data-label="在哪裡">植物（糯米最多）</td></tr><tr><td data-label="種類"><b>肝醣</b> <i class="en-term">glycogen</i></td><td data-label="組成">分支更多（約 8～12 個一支）</td><td data-label="鍵結">α1→4＋α1→6</td><td data-label="在哪裡">動物肝臟、肌肉</td></tr><tr><td data-label="種類"><b>纖維素</b> <i class="en-term">cellulose</i></td><td data-label="組成">葡萄糖長鏈</td><td data-label="鍵結">β1→4</td><td data-label="在哪裡">植物細胞壁</td></tr></table></div>
+<div class="warn"><b class="t">易混淆</b>：直鏈澱粉沒有分支；支鏈澱粉和肝醣有 α1→6 分支，肝醣分支更密（所以分解時有更多「末端」可以同時切，放糖更快）。</div>
+
+<h3 id="h12">膳食纖維與葡胺聚醣</h3>
+<p class="core">人沒有切 β 鍵的酵素，纖維進入大腸被細菌發酵；葡胺聚醣是帶胺基糖、多半帶負電的長鏈，在結締組織和抗凝血上很重要。</p>
+<ul class="dots">
+<li><b>水溶性纖維</b>：果膠 <i class="en-term">pectin</i>、菊糖 <i class="en-term">inulin</i>、β-葡聚醣、植物膠。可被大腸菌<b>發酵</b>成短鏈脂肪酸（醋酸、丙酸、丁酸），能降膽固醇、延緩血糖上升。</li>
+<li><b>不溶性纖維</b>：纖維素、多數半纖維素、木質素 <i class="en-term">lignin</i>（木質素不是醣類）。增加糞便體積、促進排便。</li>
+<li><b>寡糖</b>：果寡糖（FOS）、半乳寡糖（GOS）是 3～10 個單醣的短鏈，也是益生質，但不是「長鏈」纖維。</li>
+<li><b>葡胺聚醣</b> <i class="en-term">glycosaminoglycan</i>：<b>玻尿酸</b>（關節液、眼球玻璃體，吸水力強）、<b>肝素</b>（抗凝血）、軟骨素、角質硫酸。</li>
+<li>細胞膜上的<b>醣蛋白、醣脂</b>：糖鏈由半乳糖、甘露糖、唾液酸、胺基糖等組成，不是以葡萄糖為主，負責細胞辨識（例如血型）。</li>
+</ul>
+
+<h3 id="h13">醣類的消化</h3>
+<p class="core">口腔的唾液澱粉酶和小腸的胰澱粉酶只切 α1→4 鍵；剩下的雙醣和分支點由小腸刷狀緣的雙醣酶切成單醣。</p>
+<figure class="pic"><svg viewBox="0 0 480 220" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,sans-serif">
+<defs><marker id="m21" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#374151"/></marker></defs>
+<rect x="8" y="20" width="96" height="40" rx="10" fill="#fde68a" stroke="#b45309"/><text x="56" y="45" font-size="15" text-anchor="middle">澱粉</text>
+<path d="M106,40 L150,40" stroke="#374151" stroke-width="2.5" marker-end="url(#m21)"/>
+<text x="128" y="16" font-size="14" text-anchor="middle">α-澱粉酶</text><text x="128" y="74" font-size="14" text-anchor="middle" fill="#6b7280">口腔、小腸</text>
+<rect x="155" y="20" width="160" height="40" rx="10" fill="#fff7ed" stroke="#ea580c"/><text x="235" y="45" font-size="14" text-anchor="middle">麥芽糖、糊精</text>
+<path d="M318,40 L362,40" stroke="#374151" stroke-width="2.5" marker-end="url(#m21)"/>
+<text x="340" y="16" font-size="14" text-anchor="middle">雙醣酶</text><text x="340" y="74" font-size="14" text-anchor="middle" fill="#6b7280">刷狀緣</text>
+<rect x="366" y="20" width="106" height="40" rx="10" fill="#bbf7d0" stroke="#15803d"/><text x="419" y="45" font-size="15" text-anchor="middle">葡萄糖</text>
+<g font-size="14"><text x="20" y="112">蔗糖酶：蔗糖 → 葡萄糖＋果糖</text><text x="20" y="136">乳糖酶：乳糖 → 葡萄糖＋半乳糖</text><text x="20" y="160">麥芽糖酶、異麥芽糖酶：切麥芽糖和 α1→6 分支</text></g>
+<text x="20" y="198" font-size="14" fill="#b91c1c">乳糖酶不足 → 乳糖進大腸被發酵 → 脹氣、腹瀉（乳糖不耐）</text>
+</svg><figcaption>澱粉酶「只切直的、不切分支」，所以分支點要留給刷狀緣的酵素處理。</figcaption></figure>
+
+<h3 id="h14">單醣的吸收與葡萄糖運輸蛋白</h3>
+<p class="core">葡萄糖、半乳糖靠 SGLT1（和鈉一起，次級主動運輸）進小腸細胞；果糖靠 GLUT5；三者都經 GLUT2 出細胞進血液。肌肉、脂肪的 GLUT4 由胰島素控制。</p>
+<div class="tblwrap stackwrap"><table class="stack"><tr class="thdr"><th>運輸蛋白</th><th>在哪裡</th><th>特點</th></tr><tr><td data-label="運輸蛋白"><b>SGLT1</b></td><td data-label="在哪裡">小腸上皮（管腔面）</td><td data-label="特點">葡萄糖、半乳糖和 Na⁺ 一起進來；靠鈉鉀幫浦建立的鈉梯度（次級主動運輸），可逆濃度</td></tr><tr><td data-label="運輸蛋白"><b>SGLT2</b></td><td data-label="在哪裡">腎臟近曲小管</td><td data-label="特點">把濾液中的葡萄糖收回；糖尿病藥物 SGLT2 抑制劑就是讓糖從尿排出</td></tr><tr><td data-label="運輸蛋白"><b>GLUT5</b></td><td data-label="在哪裡">小腸上皮（管腔面）</td><td data-label="特點">果糖（促進擴散）</td></tr><tr><td data-label="運輸蛋白"><b>GLUT2</b></td><td data-label="在哪裡">小腸（血管面）、肝臟、胰臟 β 細胞</td><td data-label="特點">雙向、Km 高；讓肝臟和 β 細胞「感覺」血糖高低</td></tr><tr><td data-label="運輸蛋白"><b>GLUT1、GLUT3</b></td><td data-label="在哪裡">紅血球、腦</td><td data-label="特點">Km 低，血糖低也能穩定取得葡萄糖</td></tr><tr><td data-label="運輸蛋白"><b class="gl" data-gl="glut4">GLUT4</b></td><td data-label="在哪裡">骨骼肌、心肌、脂肪組織</td><td data-label="特點"><b>胰島素</b>讓它從細胞內移到細胞膜；運動也能讓肌肉的 GLUT4 上膜</td></tr></table></div>
+<div class="nut"><b class="t">營養連結</b>：運動後肌肉不用很多胰島素也能吸收葡萄糖（GLUT4 被收縮帶上膜），這是運動能改善胰島素阻抗的原因之一。</div>
+<div class="quiz"><h3 class="qhead">本節國考題 <span class="cnt"></span><button class="t" data-test="2.1">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="115-2-3102-27"></div><div class="q" data-id="115-2-3102-30"></div><div class="q" data-id="114-1-3102-28"></div><div class="q" data-id="114-1-3102-29"></div><div class="q" data-id="111-2-3102-27"></div></div></div>
+</section>
+<section class="sec" id="s2">
+<h2><span class="no">2.2</span>糖解作用</h2>
+<div class="en">Glycolysis</div>
+<div class="lead"><div><span class="lt">這節要說明什麼？</span>糖解在細胞的哪裡進行、十步反應分成「投資期」和「回收期」、三個不可逆又受調控的酵素、淨產物，以及沒有氧氣或沒有粒線體時丙酮酸怎麼變乳酸。</div><div><span class="lt lt2">為什麼接在 2.1 後面？</span>葡萄糖進了細胞，第一站就是糖解；而且每一種細胞都會糖解，紅血球甚至只能靠它。</div></div>
+<div class="oneline">糖解在細胞質把 1 個葡萄糖（6 碳）切成 2 個丙酮酸（3 碳），不需要氧，先花 2 ATP、再做出 4 ATP，淨得 2 ATP 和 2 NADH。</div>
+<div class="think">短跑衝刺時肌肉缺氧，還是能一直收縮一小段時間，為什麼？同時產生的「乳酸」又是怎麼來的？</div>
+
+<h3 id="h21">十步反應：投資期與回收期</h3>
+<p class="core">前 5 步花 2 個 ATP 把葡萄糖「活化」並切成兩半；後 5 步每一半各做出 2 個 ATP 和 1 個 NADH。</p>
+<figure class="pic"><svg viewBox="0 0 480 470" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,sans-serif">
+<defs><marker id="m22" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="5.5" refY="9" orient="auto"><path d="M0,0 L11,0 L5.5,11 z" fill="#374151"/></marker></defs>
+<rect x="6" y="6" width="468" height="214" rx="12" fill="#fff7ed" stroke="#fdba74"/><text x="14" y="26" font-size="14" fill="#c2410c" font-weight="700">投資期（花 2 ATP）</text>
+<rect x="6" y="228" width="468" height="236" rx="12" fill="#f0fdf4" stroke="#86efac"/><text x="14" y="248" font-size="14" fill="#15803d" font-weight="700">回收期（×2）</text>
+<g font-size="14.5" text-anchor="middle">
+<text x="170" y="48" font-weight="700">葡萄糖</text>
+<text x="170" y="98">葡萄糖-6-磷酸</text>
+<text x="170" y="140">果糖-6-磷酸</text>
+<text x="170" y="190">果糖-1,6-雙磷酸</text>
+<text x="170" y="276">甘油醛-3-磷酸（＋DHAP）</text>
+<text x="170" y="326">1,3-雙磷酸甘油酸</text>
+<text x="170" y="370">3-磷酸甘油酸 → 2-磷酸甘油酸</text>
+<text x="170" y="412">磷酸烯醇丙酮酸（PEP）</text>
+<text x="170" y="454" font-weight="700">丙酮酸</text></g>
+<g stroke="#374151" stroke-width="2"><path d="M170,54 L170,80" marker-end="url(#m22)"/><path d="M170,104 L170,124" marker-end="url(#m22)"/><path d="M170,146 L170,172" marker-end="url(#m22)"/><path d="M170,196 L170,258" marker-end="url(#m22)"/><path d="M170,282 L170,308" marker-end="url(#m22)"/><path d="M170,332 L170,352" marker-end="url(#m22)"/><path d="M170,376 L170,394" marker-end="url(#m22)"/><path d="M170,418 L170,436" marker-end="url(#m22)"/></g>
+<g font-size="13.5">
+<text x="182" y="72" fill="#b91c1c">① 己糖激酶　－ATP</text>
+<text x="182" y="166" fill="#b91c1c">③ PFK-1（限速）－ATP</text>
+<text x="182" y="230" fill="#374151">④ 醛縮酶：切成兩個 3 碳</text>
+<text x="182" y="302" fill="#1d4ed8">⑥ G3P 去氫酶　＋NADH</text>
+<text x="182" y="346" fill="#15803d">⑦ 磷酸甘油酸激酶　＋ATP</text>
+<text x="182" y="432" fill="#15803d">⑩ 丙酮酸激酶　＋ATP</text></g>
+<rect x="352" y="60" width="116" height="52" rx="8" fill="#fee2e2" stroke="#dc2626"/><text x="410" y="82" font-size="13.5" text-anchor="middle">紅字＝不可逆、</text><text x="410" y="100" font-size="13.5" text-anchor="middle">受調控的三步</text>
+<rect x="352" y="380" width="116" height="62" rx="8" fill="#dcfce7" stroke="#16a34a"/><text x="410" y="400" font-size="13.5" text-anchor="middle">淨得</text><text x="410" y="418" font-size="13.5" text-anchor="middle">2 ATP</text><text x="410" y="436" font-size="13.5" text-anchor="middle">2 NADH</text>
+</svg><figcaption>①③⑩是三個不可逆、受調控的酵素（糖質新生要繞過它們）；⑦和⑩是受質層次磷酸化。回收期每個 3 碳各走一次，所以 ATP 和 NADH 要乘以 2。</figcaption></figure>
+<ul class="dots">
+<li><b>地點</b>：細胞質。<b>不需要氧</b>，所有細胞都能做。</li>
+<li><b>投資期</b>：己糖激酶 <i class="en-term">hexokinase</i>（肝臟是葡萄糖激酶 <i class="en-term">glucokinase</i>）花 1 ATP；PFK-1 <i class="en-term">phosphofructokinase-1</i> 再花 1 ATP。</li>
+<li><b>回收期</b>：甘油醛-3-磷酸去氫酶 <i class="en-term">glyceraldehyde-3-phosphate dehydrogenase</i> 產生 NADH；磷酸甘油酸激酶、丙酮酸激酶 <i class="en-term">pyruvate kinase</i> 各做 1 ATP（受質層次磷酸化），乘以 2 共 4 ATP。</li>
+<li><b>淨產物</b>：2 丙酮酸＋<b>2 ATP</b>＋<b>2 NADH</b>（4 ATP 是總產量，要扣掉投資的 2 個）。</li>
+</ul>
+
+<h3 id="h22">三個調控點</h3>
+<p class="core">PFK-1 是限速酶：ATP、檸檬酸抑制；AMP、果糖-2,6-雙磷酸活化。己糖激酶被自己的產物抑制；丙酮酸激酶在肝臟受升糖素抑制。</p>
+<div class="tblwrap stackwrap"><table class="stack"><tr class="thdr"><th>酵素</th><th>活化</th><th>抑制</th></tr><tr><td data-label="酵素">己糖激酶（肌肉等）</td><td data-label="活化">—</td><td data-label="抑制">葡萄糖-6-磷酸（產物）</td></tr><tr><td data-label="酵素">葡萄糖激酶（肝臟）</td><td data-label="活化">胰島素（增加合成）、高血糖</td><td data-label="抑制">不被產物抑制；Km 高</td></tr><tr><td data-label="酵素"><b class="gl" data-gl="pfk">PFK-1</b>（限速）</td><td data-label="活化">AMP、<b>果糖-2,6-雙磷酸</b>、胰島素</td><td data-label="抑制">ATP、檸檬酸、H⁺</td></tr><tr><td data-label="酵素">丙酮酸激酶</td><td data-label="活化">果糖-1,6-雙磷酸（前饋）</td><td data-label="抑制">ATP、丙胺酸；肝臟中升糖素使它磷酸化而失活</td></tr></table></div>
+<p><b>果糖-2,6-雙磷酸</b>是糖解與糖質新生的總開關：胰島素讓它增加 → 活化 PFK-1（糖解）、抑制果糖-1,6-雙磷酸酶（糖質新生）；升糖素讓它減少 → 反過來。它由果糖-6-磷酸做成（2.5 會再看到）。</p>
+
+<h3 id="h23">丙酮酸的去路：乳酸與無氧</h3>
+<p class="core">有氧：丙酮酸進粒線體變乙醯輔酶 A。缺氧或沒有粒線體：丙酮酸被乳酸去氫酶還原成乳酸，把 NAD⁺ 還回來，糖解才能繼續。</p>
+<p>糖解第 6 步要用 NAD⁺。如果 NADH 沒辦法送到粒線體（缺氧、紅血球沒有粒線體），NAD⁺ 很快就用完，糖解會停。<b>乳酸去氫酶</b> <i class="en-term">lactate dehydrogenase</i> 把丙酮酸還原成乳酸，順便把 NADH 變回 NAD⁺，糖解就能繼續做 ATP。</p>
+<ul class="dots">
+<li><b>劇烈運動的肌肉</b>：氧氣不夠，乳酸增加。乳酸隨血液到肝臟，再做回葡萄糖（Cori 循環，2.5）。</li>
+<li><b class="gl" data-gl="rbc">紅血球</b>：沒有粒線體，<b>只能靠糖解</b>產生 ATP，最後產物是乳酸。</li>
+<li><b>酵母菌</b>：把丙酮酸變成乙醇和 CO₂（酒精發酵），也是為了把 NAD⁺ 還回來；不產生乳酸。</li>
+</ul>
+
+<h3 id="h24">紅血球的糖解：2,3-BPG 與丙酮酸激酶缺乏</h3>
+<p class="core">紅血球把 1,3-雙磷酸甘油酸轉成 2,3-BPG，讓血紅素比較容易放出氧；丙酮酸激酶缺乏是最常見的糖解酵素缺陷，造成溶血性貧血。</p>
+<ul class="dots">
+<li><b>2,3-BPG</b> <i class="en-term">2,3-bisphosphoglycerate</i>：由 1,3-BPG 經變位酶產生，結合在去氧血紅素上，<b>降低血紅素對氧的親和力</b>（氧解離曲線右移），組織比較容易拿到氧。到高山、貧血時 2,3-BPG 增加。代價是這條支路少做 1 個 ATP。</li>
+<li><b>丙酮酸激酶缺乏</b>：紅血球 ATP 不夠，鈉鉀幫浦維持不了細胞膜，紅血球破裂 → <b>溶血性貧血</b>。</li>
+<li>紅血球另一個弱點是 G6PD 缺乏（蠶豆症），屬於五碳醣路徑（2.7）。</li>
+</ul>
+
+<h3 id="h25">果糖與半乳糖怎麼進入糖解</h3>
+<p class="core">果糖在肝臟由果糖激酶磷酸化成果糖-1-磷酸，跳過 PFK-1 直接進入糖解後半段；半乳糖轉成葡萄糖-1-磷酸再接上。</p>
+<ul class="dots">
+<li><b>果糖</b>：肝臟 → 果糖-1-磷酸 → 醛縮酶 B 切成 DHAP 和甘油醛 → 進入糖解。因為<b>繞過了限速的 PFK-1</b>，大量果糖很容易一路變成乙醯輔酶 A 和脂肪（第 3 章：非酒精性脂肪肝）。果糖也可以作為糖質新生的原料。</li>
+<li><b>半乳糖</b>：→ 半乳糖-1-磷酸 → 與 UDP-葡萄糖交換 → 葡萄糖-1-磷酸 → 葡萄糖-6-磷酸。缺乏相關酵素就是<b>半乳糖血症</b>。</li>
+</ul>
+<div class="quiz"><h3 class="qhead">本節國考題 <span class="cnt"></span><button class="t" data-test="2.2">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="115-2-3102-29"></div><div class="q" data-id="115-1-3102-1"></div><div class="q" data-id="114-2-3102-26"></div><div class="q" data-id="113-2-3102-35"></div><div class="q" data-id="112-2-3102-21"></div><div class="q" data-id="111-1-3102-21"></div></div></div>
+</section>
+
+<section class="sec" id="s3">
+<h2><span class="no">2.3</span>丙酮酸去氫酶與檸檬酸循環</h2>
+<div class="en">Pyruvate Dehydrogenase and the Citric Acid Cycle</div>
+<div class="lead"><div><span class="lt">這節要說明什麼？</span>丙酮酸怎麼在粒線體變成<b>乙醯輔酶 A</b>（丙酮酸去氫酶複合體、它的調控）；<b>檸檬酸循環</b>八步怎麼走、每轉一圈產生什麼、在哪幾步受調控；它也是合成的原料站。</div><div><span class="lt lt2">為什麼接在糖解後面？</span>糖解只拿到葡萄糖能量的一小部分；大部分能量要等丙酮酸進粒線體、在檸檬酸循環被完全拆成 CO₂ 才放出來。脂肪酸和胺基酸最後也都匯到這裡。</div></div>
+<div class="oneline">丙酮酸去氫酶把丙酮酸變成乙醯輔酶 A（不可逆）；乙醯輔酶 A 和草醯乙酸合成檸檬酸，繞一圈放出 2 個 CO₂，產生 3 NADH、1 FADH₂、1 GTP，草醯乙酸再回到起點。</div>
+<div class="think">為什麼說「脂肪在醣類的火焰中燃燒」？如果草醯乙酸不夠，乙醯輔酶 A 會怎麼樣？</div>
+
+<h3 id="h31">丙酮酸去氫酶複合體</h3>
+<p class="core">在粒線體基質，丙酮酸 → 乙醯輔酶 A＋CO₂＋NADH；需要 TPP、硫辛酸、CoA、FAD、NAD⁺；不可逆，所以乙醯輔酶 A 不能回頭做葡萄糖。</p>
+<p>丙酮酸先經運輸蛋白進入粒線體，再由<b class="gl" data-gl="pdh">丙酮酸去氫酶複合體</b> <i class="en-term">pyruvate dehydrogenase complex</i> 進行<b>氧化去羧</b>。複合體有三個酵素：E1（丙酮酸去氫酶，TPP）、E2（二氫硫辛醯胺轉乙醯酶 <i class="en-term">dihydrolipoamide transacetylase</i>，硫辛酸、CoA）、E3（二氫硫辛醯胺去氫酶，FAD、NAD⁺）——第 1 章 1.4 的五個輔因子就是在這裡用的。</p>
+<div class="tblwrap stackwrap"><table class="stack"><tr class="thdr"><th>調控</th><th>使它「開」</th><th>使它「關」</th></tr><tr><td data-label="調控">產物回饋</td><td data-label="使它「開」">丙酮酸、NAD⁺、CoA、ADP</td><td data-label="使它「關」">乙醯輔酶 A、NADH、ATP</td></tr><tr><td data-label="調控">磷酸化</td><td data-label="使它「開」"><b>PDH 磷酸酶</b>去磷酸（胰島素、<b>Ca²⁺</b>活化——肌肉收縮時打開）</td><td data-label="使它「關」"><b>PDH 激酶（PDK）</b>磷酸化（被乙醯輔酶 A、NADH、ATP 活化）</td></tr></table></div>
+<ul class="dots">
+<li>飢餓或吃高脂飲食時，β-氧化產生很多乙醯輔酶 A、NADH → 活化 PDK → 關掉 PDH，<b>把丙酮酸留下來做糖質新生</b>，同時改燒脂肪酸。</li>
+<li>癌細胞常大量表現 PDK，關掉 PDH，偏好糖解產能（瓦氏效應）。</li>
+<li><b>先天性 PDH 缺乏症</b>：丙酮酸卡住 → 變成乳酸 → <b>乳酸中毒</b>。原因可以是 E1 或 PDH 磷酸酶的基因缺陷。治療方向：<b>抑制 PDK</b>（例如二氯乙酸）讓殘存的 PDH 保持開啟；使用<b>生酮飲食</b>（酮體不經 PDH 就能產生乙醯輔酶 A）。活化 PDK 只會更糟。</li>
+</ul>
+
+<h3 id="h32">檸檬酸循環：繞一圈</h3>
+<p class="core">8 步：草醯乙酸＋乙醯輔酶 A → 檸檬酸 → 異檸檬酸 → α-酮戊二酸 → 琥珀醯輔酶 A → 琥珀酸 → 延胡索酸 → 蘋果酸 → 草醯乙酸。</p>
+<figure class="pic"><svg viewBox="0 0 480 430" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,sans-serif">
+<defs><marker id="m23" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 z" fill="#374151"/></marker></defs>
+<circle cx="240" cy="230" r="128" fill="none" stroke="#cbd5e1" stroke-width="14"/>
+<rect x="170" y="8" width="140" height="34" rx="9" fill="#bbf7d0" stroke="#15803d"/><text x="240" y="30" font-size="15" text-anchor="middle" font-weight="700">乙醯輔酶 A</text>
+<path d="M240,44 L240,92" stroke="#15803d" stroke-width="2.5" marker-end="url(#m23)"/>
+<g font-size="14.5" text-anchor="middle">
+<text x="240" y="112" font-weight="700">檸檬酸</text>
+<text x="370" y="160">異檸檬酸</text>
+<text x="392" y="250">α-酮戊二酸</text>
+<text x="350" y="340">琥珀醯輔酶 A</text>
+<text x="240" y="378">琥珀酸</text>
+<text x="120" y="340">延胡索酸</text>
+<text x="88" y="250">蘋果酸</text>
+<text x="108" y="160" font-weight="700">草醯乙酸</text></g>
+<g font-size="13.5">
+<text x="250" y="72" fill="#6b7280">① 檸檬酸合成酶</text>
+<text x="412" y="200" fill="#1d4ed8" text-anchor="middle">③ NADH＋CO₂</text>
+<text x="420" y="296" fill="#1d4ed8" text-anchor="middle">④ NADH＋CO₂</text>
+<text x="310" y="404" fill="#15803d" text-anchor="middle">⑤ GTP</text>
+<text x="170" y="404" fill="#c2410c" text-anchor="middle">⑥ FADH₂</text>
+<text x="60" y="200" fill="#1d4ed8" text-anchor="middle">⑧ NADH</text></g>
+<g fill="none" stroke="#374151" stroke-width="2"><path d="M282,118 Q330,128 352,146" marker-end="url(#m23)"/><path d="M384,170 Q398,200 396,232" marker-end="url(#m23)"/><path d="M394,262 Q392,300 372,322" marker-end="url(#m23)"/><path d="M320,350 Q290,370 270,374" marker-end="url(#m23)"/><path d="M212,376 Q170,368 146,350" marker-end="url(#m23)"/><path d="M106,326 Q90,298 88,268" marker-end="url(#m23)"/><path d="M86,234 Q86,196 100,174" marker-end="url(#m23)"/><path d="M146,152 Q180,122 206,114" marker-end="url(#m23)"/></g>
+<text x="240" y="222" font-size="15" text-anchor="middle" font-weight="700">每轉一圈</text>
+<text x="240" y="244" font-size="14" text-anchor="middle">3 NADH・1 FADH₂</text>
+<text x="240" y="264" font-size="14" text-anchor="middle">1 GTP・2 CO₂</text>
+</svg><figcaption>粒線體基質中進行（琥珀酸去氫酶例外，嵌在粒線體內膜上，也是電子傳遞鏈的複合體 II）。草醯乙酸繞一圈回來，可以一直接新的乙醯輔酶 A。</figcaption></figure>
+<div class="tblwrap stackwrap"><table class="stack"><tr class="thdr"><th>步驟</th><th>酵素</th><th>產物／重點</th></tr><tr><td data-label="步驟">① 草醯乙酸＋乙醯輔酶 A → 檸檬酸</td><td data-label="酵素">檸檬酸合成酶</td><td data-label="產物／重點">入口</td></tr><tr><td data-label="步驟">② 檸檬酸 → 異檸檬酸</td><td data-label="酵素">烏頭酸酶</td><td data-label="產物／重點">—</td></tr><tr><td data-label="步驟">③ 異檸檬酸 → α-酮戊二酸</td><td data-label="酵素"><b>異檸檬酸去氫酶</b>（限速）</td><td data-label="產物／重點">NADH＋CO₂；ADP、Ca²⁺ 活化，ATP、NADH 抑制</td></tr><tr><td data-label="步驟">④ α-酮戊二酸 → 琥珀醯輔酶 A</td><td data-label="酵素"><b>α-酮戊二酸去氫酶複合體</b></td><td data-label="產物／重點">NADH＋CO₂；輔因子和 PDH 一樣；Ca²⁺ 活化，產物（NADH、琥珀醯輔酶 A、ATP）抑制</td></tr><tr><td data-label="步驟">⑤ 琥珀醯輔酶 A → 琥珀酸</td><td data-label="酵素">琥珀醯輔酶 A 合成酶</td><td data-label="產物／重點"><b>GTP</b>（受質層次磷酸化）</td></tr><tr><td data-label="步驟">⑥ 琥珀酸 → 延胡索酸</td><td data-label="酵素"><b>琥珀酸去氫酶</b></td><td data-label="產物／重點"><b>FADH₂</b>；唯一在內膜上（複合體 II）；丙二酸競爭型抑制</td></tr><tr><td data-label="步驟">⑦ 延胡索酸 → 蘋果酸</td><td data-label="酵素">延胡索酸酶</td><td data-label="產物／重點">加水</td></tr><tr><td data-label="步驟">⑧ 蘋果酸 → 草醯乙酸</td><td data-label="酵素">蘋果酸去氫酶</td><td data-label="產物／重點">NADH</td></tr></table></div>
+<div class="warn"><b class="t">易混淆</b>：α-酮戊二酸去氫酶做的是「α-酮戊二酸 → 琥珀醯輔酶 A」；「琥珀醯輔酶 A → 琥珀酸」是下一個酵素（琥珀醯輔酶 A 合成酶）。產 FADH₂ 的只有琥珀酸去氫酶；產 GTP 的只有琥珀醯輔酶 A 合成酶。</div>
+
+<h3 id="h33">算一算：一個葡萄糖做多少 ATP</h3>
+<p class="core">一個葡萄糖完全氧化約得 30～32 ATP；大部分來自 NADH、FADH₂ 經電子傳遞鏈（2.4）。</p>
+<div class="tblwrap stackwrap"><table class="stack"><tr class="thdr"><th>階段</th><th>直接得到</th><th>折合 ATP（約）</th></tr><tr><td data-label="階段">糖解</td><td data-label="直接得到">2 ATP＋2 NADH</td><td data-label="折合 ATP（約）">2＋（3～5）</td></tr><tr><td data-label="階段">丙酮酸去氫酶 ×2</td><td data-label="直接得到">2 NADH</td><td data-label="折合 ATP（約）">5</td></tr><tr><td data-label="階段">檸檬酸循環 ×2</td><td data-label="直接得到">2 GTP＋6 NADH＋2 FADH₂</td><td data-label="折合 ATP（約）">2＋15＋3</td></tr><tr><td data-label="階段">合計</td><td data-label="直接得到">—</td><td data-label="折合 ATP（約）">約 30～32</td></tr></table></div>
+<p>糖解的 NADH 在細胞質，要靠「穿梭系統」把電子送進粒線體：甘油磷酸穿梭（肌肉、腦，交給 FAD，約 1.5 ATP）或蘋果酸-天門冬胺酸穿梭（肝臟、心臟，交給 NAD⁺，約 2.5 ATP），所以總數是範圍。</p>
+
+<h3 id="h34">檸檬酸循環是原料站</h3>
+<p class="core">循環的中間物會被拿去做脂肪酸、胺基酸、血基質、葡萄糖；被拿走後要靠「補充反應」補回，最重要的是丙酮酸羧化酶做草醯乙酸。</p>
+<ul class="dots">
+<li>檸檬酸出粒線體 → 做脂肪酸、膽固醇（第 3 章）。</li>
+<li>α-酮戊二酸 ↔ 麩胺酸；草醯乙酸 ↔ 天門冬胺酸（第 4 章轉胺）。</li>
+<li>琥珀醯輔酶 A → 血基質。</li>
+<li>草醯乙酸 → 糖質新生（2.5）。</li>
+<li><b>補充反應</b> <i class="en-term">anaplerotic reaction</i>：丙酮酸羧化酶（生物素，被乙醯輔酶 A 活化）把丙酮酸變成草醯乙酸。乙醯輔酶 A 多、草醯乙酸不夠時，乙醯輔酶 A 進不了循環，肝臟就轉去做酮體（第 3 章）——這就是「脂肪在醣類的火焰中燃燒」。</li>
+<li>醣、脂肪、蛋白質都必須經過檸檬酸循環，才能<b>完全氧化</b>成 CO₂ 和水。</li>
+</ul>
+<div class="quiz"><h3 class="qhead">本節國考題 <span class="cnt"></span><button class="t" data-test="2.3">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="115-2-3102-41"></div><div class="q" data-id="115-2-3102-49"></div><div class="q" data-id="115-2-3102-50"></div><div class="q" data-id="114-1-3102-48"></div><div class="q" data-id="113-2-3102-32"></div><div class="q" data-id="113-1-3102-33"></div><div class="q" data-id="113-1-3102-50"></div><div class="q" data-id="112-2-3102-27"></div><div class="q" data-id="112-2-3102-31"></div><div class="q" data-id="112-1-3102-28"></div><div class="q" data-id="111-2-3102-21"></div><div class="q" data-id="111-2-3102-40"></div></div></div>
+</section>
+<section class="sec" id="s4">
+<h2><span class="no">2.4</span>電子傳遞鏈與氧化磷酸化</h2>
+<div class="en">Electron Transport Chain and Oxidative Phosphorylation</div>
+<div class="lead"><div><span class="lt">這節要說明什麼？</span>NADH、FADH₂ 的電子在粒線體內膜上經過哪些複合體、最後交給誰；電子流動怎麼把質子打出去、<b>ATP 合成酶</b>怎麼用質子回流做 ATP；<b>抑制劑</b>和<b>去偶合劑</b>的差別。</div><div><span class="lt lt2">為什麼接在 2.3 後面？</span>檸檬酸循環產生的不是 ATP，主要是 NADH 和 FADH₂；這一節把它們「換成」ATP。細胞的 ATP 九成以上在這裡做出來。</div></div>
+<div class="oneline">電子從 NADH（或 FADH₂）一路傳到氧氣，過程中把質子打到膜間隙；質子順著梯度經 ATP 合成酶流回基質，推動 ADP 變成 ATP。</div>
+<div class="think">氰化物中毒會讓人很快死亡；減肥藥 2,4-二硝基苯酚則會讓人發高燒死亡。兩者都讓 ATP 做不出來，為什麼症狀這麼不一樣？</div>
+
+<h3 id="h41">電子的路線</h3>
+<p class="core">NADH → 複合體 I → 輔酶 Q；FADH₂（琥珀酸）→ 複合體 II → 輔酶 Q；輔酶 Q → 複合體 III → 細胞色素 c → 複合體 IV → O₂ → H₂O。</p>
+<figure class="pic"><svg viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,sans-serif">
+<defs><marker id="m24" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 z" fill="#2563eb"/></marker>
+<marker id="m24b" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 z" fill="#dc2626"/></marker></defs>
+<text x="10" y="22" font-size="14" fill="#dc2626">膜間隙（H⁺ 多）</text>
+<rect x="0" y="100" width="480" height="60" fill="#fde68a" opacity=".55"/><text x="388" y="196" font-size="14" text-anchor="end" fill="#92400e">內膜</text>
+<text x="10" y="246" font-size="14" fill="#1d4ed8">基質</text>
+<g font-size="15" font-weight="700" text-anchor="middle">
+<rect x="14" y="88" width="56" height="84" rx="10" fill="#c4b5fd" stroke="#6d28d9"/><text x="42" y="135">I</text>
+<rect x="82" y="118" width="50" height="54" rx="10" fill="#a5f3fc" stroke="#0e7490"/><text x="107" y="150">II</text>
+<ellipse cx="160" cy="130" rx="20" ry="13" fill="#fde047" stroke="#a16207"/><text x="160" y="135" font-size="14">Q</text>
+<rect x="190" y="88" width="62" height="84" rx="10" fill="#c4b5fd" stroke="#6d28d9"/><text x="221" y="135">III</text>
+<circle cx="278" cy="78" r="15" fill="#fca5a5" stroke="#b91c1c"/><text x="278" y="83" font-size="14">c</text>
+<rect x="300" y="88" width="62" height="84" rx="10" fill="#c4b5fd" stroke="#6d28d9"/><text x="331" y="135">IV</text>
+<rect x="396" y="80" width="70" height="100" rx="12" fill="#bbf7d0" stroke="#15803d"/><text x="431" y="125" font-size="14">ATP</text><text x="431" y="143" font-size="14">合成酶</text></g>
+<g font-size="13.5"><text x="18" y="212">NADH</text><text x="88" y="212">FADH₂</text><text x="300" y="212">½O₂ → H₂O</text><text x="474" y="246" text-anchor="end">ADP＋Pi → ATP</text></g>
+<g stroke="#2563eb" stroke-width="2.2" fill="none"><path d="M42,196 L42,176" marker-end="url(#m24)"/><path d="M107,196 L107,176" marker-end="url(#m24)"/><path d="M72,128 L138,128" marker-end="url(#m24)"/><path d="M132,145 L142,140" marker-end="url(#m24)"/><path d="M180,128 L188,128" marker-end="url(#m24)"/><path d="M240,86 L264,80" marker-end="url(#m24)"/><path d="M292,80 L314,88" marker-end="url(#m24)"/><path d="M331,174 L331,194" marker-end="url(#m24)"/></g>
+<g stroke="#dc2626" stroke-width="2.2"><path d="M42,86 L42,40" marker-end="url(#m24b)"/><path d="M221,86 L221,40" marker-end="url(#m24b)"/><path d="M331,86 L331,40" marker-end="url(#m24b)"/><path d="M431,40 L431,76" marker-end="url(#m24b)"/></g>
+<g font-size="13.5" fill="#b91c1c"><text x="50" y="52">H⁺</text><text x="229" y="52">H⁺</text><text x="339" y="52">H⁺</text><text x="380" y="52">H⁺ 流回</text></g>
+<text x="240" y="276" font-size="13.5" text-anchor="middle" fill="#374151">藍線＝電子；紅線＝質子。II 不打質子，所以 FADH₂ 換到的 ATP 比較少</text>
+</svg><figcaption>I、III、IV 一邊傳電子、一邊把質子打到膜間隙；質子只能經過 ATP 合成酶流回來，就像水壩的水推動發電機。</figcaption></figure>
+<div class="tblwrap stackwrap"><table class="stack"><tr class="thdr"><th>成員</th><th>名稱</th><th>做什麼</th></tr><tr><td data-label="成員">複合體 I</td><td data-label="名稱">NADH 去氫酶（含 FMN、鐵硫中心）</td><td data-label="做什麼">接 NADH 的電子交給 Q；打質子</td></tr><tr><td data-label="成員">複合體 II</td><td data-label="名稱">琥珀酸去氫酶（含 FAD）</td><td data-label="做什麼">接琥珀酸的電子交給 Q；<b>不打質子</b></td></tr><tr><td data-label="成員"><b class="gl" data-gl="coq">輔酶 Q</b>（泛醌）</td><td data-label="名稱">脂溶性小分子</td><td data-label="做什麼">在內膜脂質中搬電子：I、II → III；還原態也有抗氧化作用</td></tr><tr><td data-label="成員">複合體 III</td><td data-label="名稱">細胞色素 bc₁</td><td data-label="做什麼">Q → 細胞色素 c；打質子</td></tr><tr><td data-label="成員">細胞色素 c</td><td data-label="名稱">小的水溶性蛋白</td><td data-label="做什麼">在膜間隙那一面搬電子 III → IV</td></tr><tr><td data-label="成員">複合體 IV</td><td data-label="名稱">細胞色素氧化酶（含鐵、銅）</td><td data-label="做什麼">把電子交給 <b>O₂</b>，產生水；打質子</td></tr></table></div>
+<ul class="dots">
+<li><b>最後的電子接受者是氧氣</b>（不是水；水是產物）。這就是我們需要呼吸的原因。</li>
+<li>直接和泛醌接觸的是複合體 I、II（交給 Q）和 III（從 Q 拿）；<b>複合體 IV 不直接接觸泛醌</b>，它從細胞色素 c 拿電子。</li>
+<li><b class="gl" data-gl="cyt">細胞色素</b> <i class="en-term">cytochrome</i>：含血基質的蛋白質，靠鐵在 Fe²⁺ 和 Fe³⁺ 之間變換來傳電子。</li>
+</ul>
+
+<h3 id="h42">化學滲透：質子梯度推動 ATP 合成酶</h3>
+<p class="core">「氧化（電子傳遞）」和「磷酸化（做 ATP）」靠質子梯度連在一起，叫偶合；1 NADH 約得 2.5 ATP，1 FADH₂ 約 1.5 ATP。</p>
+<p>電子傳遞鏈本身不做 ATP，它只負責把質子打到膜間隙，形成濃度差和電位差（質子動力）。質子回流經過 <b>ATP 合成酶</b> <i class="en-term">ATP synthase</i>（複合體 V）時，帶動它旋轉，把 ADP＋Pi 接成 ATP。這個「電子傳遞（氧化）」伴隨「ATP 生成（磷酸化）」的關係叫做<b class="gl" data-gl="oxphos">氧化磷酸化</b>的<b>偶合</b> <i class="en-term">coupling</i>。</p>
+<ul class="dots">
+<li>ADP 多（剛運動完）→ ATP 合成酶忙 → 質子回流快 → 電子傳遞也加快；ADP 少 → 整條鏈慢下來。這叫<b>呼吸控制</b>。</li>
+<li>P/O 比：每用掉一個氧原子做出幾個 ATP。NADH 約 2.5，FADH₂ 約 1.5。</li>
+</ul>
+
+<h3 id="h43">抑制劑與去偶合劑</h3>
+<p class="core">抑制劑擋住電子流：電子傳不下去，耗氧和 ATP 都停。去偶合劑讓質子漏回去：電子照跑、耗氧甚至增加，但 ATP 做不出來，能量變成熱。</p>
+<div class="tblwrap stackwrap"><table class="stack"><tr class="thdr"><th>種類</th><th>例子</th><th>結果</th></tr><tr><td data-label="種類">複合體 I 抑制劑</td><td data-label="例子">魚藤酮、安密妥</td><td data-label="結果">NADH 的電子進不去</td></tr><tr><td data-label="種類">複合體 III 抑制劑</td><td data-label="例子">抗黴素 A</td><td data-label="結果">—</td></tr><tr><td data-label="種類">複合體 IV 抑制劑</td><td data-label="例子"><b>氰化物、一氧化碳</b>、疊氮化物</td><td data-label="結果">電子交不給氧 → 呼吸停止、細胞缺能量，很快致死</td></tr><tr><td data-label="種類">ATP 合成酶抑制劑</td><td data-label="例子">寡黴素</td><td data-label="結果">質子回不來 → 電子傳遞也被迫停下</td></tr><tr><td data-label="種類"><b class="gl" data-gl="uncoupler">去偶合劑</b></td><td data-label="例子"><b>2,4-二硝基苯酚（DNP）</b>、高劑量阿斯匹靈</td><td data-label="結果">質子從別的路漏回去 → ATP 少、<b>耗氧增加、產熱</b> → 高燒致死（不是窒息）</td></tr><tr><td data-label="種類">生理性去偶合</td><td data-label="例子"><b>UCP1</b>（產熱素，棕色脂肪）</td><td data-label="結果">寒冷、交感神經、瘦體素促進 → 產熱維持體溫</td></tr></table></div>
+<div class="nut"><b class="t">營養連結</b>：嬰兒和冬眠動物有較多棕色脂肪，靠 UCP1 產熱。瘦體素經下視丘和交感神經增加 UCP1 的合成，是它增加能量消耗的方式之一。</div>
+<div class="quiz"><h3 class="qhead">本節國考題 <span class="cnt"></span><button class="t" data-test="2.4">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="115-2-3102-42"></div><div class="q" data-id="115-1-3102-47"></div><div class="q" data-id="115-1-3102-48"></div><div class="q" data-id="114-1-3102-45"></div><div class="q" data-id="113-2-3102-50"></div><div class="q" data-id="113-1-3102-48"></div><div class="q" data-id="111-1-3102-25"></div><div class="q" data-id="111-1-3102-39"></div></div></div>
+</section>
+
+<section class="sec" id="s5">
+<h2><span class="no">2.5</span>糖質新生</h2>
+<div class="en">Gluconeogenesis</div>
+<div class="lead"><div><span class="lt">這節要說明什麼？</span>肚子餓的時候，身體用哪些<b>原料</b>做新的葡萄糖、在<b>哪些器官</b>做、怎麼<b>繞過</b>糖解的三個不可逆步驟，以及糖解和糖質新生怎麼互相切換、不會同時進行。</div><div><span class="lt lt2">為什麼接在這裡？</span>前面學的是「拆葡萄糖」；這節是反方向。要先懂糖解的三個不可逆步驟（2.2）和檸檬酸循環的草醯乙酸（2.3），才看得懂繞道怎麼走。</div></div>
+<div class="oneline">糖質新生在肝臟（長期飢餓時也在腎臟），用乳酸、甘油、生糖胺基酸做葡萄糖；它把糖解大部分步驟倒著走，只有三個不可逆的地方要換酵素繞道。</div>
+<div class="think">大腦和紅血球每天要用掉一百多公克葡萄糖，可是肝醣存量一天就用完了。斷食第二天以後，血糖是怎麼維持的？為什麼脂肪那麼多，卻不能拿來做葡萄糖？</div>
+
+<h3 id="h51">原料與地點</h3>
+<p class="core">原料：乳酸、丙酮酸、甘油、生糖胺基酸（丙胺酸等）、丙酸（奇數碳脂肪酸）。不能用：乙醯輔酶 A、偶數碳脂肪酸、生酮胺基酸。</p>
+<ul class="dots">
+<li><b>地點</b>：主要是<b>肝臟</b>，長期飢餓時<b>腎臟</b>也做；酵素分散在粒線體、細胞質和內質網。<b>肌肉不做糖質新生</b>（缺葡萄糖-6-磷酸酶）。</li>
+<li><b>乳酸</b>：肌肉、紅血球產生的乳酸送到肝臟做回葡萄糖，再送回去用——<b class="gl" data-gl="cori">柯氏循環</b> <i class="en-term">Cori cycle</i>。</li>
+<li><b>丙胺酸</b>：肌肉分解蛋白質，把胺基交給丙酮酸成丙胺酸，送到肝臟——葡萄糖-丙胺酸循環。</li>
+<li><b>甘油</b>：脂肪分解出的甘油，在肝臟經甘油激酶 → 甘油-3-磷酸 → DHAP，接上糖解中段。</li>
+<li><b>為什麼脂肪酸不能做糖？</b>偶數碳脂肪酸只會變成乙醯輔酶 A，而丙酮酸 → 乙醯輔酶 A 不可逆；乙醯輔酶 A 進檸檬酸循環會以 2 個 CO₂ 離開，沒有「淨」多出草醯乙酸。（植物和細菌有乙醛酸循環可以，人沒有。）</li>
+</ul>
+
+<h3 id="h52">三個繞道</h3>
+<p class="core">①丙酮酸 → 草醯乙酸 → PEP（丙酮酸羧化酶＋PEPCK）②果糖-1,6-雙磷酸 → 果糖-6-磷酸（果糖-1,6-雙磷酸酶）③葡萄糖-6-磷酸 → 葡萄糖（葡萄糖-6-磷酸酶）。</p>
+<figure class="pic"><svg viewBox="0 0 480 330" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,sans-serif">
+<defs><marker id="m25" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 z" fill="#374151"/></marker>
+<marker id="m25g" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 z" fill="#15803d"/></marker></defs>
+<text x="120" y="20" font-size="14" text-anchor="middle" fill="#b91c1c" font-weight="700">糖解（往下）</text><text x="360" y="20" font-size="14" text-anchor="middle" fill="#15803d" font-weight="700">糖質新生（往上）</text>
+<g font-size="14.5" text-anchor="middle"><text x="240" y="48" font-weight="700">葡萄糖</text><text x="240" y="108">葡萄糖-6-磷酸</text><text x="240" y="160">果糖-6-磷酸</text><text x="240" y="216">果糖-1,6-雙磷酸</text><text x="240" y="268">磷酸烯醇丙酮酸 PEP</text><text x="240" y="322" font-weight="700">丙酮酸</text></g>
+<g stroke="#dc2626" stroke-width="2.2" fill="none"><path d="M200,54 L200,92" marker-end="url(#m25)"/><path d="M200,166 L200,200" marker-end="url(#m25)"/><path d="M200,274 L200,306" marker-end="url(#m25)"/></g>
+<g font-size="13.5" fill="#b91c1c" text-anchor="end"><text x="192" y="78">己糖激酶</text><text x="192" y="188">PFK-1</text><text x="192" y="294">丙酮酸激酶</text></g>
+<g stroke="#15803d" stroke-width="2.2" fill="none"><path d="M280,92 L280,56" marker-end="url(#m25g)"/><path d="M280,200 L280,168" marker-end="url(#m25g)"/><path d="M290,306 C330,306 330,274 290,274" marker-end="url(#m25g)"/></g>
+<g font-size="13.5" fill="#15803d"><text x="288" y="72">③ 葡萄糖-6-磷酸酶</text><text x="288" y="86" font-size="14">（肝、腎；內質網）</text><text x="288" y="188">② 果糖-1,6-雙磷酸酶</text><text x="334" y="282">① 丙酮酸羧化酶</text><text x="334" y="298">　＋ PEPCK</text></g>
+<g stroke="#9ca3af" stroke-width="1.6"><path d="M240,116 L240,144" marker-end="url(#m25)"/><path d="M240,224 L240,252" marker-end="url(#m25)"/></g>
+</svg><figcaption>灰色箭頭是可逆的步驟，兩條路共用；紅色是糖解專用、綠色是糖質新生專用。</figcaption></figure>
+<div class="tblwrap stackwrap"><table class="stack"><tr class="thdr"><th>繞道</th><th>酵素</th><th>重點</th></tr><tr><td data-label="繞道">① 丙酮酸 → 草醯乙酸</td><td data-label="酵素"><b>丙酮酸羧化酶</b></td><td data-label="重點">粒線體；需<b>生物素</b>、ATP、CO₂；被<b>乙醯輔酶 A 活化</b></td></tr><tr><td data-label="繞道">　草醯乙酸 → PEP</td><td data-label="酵素"><b>PEPCK</b>（磷酸烯醇丙酮酸羧激酶）</td><td data-label="重點">用 <b>GTP</b>；草醯乙酸不能直接穿過粒線體膜，先變成蘋果酸（或天門冬胺酸）出來再變回去；升糖素、皮質醇增加它的基因轉錄</td></tr><tr><td data-label="繞道">② 果糖-1,6-雙磷酸 → 果糖-6-磷酸</td><td data-label="酵素"><b>果糖-1,6-雙磷酸酶</b></td><td data-label="重點">被 AMP、果糖-2,6-雙磷酸<b>抑制</b>；被檸檬酸活化</td></tr><tr><td data-label="繞道">③ 葡萄糖-6-磷酸 → 葡萄糖</td><td data-label="酵素"><b class="gl" data-gl="g6pase">葡萄糖-6-磷酸酶</b></td><td data-label="重點">只在<b>肝、腎</b>（內質網）；肌肉、脂肪沒有</td></tr></table></div>
+<p>代價：做一個葡萄糖要花 4 ATP＋2 GTP＋2 NADH，比糖解得到的多很多——所以這是「餓的時候才做」的事。</p>
+
+<h3 id="h53">糖解與糖質新生的切換</h3>
+<p class="core">兩條路不會同時全速進行：能量多、升糖素多時走糖質新生；AMP 多、胰島素多、果糖-2,6-雙磷酸多時走糖解。</p>
+<div class="tblwrap stackwrap"><table class="stack"><tr class="thdr"><th>訊號</th><th>糖解</th><th>糖質新生</th></tr><tr><td data-label="訊號">果糖-2,6-雙磷酸 ↑（胰島素）</td><td data-label="糖解">↑（活化 PFK-1）</td><td data-label="糖質新生">↓（抑制果糖-1,6-雙磷酸酶）</td></tr><tr><td data-label="訊號">AMP ↑（能量不夠）</td><td data-label="糖解">↑</td><td data-label="糖質新生">↓（先產能）</td></tr><tr><td data-label="訊號">乙醯輔酶 A ↑（脂肪酸氧化多）</td><td data-label="糖解">↓（抑制 PDH）</td><td data-label="糖質新生">↑（活化丙酮酸羧化酶）</td></tr><tr><td data-label="訊號">升糖素 → cAMP ↑</td><td data-label="糖解">↓（F-2,6-BP 減少；肝臟丙酮酸激酶失活）</td><td data-label="糖質新生">↑（PEPCK 基因轉錄增加）</td></tr></table></div>
+<div class="warn"><b class="t">易混淆</b>：在骨骼肌，糖質新生<b>不是</b>糖解的逆反應——肌肉根本不做糖質新生；而在肝臟，它也不是單純的逆反應，三個地方要換酵素。</div>
+<div class="quiz"><h3 class="qhead">本節國考題 <span class="cnt"></span><button class="t" data-test="2.5">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="115-1-3102-26"></div><div class="q" data-id="115-1-3102-28"></div><div class="q" data-id="114-2-3102-28"></div><div class="q" data-id="113-2-4102-5"></div><div class="q" data-id="113-1-3102-34"></div><div class="q" data-id="113-1-3102-37"></div><div class="q" data-id="112-1-3102-21"></div><div class="q" data-id="111-2-3102-22"></div><div class="q" data-id="111-1-3102-26"></div><div class="q" data-id="111-1-3102-38"></div></div></div>
+</section>
+<section class="sec" id="s6">
+<h2><span class="no">2.6</span>肝醣的合成與分解</h2>
+<div class="en">Glycogenesis and Glycogenolysis</div>
+<div class="lead"><div><span class="lt">這節要說明什麼？</span>肝醣怎麼一個一個接上葡萄糖（<b>UDP-葡萄糖</b>、肝醣合成酶、分支酶）、怎麼拆（<b>肝醣磷解酶</b>、去分支酶）、肝臟和肌肉的肝醣用途為什麼不同，以及激素怎麼用磷酸化切換兩邊。</div><div><span class="lt lt2">為什麼接在糖質新生後面？</span>飯後先存肝醣，餓了先拆肝醣、再靠糖質新生；兩者合起來才是完整的血糖維持。這節也是第 1 章「磷酸化開關」最典型的例子。</div></div>
+<div class="oneline">合成：葡萄糖-1-磷酸＋UTP → UDP-葡萄糖，由肝醣合成酶接上 α1→4 鍵；分解：肝醣磷解酶用磷酸切下葡萄糖-1-磷酸。肝肝醣維持血糖，肌肝醣只給肌肉自己用。</div>
+<div class="think">肌肉裡存的肝醣比肝臟還多，為什麼空腹時血糖卻只靠肝臟的肝醣？</div>
+
+<h3 id="h61">合成：肝醣生成</h3>
+<p class="core">葡萄糖 → 葡萄糖-6-磷酸 →（磷酸葡萄糖變位酶）葡萄糖-1-磷酸 →＋UTP → UDP-葡萄糖 →（肝醣合成酶）接到肝醣鏈的非還原端；分支酶做出 α1→6 分支。</p>
+<figure class="pic"><svg viewBox="0 0 480 220" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,sans-serif">
+<defs><marker id="m26" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 z" fill="#374151"/></marker></defs>
+<g font-size="14" text-anchor="middle">
+<rect x="6" y="12" width="104" height="36" rx="9" fill="#fde68a" stroke="#b45309"/><text x="58" y="35">葡萄糖-6-P</text>
+<rect x="138" y="12" width="104" height="36" rx="9" fill="#fde68a" stroke="#b45309"/><text x="190" y="35">葡萄糖-1-P</text>
+<rect x="270" y="12" width="96" height="36" rx="9" fill="#e0e7ff" stroke="#4338ca"/><text x="318" y="35">UDP-葡萄糖</text>
+<rect x="394" y="12" width="80" height="36" rx="9" fill="#dbeafe" stroke="#2563eb"/><text x="434" y="35">肝醣</text></g>
+<g stroke="#15803d" stroke-width="2.2"><path d="M112,30 L134,30" marker-end="url(#m26)"/><path d="M244,30 L266,30" marker-end="url(#m26)"/><path d="M368,30 L390,30" marker-end="url(#m26)"/></g>
+<g font-size="14" text-anchor="middle" fill="#166534"><text x="123" y="68">變位酶</text><text x="255" y="68">＋UTP</text><text x="380" y="68">合成酶</text></g>
+<text x="240" y="98" font-size="14" text-anchor="middle" fill="#15803d">↑ 合成（吃飽、胰島素）</text>
+<text x="240" y="126" font-size="14" text-anchor="middle" fill="#b91c1c">↓ 分解（餓、升糖素；肌肉運動、腎上腺素）</text>
+<g font-size="14" text-anchor="middle">
+<rect x="394" y="148" width="80" height="36" rx="9" fill="#dbeafe" stroke="#2563eb"/><text x="434" y="171">肝醣</text>
+<rect x="200" y="148" width="104" height="36" rx="9" fill="#fde68a" stroke="#b45309"/><text x="252" y="171">葡萄糖-1-P</text>
+<rect x="6" y="148" width="150" height="36" rx="9" fill="#fde68a" stroke="#b45309"/><text x="81" y="171">葡萄糖-6-P</text></g>
+<g stroke="#dc2626" stroke-width="2.2"><path d="M392,166 L308,166" marker-end="url(#m26)"/><path d="M198,166 L160,166" marker-end="url(#m26)"/></g>
+<g font-size="14" text-anchor="middle" fill="#991b1b"><text x="350" y="204">磷解酶（＋Pi）</text><text x="180" y="204">變位酶</text></g>
+</svg><figcaption>上排是合成、下排是分解；兩條路都經過葡萄糖-1-磷酸，但用的酵素不同，各自受調控。</figcaption></figure>
+<ul class="dots">
+<li><b class="gl" data-gl="gs">肝醣合成酶</b> <i class="en-term">glycogen synthase</i>：受質是 <b>UDP-葡萄糖</b>（不是葡萄糖-6-磷酸；G6P 只是它的異位活化劑），在<b>非還原端</b>接上 α1→4 鍵。需要一小段「引子」，由肝醣素 <i class="en-term">glycogenin</i> 提供。</li>
+<li><b>分支酶</b>（澱粉-1,4→1,6-轉醣苷酶 <i class="en-term">amylo-(1,4→1,6) transglycosylase</i>）：切下一段接到旁邊，做出 α1→6 分支。</li>
+<li>參與合成的：己糖激酶／葡萄糖激酶、磷酸葡萄糖變位酶、UDP-葡萄糖焦磷酸化酶、肝醣合成酶、分支酶。<b>葡聚醣轉移酶</b>是去分支酶的一部分，屬於<b>分解</b>。</li>
+</ul>
+
+<h3 id="h62">分解：肝醣分解</h3>
+<p class="core">肝醣磷解酶（需 PLP）用無機磷酸切 α1→4 鍵，從非還原端放出葡萄糖-1-磷酸；去分支酶處理 α1→6 分支點，放出少量游離葡萄糖。</p>
+<ul class="dots">
+<li><b class="gl" data-gl="gp">肝醣磷解酶</b> <i class="en-term">glycogen phosphorylase</i>：只切 <b>α1→4</b>，切到離分支點 4 個葡萄糖就停；輔酶是 <b>PLP（B6）</b>。</li>
+<li><b>去分支酶</b> <i class="en-term">debranching enzyme</i>：有兩個功能——葡聚醣轉移酶（把 3 個葡萄糖搬到主鏈上）＋α1→6 葡萄糖苷酶（切下分支點那 1 個，成為游離葡萄糖）。</li>
+<li><b>為什麼肝醣來的葡萄糖多 1 ATP？</b>磷解酶用磷酸（不是水）切，放出的葡萄糖-1-磷酸已經帶磷酸，變成葡萄糖-6-磷酸就能進糖解，省下己糖激酶那 1 個 ATP。</li>
+</ul>
+
+<h3 id="h63">肝臟和肌肉的不同</h3>
+<p class="core">肝臟有葡萄糖-6-磷酸酶，肝醣分解後可以放葡萄糖到血液；肌肉沒有，肌肝醣只能自己糖解用。</p>
+<div class="tblwrap stackwrap"><table class="stack"><tr class="thdr"><th></th><th>肝臟</th><th>骨骼肌</th></tr><tr><td data-label="">存量</td><td data-label="肝臟">約 100 公克</td><td data-label="骨骼肌">約 400 公克（總量較多）</td></tr><tr><td data-label="">葡萄糖-6-磷酸酶</td><td data-label="肝臟">有</td><td data-label="骨骼肌"><b>沒有</b></td></tr><tr><td data-label="">用途</td><td data-label="肝臟">維持<b>血糖</b>；空腹 12～18 小時幾乎用完</td><td data-label="骨骼肌">給肌肉<b>自己收縮</b>用</td></tr><tr><td data-label="">主要訊號</td><td data-label="肝臟">升糖素（cAMP）、腎上腺素</td><td data-label="骨骼肌">腎上腺素、<b>Ca²⁺</b>（收縮時）、<b>AMP</b>（能量不足）</td></tr></table></div>
+
+<h3 id="h64">調控：磷酸化開關</h3>
+<p class="core">升糖素、腎上腺素 → cAMP → 蛋白激酶 A → 磷解酶激酶 → 磷解酶 b 變成 a（活化）；同時肝醣合成酶被磷酸化而失活。胰島素經磷酸酶把兩者去磷酸化，方向相反。</p>
+<figure class="pic"><svg viewBox="0 0 480 282" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,sans-serif">
+<defs><marker id="m27" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="5.5" refY="9" orient="auto"><path d="M0,0 L11,0 L5.5,11 z" fill="#374151"/></marker></defs>
+<g font-size="14.5" text-anchor="middle">
+<rect x="150" y="6" width="180" height="32" rx="9" fill="#fee2e2" stroke="#dc2626"/><text x="240" y="28">升糖素、腎上腺素</text>
+<rect x="170" y="56" width="140" height="30" rx="9" fill="#fff7ed" stroke="#ea580c"/><text x="240" y="77">cAMP ↑</text>
+<rect x="150" y="104" width="180" height="30" rx="9" fill="#fff7ed" stroke="#ea580c"/><text x="240" y="125">蛋白激酶 A（PKA）</text>
+<rect x="20" y="160" width="190" height="30" rx="9" fill="#fff7ed" stroke="#ea580c"/><text x="115" y="181">磷解酶 b 激酶</text>
+<rect x="20" y="212" width="190" height="32" rx="9" fill="#bbf7d0" stroke="#15803d"/><text x="115" y="234">磷解酶 b → a（開）</text>
+<rect x="270" y="212" width="200" height="32" rx="9" fill="#e5e7eb" stroke="#6b7280"/><text x="370" y="234">肝醣合成酶（關）</text></g>
+<g stroke="#374151" stroke-width="2"><path d="M240,40 L240,52" marker-end="url(#m27)"/><path d="M240,88 L240,100" marker-end="url(#m27)"/><path d="M200,136 L140,156" marker-end="url(#m27)"/><path d="M115,192 L115,208" marker-end="url(#m27)"/><path d="M280,136 L360,208" marker-end="url(#m27)"/></g>
+<text x="300" y="168" font-size="13.5" fill="#374151">直接磷酸化</text>
+<text x="240" y="272" font-size="14" fill="#6b7280" text-anchor="middle">肌肉：Ca²⁺ 也活化激酶；AMP 直接活化磷解酶 b</text>
+</svg><figcaption>同一個訊號（磷酸化）：分解的酵素打開、合成的酵素關掉——餓的時候只拆不存。</figcaption></figure>
+<ul class="dots">
+<li>直接把磷解酶 b 變成 a 的是<b>磷解酶 b 激酶</b> <i class="en-term">phosphorylase b kinase</i>；cAMP 和 PKA 是它的上游。</li>
+<li><b>AMP</b> 是肌肉磷解酶 b 的<b>異位活化劑</b>（能量不足時不用等激素）；ATP、葡萄糖-6-磷酸抑制。肝臟的磷解酶則被葡萄糖抑制。</li>
+<li><b>胰島素</b>活化蛋白磷酸酶-1 → 磷解酶失活、肝醣合成酶活化 → 存肝醣。</li>
+</ul>
+<div class="nut"><b class="t">營養連結</b>：運動員的「肝醣超補法」就是先耗盡肌肝醣、再吃高醣飲食，讓肝醣合成酶大量補存；第一型肝醣儲積症（von Gierke 病）缺葡萄糖-6-磷酸酶，空腹容易低血糖。</div>
+<div class="quiz"><h3 class="qhead">本節國考題 <span class="cnt"></span><button class="t" data-test="2.6">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="115-2-3102-28"></div><div class="q" data-id="115-1-3102-29"></div><div class="q" data-id="114-1-3102-31"></div><div class="q" data-id="113-2-3102-26"></div><div class="q" data-id="113-2-3102-27"></div><div class="q" data-id="113-1-3102-35"></div><div class="q" data-id="112-2-3102-30"></div><div class="q" data-id="111-2-3102-28"></div><div class="q" data-id="111-1-3102-23"></div></div></div>
+</section>
+
+<section class="sec" id="s7">
+<h2><span class="no">2.7</span>五碳醣磷酸路徑與其他支路</h2>
+<div class="en">Pentose Phosphate Pathway and Other Routes</div>
+<div class="lead"><div><span class="lt">這節要說明什麼？</span>五碳醣磷酸路徑（又叫六碳醣單磷酸支路）做出什麼、限速酶 <b>G6PD</b> 怎麼調控、<b>NADPH</b> 用在哪裡、缺乏 G6PD 會怎樣；另外看多元醇途徑和葡萄糖-6-磷酸這個樞紐。</div><div><span class="lt lt2">為什麼放在這裡？</span>這條路不產 ATP，但它做的 NADPH 是第 3 章合成脂肪酸、膽固醇的必需品；放在產能路徑之後、脂質之前剛好銜接。</div></div>
+<div class="oneline">五碳醣磷酸路徑在細胞質，由葡萄糖-6-磷酸去氫酶開頭，產生 NADPH（合成與抗氧化）和核糖-5-磷酸（做核酸）；不產生 ATP，也不產生 NADH。</div>
+<div class="think">有些人吃了蠶豆會突然溶血，可是平常都好好的。蠶豆和紅血球之間有什麼關係？</div>
+
+<h3 id="h71">兩個階段</h3>
+<p class="core">氧化階段：葡萄糖-6-磷酸 → 核酮糖-5-磷酸，產生 2 NADPH＋CO₂（不可逆）。非氧化階段：五碳醣互相轉換，由轉酮醇酶、轉醛醇酶接回糖解中間物（可逆）。</p>
+<figure class="pic"><svg viewBox="0 0 480 240" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,sans-serif">
+<defs><marker id="m28" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 z" fill="#374151"/></marker></defs>
+<g font-size="14" text-anchor="middle">
+<rect x="6" y="30" width="120" height="36" rx="9" fill="#fde68a" stroke="#b45309"/><text x="66" y="53">葡萄糖-6-P</text>
+<rect x="190" y="30" width="130" height="36" rx="9" fill="#ede9fe" stroke="#7c3aed"/><text x="255" y="53">核酮糖-5-P</text>
+<rect x="356" y="10" width="118" height="34" rx="9" fill="#dbeafe" stroke="#2563eb"/><text x="415" y="32">核糖-5-P</text>
+<rect x="356" y="54" width="118" height="34" rx="9" fill="#fef9c3" stroke="#a16207"/><text x="415" y="76">木酮糖-5-P</text>
+<rect x="150" y="160" width="250" height="40" rx="10" fill="#fde68a" stroke="#b45309"/><text x="275" y="178">果糖-6-P、甘油醛-3-P</text><text x="275" y="195" font-size="14">（回到糖解）</text></g>
+<path d="M128,48 L186,48" stroke="#374151" stroke-width="2.5" marker-end="url(#m28)"/>
+<text x="157" y="22" font-size="13.5" text-anchor="middle" fill="#7c3aed" font-weight="700">G6PD</text>
+<text x="157" y="88" font-size="13.5" text-anchor="middle" fill="#1d4ed8">2 NADPH</text><text x="157" y="106" font-size="13.5" text-anchor="middle" fill="#6b7280">＋CO₂</text>
+<g stroke="#374151" stroke-width="2"><path d="M322,42 L352,30" marker-end="url(#m28)"/><path d="M322,54 L352,68" marker-end="url(#m28)"/><path d="M380,90 L310,156" marker-end="url(#m28)"/></g>
+<g font-size="14" fill="#6b7280" text-anchor="end"><text x="474" y="106">（差向）異構酶</text><text x="474" y="132">轉酮醇酶（TPP）</text><text x="474" y="150">轉醛醇酶</text></g>
+<text x="240" y="230" font-size="14" text-anchor="middle">氧化階段（不可逆）→ 非氧化階段（可逆）</text>
+</svg><figcaption>需要核糖（做 DNA）時停在核糖-5-磷酸；只需要 NADPH 時，五碳醣經非氧化階段接回糖解，不浪費。</figcaption></figure>
+<ul class="dots">
+<li><b>地點</b>：<b>細胞質</b>。肝臟、脂肪組織、腎上腺、乳腺（合成多的地方）和紅血球特別活躍。</li>
+<li>限速酶 <b class="gl" data-gl="g6pd">葡萄糖-6-磷酸去氫酶（G6PD）</b>：<b>NADP⁺／NADPH 比值上升</b>（NADPH 被用掉）時活化；NADPH 多時被抑制。</li>
+<li>核酮糖-5-磷酸 → 核糖-5-磷酸：<b>異構酶</b>；→ 木酮糖-5-磷酸：<b>差向異構酶</b> <i class="en-term">epimerase</i>（只改一個碳的立體方向）。</li>
+<li><b>轉酮醇酶</b>需要 <b>TPP（B1）</b>，所以可以用來評估 B1；轉醛醇酶不需要。反應也需要 Mg²⁺ 等二價離子。</li>
+<li>產物：<b>NADPH</b>、<b>核糖-5-磷酸</b>、CO₂。<b>不產生 ATP，也不產生 NADH</b>。</li>
+</ul>
+
+<h3 id="h72">NADPH 的用途與蠶豆症</h3>
+<p class="core">NADPH 用來合成脂肪酸、膽固醇、類固醇，並讓穀胱甘肽還原酶把穀胱甘肽保持還原態；G6PD 缺乏時紅血球怕氧化，容易溶血。</p>
+<ul class="dots">
+<li><b>合成</b>：脂肪酸合成酶、HMG-CoA 還原酶都用 NADPH（第 3 章）。</li>
+<li><b>抗氧化</b>：<b>穀胱甘肽還原酶</b> <i class="en-term">glutathione reductase</i>（FAD）用 NADPH 把氧化型穀胱甘肽（GSSG）變回還原型（GSH）；GSH 再由穀胱甘肽過氧化酶（含硒）清除過氧化氫。</li>
+<li><b>G6PD 缺乏（蠶豆症）</b>：紅血球只能靠這條路做 NADPH；吃蠶豆、某些藥物或感染時氧化壓力大，紅血球膜被氧化破裂 → <b>溶血性貧血</b>。台灣常見，新生兒篩檢會檢查。</li>
+<li>其他產生 NADPH 的酵素：<b>蘋果酸酶</b> <i class="en-term">malic enzyme</i>、細胞質的 NADP⁺ 依賴型異檸檬酸去氫酶。甘油醛-3-磷酸去氫酶、α-酮戊二酸去氫酶產生的是 NADH。</li>
+</ul>
+
+<h3 id="h73">多元醇途徑與葡萄糖-6-磷酸樞紐</h3>
+<p class="core">多元醇途徑：葡萄糖 →（醛糖還原酶，用 NADPH）山梨糖醇 →（山梨糖醇去氫酶，NAD⁺ 變 NADH）果糖。高血糖時山梨糖醇堆積，造成糖尿病併發症。</p>
+<ul class="dots">
+<li><b>多元醇途徑</b> <i class="en-term">polyol pathway</i>：第一步消耗 NADPH（NADPH 被氧化成 NADP⁺）；第二步把 NAD⁺ 還原成 NADH。水晶體、神經、腎臟缺第二步的酵素時，山梨糖醇卡在細胞裡吸水 → 白內障、神經病變。</li>
+<li><b>葡萄糖-6-磷酸</b>是醣類代謝的十字路口：可走糖解、五碳醣路徑、肝醣合成（經葡萄糖-1-磷酸），或在肝臟被水解成葡萄糖（糖質新生、肝醣分解的終點）。</li>
+</ul>
+<div class="quiz"><h3 class="qhead">本節國考題 <span class="cnt"></span><button class="t" data-test="2.7">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="115-1-3102-27"></div><div class="q" data-id="115-1-3102-33"></div><div class="q" data-id="114-1-3102-27"></div><div class="q" data-id="113-2-3102-36"></div><div class="q" data-id="112-2-3102-28"></div><div class="q" data-id="112-1-3102-31"></div><div class="q" data-id="111-2-3102-29"></div><div class="q" data-id="111-1-3102-22"></div></div></div>
+</section>
+
+<section class="sec" id="s8">
+<h2><span class="no">2.8</span>血糖調控與整合代謝</h2>
+<div class="en">Regulation of Blood Glucose and Integration of Metabolism</div>
+<div class="lead"><div><span class="lt">這節要說明什麼？</span><b>胰島素</b>和<b>升糖素</b>各自讓哪些酵素開、哪些關；吃飽、空腹、長期飢餓、運動、糖尿病時，肝臟、肌肉、脂肪、大腦各用什麼燃料；三大營養素在哪裡交會。</div><div><span class="lt lt2">為什麼放最後？</span>前面七節是一條一條的路，這節把它們放到同一張地圖上，看身體在不同狀況下怎麼指揮交通。國考很愛用「情境題」考這一節。</div></div>
+<div class="oneline">胰島素說「吃飽了，存起來」：肝醣、脂肪、蛋白質合成；升糖素說「餓了，放出來」：肝醣分解、糖質新生、脂肪分解、生酮。丙酮酸和乙醯輔酶 A 是三大營養素的交會點。</div>
+<div class="think">剛吃完一大碗飯、空腹一個晚上、斷食三天、跑完馬拉松——這四個時候，你的肌肉分別在燒什麼？</div>
+
+<h3 id="h81">胰島素與升糖素</h3>
+<p class="core">胰島素經去磷酸化和增加酵素合成，促進儲存；升糖素經 cAMP、PKA 磷酸化，促進分解與糖質新生，主要作用在肝臟。</p>
+<div class="tblwrap stackwrap"><table class="stack"><tr class="thdr"><th>酵素／過程</th><th>胰島素（吃飽）</th><th>升糖素（餓）</th></tr><tr><td data-label="酵素／過程">肝醣合成酶</td><td data-label="胰島素（吃飽）">↑</td><td data-label="升糖素（餓）">↓（磷酸化失活）</td></tr><tr><td data-label="酵素／過程">肝醣磷解酶</td><td data-label="胰島素（吃飽）">↓</td><td data-label="升糖素（餓）">↑（磷酸化活化）</td></tr><tr><td data-label="酵素／過程">果糖-2,6-雙磷酸 → 糖解</td><td data-label="胰島素（吃飽）">↑</td><td data-label="升糖素（餓）">↓</td></tr><tr><td data-label="酵素／過程">果糖-1,6-雙磷酸酶、PEPCK → 糖質新生</td><td data-label="胰島素（吃飽）">↓</td><td data-label="升糖素（餓）">↑（PEPCK 基因轉錄增加）</td></tr><tr><td data-label="酵素／過程">丙酮酸激酶（肝）</td><td data-label="胰島素（吃飽）">↑</td><td data-label="升糖素（餓）">↓（磷酸化失活）</td></tr><tr><td data-label="酵素／過程">葡萄糖進入肌肉、脂肪（GLUT4）</td><td data-label="胰島素（吃飽）">↑</td><td data-label="升糖素（餓）">—</td></tr><tr><td data-label="酵素／過程">脂肪分解（HSL）</td><td data-label="胰島素（吃飽）">↓</td><td data-label="升糖素（餓）">↑</td></tr></table></div>
+<ul class="dots">
+<li>cAMP 升高時活性<b>增加</b>的：肝醣磷解酶、果糖-2,6-雙磷酸酶（把 F-2,6-BP 拆掉）、果糖-1,6-雙磷酸酶；<b>下降</b>的：肝醣合成酶、PFK-1、PFK-2。</li>
+<li><b>升糖素主要作用在肝臟</b>，骨骼肌沒有升糖素受體；肌肝醣靠腎上腺素和收縮訊號分解。</li>
+<li>其他升血糖激素：<b>腎上腺素</b>、<b>皮質醇</b>（分解肌肉蛋白提供糖質新生原料，增加 PEPCK）、<b>生長激素</b>。ACTH 少 → 皮質醇少 → 血糖偏低、葡萄糖耐受性增加。</li>
+<li>肝臟和胰臟 β 細胞用 GLUT2（Km 高，不受胰島素直接控制），所以能「感受」血糖高低。</li>
+</ul>
+
+<h3 id="h82">不同狀態下的燃料</h3>
+<p class="core">吃飽：大家用葡萄糖，肝臟先補肝醣、多的才做脂肪。空腹：肝醣分解維持血糖。長期飢餓：糖質新生＋脂肪酸，大腦改用酮體。運動：短跑靠磷酸肌酸和糖解，長時間靠脂肪。</p>
+<figure class="pic"><svg viewBox="0 0 480 250" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,sans-serif">
+<g font-size="14">
+<rect x="6" y="6" width="468" height="54" rx="10" fill="#dcfce7" stroke="#16a34a"/><text x="16" y="28" font-weight="700" fill="#166534">吃飽（0～4 小時）</text><text x="16" y="50">肝：補肝醣 → 多的做脂肪酸；肌、脂肪：GLUT4 收葡萄糖</text>
+<rect x="6" y="68" width="468" height="54" rx="10" fill="#fef9c3" stroke="#ca8a04"/><text x="16" y="90" font-weight="700" fill="#854d0e">空腹（4～24 小時）</text><text x="16" y="112">肝：肝醣分解（12～18 小時用完）＋糖質新生開始</text>
+<rect x="6" y="130" width="468" height="54" rx="10" fill="#fee2e2" stroke="#dc2626"/><text x="16" y="152" font-weight="700" fill="#991b1b">長期飢餓（數天以上）</text><text x="16" y="174">肌肉燒脂肪酸；肝做酮體；大腦改用酮體，省下蛋白質</text>
+<rect x="6" y="192" width="468" height="54" rx="10" fill="#e0e7ff" stroke="#4338ca"/><text x="16" y="214" font-weight="700" fill="#3730a3">運動</text><text x="16" y="236">前幾秒：磷酸肌酸；短跑：糖解；長時間低強度：β-氧化</text></g>
+</svg><figcaption>大腦平常幾乎只用葡萄糖（脂肪酸過不了血腦障壁），長期飢餓時才大量改用酮體；紅血球永遠只能用葡萄糖。</figcaption></figure>
+<ul class="dots">
+<li><b>吃飽兩小時內</b>：大腦氧化葡萄糖做 ATP；紅血球糖解；脂肪組織用葡萄糖做甘油-3-磷酸來合成三酸甘油酯；肝臟<b>先合成肝醣</b>，不是優先做脂肪酸。</li>
+<li><b>長期飢餓</b>：肌肉主要用<b>脂肪酸</b>（也用一部分酮體），把酮體和葡萄糖留給大腦；肌肉蛋白分解減少。</li>
+<li><b>長期缺醣</b>（極低醣飲食）：胰島素低、脂肪大量分解 → 肝臟產生大量<b>酮體</b>（酮酸增加）。</li>
+<li><b>短跑起跑數秒</b>：靠肌肉的<b>磷酸肌酸</b>把 ADP 補成 ATP；接下來靠糖解。<b>長時間運動</b>以脂肪酸 β-氧化為主，運動時肝醣是「分解」、腎上腺素促進脂肪分解。</li>
+<li><b>糖尿病</b>（胰島素不足或阻抗）：細胞以為在挨餓——肝臟不存肝醣反而糖質新生、脂肪大量分解、肝臟脂肪酸氧化增加並產生大量乙醯輔酶 A 和酮體；肌肉蛋白分解是為了提供糖質新生原料。</li>
+<li><b>脂聯素</b> <i class="en-term">adiponectin</i>：脂肪細胞分泌，增加肌肉的脂肪酸 β-氧化和胰島素敏感性；和體脂肪呈負相關，<b>肥胖者偏低</b>。</li>
+</ul>
+
+<h3 id="h83">三大營養素的交會點</h3>
+<p class="core">醣類變丙酮酸再變乙醯輔酶 A；脂肪酸經 β-氧化變乙醯輔酶 A；胺基酸的碳骨架變成丙酮酸、乙醯輔酶 A 或檸檬酸循環中間物。丙酮酸和乙醯輔酶 A 是主要的串聯分子。</p>
+<div class="sum"><b class="t">記住三個「不能」</b><ul>
+<li>乙醯輔酶 A 不能變回葡萄糖（丙酮酸去氫酶不可逆）→ 偶數碳脂肪酸不能做糖。</li>
+<li>肌肉不能把肝醣變成血糖（沒有葡萄糖-6-磷酸酶）。</li>
+<li>紅血球不能用脂肪酸、酮體（沒有粒線體）；大腦平常不能用脂肪酸。</li>
+</ul></div>
+<div class="quiz"><h3 class="qhead">本節國考題 <span class="cnt"></span><button class="t" data-test="2.8">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="115-2-3102-33"></div><div class="q" data-id="115-1-3102-31"></div><div class="q" data-id="114-2-3102-30"></div><div class="q" data-id="114-2-3102-33"></div><div class="q" data-id="114-1-3102-30"></div><div class="q" data-id="114-1-3102-34"></div><div class="q" data-id="113-1-3102-26"></div><div class="q" data-id="112-2-3102-29"></div><div class="q" data-id="112-1-3102-22"></div><div class="q" data-id="111-2-3102-30"></div><div class="q" data-id="111-2-3102-39"></div></div></div>
+</section>
+
+<section class="sec" id="s9">
+<h2>本章重點整理</h2>
+<div class="sum"><b class="t">必背</b><ul>
+<li>α 鍵人能消化、β 鍵不能；支鏈澱粉與肝醣有 α1→6 分支；α-澱粉酶只切 α1→4。</li>
+<li>SGLT1：葡萄糖、半乳糖＋Na⁺；GLUT5：果糖；GLUT2：出細胞、肝、β 細胞；GLUT4：胰島素控制。</li>
+<li>糖解：細胞質、淨 2 ATP＋2 NADH；不可逆三步：己糖激酶、PFK-1（限速）、丙酮酸激酶；受質層次磷酸化做 ATP。</li>
+<li>紅血球只能糖解；2,3-BPG 讓血紅素放氧；丙酮酸激酶缺乏 → 溶血。</li>
+<li>PDH：粒線體、5 個輔因子、PDK 磷酸化關掉、Ca²⁺／胰島素經磷酸酶打開；不可逆。</li>
+<li>檸檬酸循環一圈：3 NADH、1 FADH₂（琥珀酸去氫酶）、1 GTP、2 CO₂；第一步草醯乙酸＋乙醯輔酶 A。</li>
+<li>電子傳遞鏈：I、II → Q → III → c → IV → O₂；IV 不直接接 Q；氰化物、CO 擋 IV；DNP、UCP1 去偶合產熱。</li>
+<li>糖質新生：肝、腎；丙酮酸羧化酶（生物素、乙醯輔酶 A 活化）、PEPCK（GTP）、果糖-1,6-雙磷酸酶（AMP、F-2,6-BP 抑制）、葡萄糖-6-磷酸酶（內質網，肌肉沒有）。</li>
+<li>肝醣合成酶受質 UDP-葡萄糖；磷解酶切 α1→4、需 PLP；磷解酶 b 激酶把 b 變 a；肌肉 AMP 異位活化。</li>
+<li>五碳醣路徑：細胞質、G6PD 限速、產 NADPH＋核糖、不產 ATP 和 NADH；轉酮醇酶需 TPP。</li>
+</ul></div>
+<h3 id="h91">讀完請自我檢查：我能不能……</h3>
+<ul class="dots">
+<li>從葡萄糖畫到丙酮酸，標出三個不可逆酵素和產 ATP、NADH 的步驟？</li>
+<li>說出檸檬酸循環哪一步產生 FADH₂、哪一步產生 GTP？</li>
+<li>解釋氰化物和 DNP 為什麼都讓 ATP 做不出來，症狀卻不同？</li>
+<li>說明為什麼脂肪酸不能做葡萄糖、肌肝醣不能維持血糖？</li>
+<li>說出升糖素升高時，肝臟哪些酵素打開、哪些關掉？</li>
+</ul>
+</section>
+
+<button class="chtest" data-test="all">📝 做本章測驗（69 題，可選範圍、記錄成績）</button>
+<footer>內容依考選部營養師「生理學與生物化學」命題大綱與一般生化教科書整理，用詞以國考題為準；國考題與答案來自考選部試題及標準答案（含更正答案）。標「註」的題目請與老師確認。</footer>
+</main>
+<button class="lisfab" onclick="document.getElementById('lisBtn').click()" aria-label="從這裡開始聽讀">🎧 從這裡聽</button>
+<script>var CH_NO="02",CH_TITLE="第 2 章",D=[{"id": "115-2-3102-27", "s": "2.1", "l": "115-2 第 27 題", "t": "可發酵的水溶性纖維", "q": "下列何者為長鏈型水溶性纖維（longer-chain water-soluble fiber），並可被人體結腸內的腸道菌所發酵？", "o": ["cellulose 及 galactooligosaccharides", "hemicellulose 及 fructooligosaccharides", "pectin 及 inulin", "agar 及 lignin"], "a": "C", "e": "果膠（pectin）、菊糖（inulin）是水溶性、可被腸道菌發酵的纖維。纖維素、木質素不溶於水；寡糖（GOS、FOS）是短鏈，不是長鏈。", "x": ["A ✕ 纖維素不溶；GOS 是短鏈寡糖", "B ✕ 半纖維素多不溶；FOS 是短鏈寡糖", "C ✓ 果膠、菊糖", "D ✕ 木質素不溶也不被發酵"], "w": "", "g": [["cellulose", "纖維素"], ["galactooligosaccharides", "半乳寡糖"], ["hemicellulose", "半纖維素"], ["fructooligosaccharides", "果寡糖"], ["pectin", "果膠"], ["inulin", "菊糖"], ["agar", "洋菜"], ["lignin", "木質素"]]}, {"id": "115-2-3102-30", "s": "2.1", "l": "115-2 第 30 題", "t": "肝素抗凝血", "q": "下列多醣何者具有抗凝血之功能？", "o": ["chondroitin", "heparin", "keratan sulfate", "hyaluronic acid"], "a": "B", "e": "肝素（heparin）是帶很多負電的葡胺聚醣，活化抗凝血酶，用來抗凝血。", "x": ["A ✕ 軟骨素在軟骨", "B ✓ 肝素", "C ✕ 角質硫酸在角膜、軟骨", "D ✕ 玻尿酸在關節液、眼球"], "w": "", "g": [["chondroitin", "軟骨素"], ["heparin", "肝素"], ["keratan sulfate", "角質硫酸"], ["hyaluronic acid", "玻尿酸"]]}, {"id": "114-1-3102-28", "s": "2.1", "l": "114-1 第 28 題", "t": "唾液澱粉酶", "q": "口腔唾液中的澱粉酶（amylase）可以催化下列何者的水解作用？", "o": ["α-1,4醣苷鍵結的amylose", "β-1,4醣苷鍵結的maltose", "β-1,4醣苷鍵結的sucrose", "α-1,6醣苷鍵結的amylopectin"], "a": "A", "e": "α-澱粉酶切 α-1,4 醣苷鍵（如直鏈澱粉）；切不了 α-1,6 分支點。", "x": ["A ✓", "B ✕ 麥芽糖是 α-1,4", "C ✕ 蔗糖是 α1→β2", "D ✕ 切不了 α-1,6"], "w": "", "g": [["amylose", "直鏈澱粉"], ["maltose", "麥芽糖"], ["sucrose", "蔗糖"], ["amylopectin", "支鏈澱粉"]]}, {"id": "114-1-3102-29", "s": "2.1", "l": "114-1 第 29 題", "t": "醣類衍生物", "q": "關於醣類及其相關衍生物的敘述，下列何者錯誤？", "o": ["菊糖（inulin）是一種果糖聚醣，溶於水，但無法被腸道酵素水解", "葡胺聚醣（glycosaminoglycans）是一種含有胺基糖及糖醛酸的多醣體", "玻尿酸（hyaluronic acid）是一種蛋白多醣（proteoglycans），具有緩衝或潤滑其他結構之作用", "醣蛋白（glycoprotein）及醣脂質（glycolipids）為細胞膜上重要的成分，其主要組成為葡萄糖"], "a": "D", "e": "細胞膜上醣蛋白、醣脂的糖鏈由多種糖組成（半乳糖、甘露糖、唾液酸、胺基糖等），不是以葡萄糖為主。", "x": ["A ✕ 正確", "B ✕ 正確", "C ✕ 考選部視為正確", "D ✓ 錯誤"], "w": "格說玻尿酸是葡胺聚醣（GAG），不是蛋白多醣；依考選部答案 D。", "g": []}, {"id": "111-2-3102-27", "s": "2.1", "l": "111-2 第 27 題", "t": "有分支的多醣", "q": "下列多醣何者具有分支？", "o": ["幾丁質（chitin）", "纖維素（cellulose）", "肝醣（glycogen）", "直鏈澱粉（amylose）"], "a": "C", "e": "肝醣有 α-1,6 分支（每 8～12 個葡萄糖一個分支）。", "x": ["A ✕ 幾丁質是直鏈", "B ✕ 纖維素是直鏈", "C ✓ 肝醣分支很多", "D ✕ 直鏈澱粉沒有分支"], "w": "", "g": []}, {"id": "115-2-3102-29", "s": "2.2", "l": "115-2 第 29 題", "t": "糖解的淨產物", "q": "有關醣類代謝之敘述，下列何者錯誤？", "o": ["糖解作用（glycolysis）與糖質新生作用（gluconeogenesis）均可發生於肝臟細胞中", "1 分子葡萄糖經糖解作用可淨生成 4 分子 ATP 與 2 分子 NADH", "紅血球因缺少粒線體，需依賴糖解作用生成乳酸的途徑來獲取能量", "劇烈運動下，肌肉中的乳酸去氫酶（lactate dehydrogenase）可利用丙酮酸產生乳酸"], "a": "B", "e": "糖解先花 2 ATP、後做出 4 ATP，淨得 2 ATP（不是 4），另外產生 2 NADH。", "x": ["A ✕ 正確", "B ✓ 錯誤：淨得 2 ATP", "C ✕ 正確", "D ✕ 正確"], "w": "", "g": [["ATP", "三磷酸腺苷"], ["NADH", "還原態 NAD"]]}, {"id": "115-1-3102-1", "s": "2.2", "l": "115-1 第 1 題", "t": "紅血球的能量來源", "q": "下列何者為紅血球生成三磷酸腺苷（ATP）之最主要途徑？", "o": ["糖解作用（glycolysis）", "克氏循環（Krebs cycle）", "氧化磷酸化（oxidative phosphorylation）", "β-氧化作用（β-oxidation）"], "a": "A", "e": "成熟的紅血球沒有粒線體，無法進行克氏循環、氧化磷酸化和 β-氧化，只能靠糖解作用把葡萄糖分解成乳酸來產生 ATP。", "x": ["A ✓ 紅血球沒有粒線體，只能糖解", "B ✕ 克氏循環在粒線體", "C ✕ 氧化磷酸化在粒線體", "D ✕ β-氧化在粒線體"], "w": "", "g": [["oxidation", "氧化作用"]]}, {"id": "114-2-3102-26", "s": "2.2", "l": "114-2 第 26 題", "t": "2,3-BPG 與氧親和力", "q": "紅血球細胞於糖解過程所產生的何種中間產物可降低血紅素（hemoglobin）與氧之親和力？", "o": ["1,3-bisphosphoglycerate", "2,3-bisphosphoglycerate", "2-phosphoglycerate", "3-phosphoglycerate"], "a": "B", "e": "紅血球糖解時，1,3-BPG 經 BPG 變位酶轉成 2,3-BPG，2,3-BPG 結合在去氧血紅素上，降低血紅素對氧的親和力，使氧解離曲線右移、組織較易得到氧。高海拔或貧血時 2,3-BPG 增加。", "x": ["A ✕ 1,3-BPG 是它的前身", "B ✓ 2,3-BPG", "C ✕", "D ✕"], "w": "", "g": [["2,3-bisphosphoglycerate", "2,3-雙磷酸甘油酸"], ["phosphoglycerate", "磷酸甘油酸"]]}, {"id": "113-2-3102-35", "s": "2.2", "l": "113-2 第 35 題", "t": "紅血球的丙酮酸激酶缺乏", "q": "於糖解作用中，常見何種酵素之缺陷可能會導致紅血球之溶血性貧血？", "o": ["六碳糖激酶（hexokinase）", "葡萄糖-6-磷酸激酶（glucose-6-phosphate kinase）", "磷酸果糖激酶（phosphofructose kinase）", "丙酮酸激酶（pyruvate kinase）"], "a": "D", "e": "紅血球沒有粒線體，只能靠糖解產生 ATP。丙酮酸激酶缺乏是糖解酵素缺陷中最常見的，ATP 不足使紅血球膜無法維持而溶血。", "x": ["A ✕ 少見", "B ✕ 名稱不對", "C ✕ 少見", "D ✓ 丙酮酸激酶缺乏最常見"], "w": "", "g": []}, {"id": "112-2-3102-21", "s": "2.2", "l": "112-2 第 21 題", "t": "糖解的淨產物", "q": "1 分子葡萄糖經糖解作用除了產生 2 分子丙酮酸外，尚可淨獲得下列何種產物？", "o": ["4 分子 ATP 和 2 分子 NADH", "2 分子 ATP 和 2 分子 NADH", "4 分子 ATP 和 4 分子 NADH", "2 分子 ATP 和 4 分子 NADH"], "a": "B", "e": "糖解先花 2 ATP、後做出 4 ATP，淨得 2 ATP，另外產生 2 NADH。", "x": ["A ✕ 4 是總產量，淨得 2", "B ✓ 2 ATP ＋ 2 NADH", "C ✕", "D ✕"], "w": "", "g": [["ATP", "三磷酸腺苷"], ["NADH", "還原態 NAD"]]}, {"id": "111-1-3102-21", "s": "2.2", "l": "111-1 第 21 題", "t": "糖解產生 ATP 的方式", "q": "在糖解作用過程合成之 ATP，經由何種反應生成？", "o": ["氧化（oxidation）", "受質層次磷酸化（substrate level phosphorylation）", "還原（reduction）", "氧化磷酸化（oxidative phosphorylation）"], "a": "B", "e": "糖解作用的 ATP 是受質直接把磷酸交給 ADP（受質層次磷酸化），在磷酸甘油酸激酶和丙酮酸激酶兩步。", "x": ["A ✕ 氧化本身不產生 ATP", "B ✓ 受質層次磷酸化", "C ✕ 還原不產生 ATP", "D ✕ 氧化磷酸化在粒線體電子傳遞鏈"], "w": "", "g": [["ATP", "三磷酸腺苷"]]}, {"id": "115-2-3102-41", "s": "2.3", "l": "115-2 第 41 題", "t": "檸檬酸的生成", "q": "在檸檬酸循環（citric acid cycle）中，檸檬酸（citrate）是由那二種物質產生的？", "o": ["isocitrate＋succinyl-CoA", "succinate＋fumarate", "malate＋oxaloacetate", "oxaloacetate＋acetyl-CoA"], "a": "D", "e": "TCA 第一步：草醯乙酸（4 碳）＋乙醯輔酶 A（2 碳）→ 檸檬酸（6 碳）。", "x": ["A ✕", "B ✕", "C ✕", "D ✓"], "w": "", "g": [["isocitrate", "異檸檬酸"], ["succinyl-CoA", "琥珀醯輔酶 A"], ["succinate", "琥珀酸"], ["fumarate", "延胡索酸"], ["malate", "蘋果酸"], ["oxaloacetate", "草醯乙酸"], ["acetyl-CoA", "乙醯輔酶 A"]]}, {"id": "115-2-3102-49", "s": "2.3", "l": "115-2 第 49 題", "t": "α-酮戊二酸去氫酶", "q": "在檸檬酸循環（citric acid cycle）中，有關α-ketoglutarate dehydrogenase complex 的敘述，下列何者錯誤？", "o": ["在脊椎動物中，鈣離子可促進其活性", "受到 ATP、NADH 及 succinyl-CoA 所抑制", "受到 ADP 及 NAD+所活化", "負責催化 succinyl-CoA 轉換為 succinate"], "a": "D", "e": "它把 α-酮戊二酸變成琥珀醯輔酶 A；琥珀醯輔酶 A → 琥珀酸是下一個酵素（琥珀醯輔酶 A 合成酶）。", "x": ["A ✕ 正確：鈣促進", "B ✕ 正確：產物多就抑制", "C ✕ 考選部視為正確：缺能量時活化", "D ✓ 錯誤：催化的是前一步"], "w": "", "g": [["α-ketoglutarate dehydrogenase complex", "α-酮戊二酸去氫酶複合體"], ["ATP", "三磷酸腺苷"], ["NADH", "還原態 NAD"], ["succinyl-CoA", "琥珀醯輔酶 A"], ["ADP", "二磷酸腺苷"], ["NAD", "菸鹼醯胺腺嘌呤二核苷酸"], ["succinate", "琥珀酸"]]}, {"id": "115-2-3102-50", "s": "2.3", "l": "115-2 第 50 題", "t": "完全氧化", "q": "能量營養素在體內完全氧化為二氧化碳和水，須經由下列何種作用？", "o": ["糖解（glycolysis）", "脂肪酸β氧化（fatty acid β-oxidation）", "丙酮酸去氫酶（pyruvate dehydrogenase）", "檸檬酸循環（citric acid cycle）"], "a": "D", "e": "醣、脂、蛋白質最後都變成乙醯輔酶 A，要經過檸檬酸循環才完全變成 CO₂ 和水。", "x": ["A ✕ 只到丙酮酸", "B ✕ 只到乙醯輔酶 A", "C ✕ 只到乙醯輔酶 A", "D ✓ 檸檬酸循環"], "w": "", "g": []}, {"id": "114-1-3102-48", "s": "2.3", "l": "114-1 第 48 題", "t": "丙酮酸去氫酶複合體", "q": "下列何者為丙酮酸去氫酶複合體（pyruvate dehydrogenase complex）主要的作用？", "o": ["將丙酮酸轉換成phosphoenolpyruvate", "將丙酮酸氧化並產生acetyl-CoA", "將丙酮酸轉換成丙胺酸（alanine）", "將丙酮酸還原成乳酸（lactate）"], "a": "B", "e": "把丙酮酸氧化去羧，做成乙醯輔酶 A（產生 NADH、CO₂）。", "x": ["A ✕ 那是糖質新生的路", "B ✓", "C ✕ 那是轉胺作用", "D ✕ 那是乳酸去氫酶"], "w": "", "g": [["phosphoenolpyruvate", "磷酸烯醇丙酮酸"], ["acetyl-CoA", "乙醯輔酶 A"]]}, {"id": "113-2-3102-32", "s": "2.3", "l": "113-2 第 32 題", "t": "檸檬酸循環的第一步", "q": "何種化合物與草醯醋酸（oxaloacetate）反應進入檸檬酸循環？", "o": ["丙酮酸（pyruvate）", "乙醯輔酶A（acetyl CoA）", "輔酶A（coenzyme A）", "α-酮基戊二酸（α-ketoglutarate）"], "a": "B", "e": "乙醯輔酶 A 與草醯醋酸在檸檬酸合成酶作用下縮合成檸檬酸，開始檸檬酸循環。", "x": ["A ✕ 丙酮酸要先變成乙醯輔酶 A", "B ✓", "C ✕ 輔酶 A 只是攜帶者", "D ✕ α-酮戊二酸已在循環中"], "w": "", "g": [["α-ketoglutarate", "α-酮戊二酸"]]}, {"id": "113-1-3102-33", "s": "2.3", "l": "113-1 第 33 題", "t": "丙酮酸去氫酶複合體", "q": "Dihydrolipoamide transacetylase為下列那一個酵素的次單元（subunit）？", "o": ["pyruvate dehydrogenase complex", "succinate-coenzyme Q reductase", "α-ketoglutarate dehydrogenase", "cytochrome oxidase"], "a": "A", "e": "二氫硫辛醯胺轉乙醯酶是丙酮酸去氫酶複合體的 E2。", "x": ["A ✓ 丙酮酸去氫酶複合體", "B ✕ 那是複合體 II", "C ✕ 它的 E2 叫轉琥珀醯酶", "D ✕ 那是複合體 IV"], "w": "", "g": [["Dihydrolipoamide transacetylase", "二氫硫辛醯胺轉乙醯酶"], ["pyruvate dehydrogenase complex", "丙酮酸去氫酶複合體"], ["succinate-coenzyme Q reductase", "琥珀酸-輔酶 Q 還原酶（複合體 II）"], ["α-ketoglutarate dehydrogenase", "α-酮戊二酸去氫酶"], ["cytochrome oxidase", "細胞色素氧化酶"]]}, {"id": "113-1-3102-50", "s": "2.3", "l": "113-1 第 50 題", "t": "丙酮酸去氫酶激酶", "q": "關於丙酮酸去氫酶激酶（pyruvate dehydrogenase kinase, PDK）在生化代謝調節的敘述，下列何者錯誤？", "o": ["參與細胞呼吸作用，與癌症進展有關", "磷酸化且活化丙酮酸去氫酶（pyruvate dehydrogenase）", "可決定細胞葡萄糖氧化產能，亦或脂肪酸產能", "參與糖質新生的酵素"], "a": "B", "e": "PDK 把丙酮酸去氫酶磷酸化 → 失活，不是活化。", "x": ["A ✕ 正確：癌細胞常大量表現", "B ✓ 錯誤：磷酸化是「抑制」", "C ✕ 正確：關掉 PDH → 改燒脂肪酸", "D ✕ 考選部視為正確：保留丙酮酸給糖質新生"], "w": "", "g": [["PDK", "丙酮酸去氫酶激酶"]]}, {"id": "112-2-3102-27", "s": "2.3", "l": "112-2 第 27 題", "t": "TCA 產生 FADH₂ 的步驟", "q": "檸檬酸循環代謝反應中那一步驟形成 FADH2？", "o": ["α-酮基戊二酸（α-ketoglutarate）形成琥珀醯-輔酶 A（succinyl CoA）", "琥珀醯-輔酶 A（succinyl CoA）形成琥珀酸（succinate）", "琥珀酸（succinate）形成延胡索酸（fumarate）", "蘋果酸（malate）形成草醯醋酸（oxaloacetate）"], "a": "C", "e": "琥珀酸 → 延胡索酸，由琥珀酸去氫酶（也是複合體 II）產生 FADH₂。", "x": ["A ✕ 產生 NADH", "B ✕ 產生 GTP", "C ✓ 產生 FADH₂", "D ✕ 產生 NADH"], "w": "", "g": [["FADH2", "還原態 FAD"], ["α-ketoglutarate", "α-酮戊二酸"], ["succinyl CoA", "琥珀醯輔酶 A"]]}, {"id": "112-2-3102-31", "s": "2.3", "l": "112-2 第 31 題", "t": "連結糖解與 TCA", "q": "下列何者是連結糖解作用、檸檬酸循環的重要化合物？", "o": ["乙醯輔酶 A（acetyl-CoA）", "葡萄糖 6-磷酸（glucose-6-phosphate）", "β-羥基丁醯-輔酶 A（β-hydroxybutyryl-CoA）", "丙酮酸（pyruvic acid）"], "a": "A", "e": "丙酮酸變成乙醯輔酶 A 後進入 TCA，所以乙醯輔酶 A 是兩者之間的連結。", "x": ["A ✓ 乙醯輔酶 A", "B ✕ 糖解的起點附近", "C ✕ 酮體代謝的中間物", "D ✕ 考選部不採"], "w": "", "g": [["acetyl-CoA", "乙醯輔酶 A"], ["β-hydroxybutyryl-CoA", "β-羥丁醯輔酶 A"]]}, {"id": "112-1-3102-28", "s": "2.3", "l": "112-1 第 28 題", "t": "TCA 循環的受質層次磷酸化", "q": "在檸檬酸循環（citric acid cycle）中，下列何種酵素作用又稱為受質－層次磷酸化作用（substrate- level phosphorylation），可不經由電子傳遞鏈產生一個 GTP 或 ATP？", "o": ["延胡索酸酶（fumarase）", "檸檬酸合成酶（citrate synthase）", "琥珀醯輔酶 A 合成酶（succinyl-CoA synthetase）", "蘋果酸去氫酶（malate dehydrogenase）"], "a": "C", "e": "琥珀醯輔酶 A 合成酶切開琥珀醯輔酶 A 時，直接做出 1 個 GTP（或 ATP）。", "x": ["A ✕ 延胡索酸酶只加水", "B ✕ 檸檬酸合成酶只做接合", "C ✓ 琥珀醯輔酶 A 合成酶", "D ✕ 蘋果酸去氫酶產生 NADH"], "w": "", "g": [["GTP", "三磷酸鳥苷"], ["ATP", "三磷酸腺苷"]]}, {"id": "111-2-3102-21", "s": "2.3", "l": "111-2 第 21 題", "t": "丙酮酸去氫酶的活化", "q": "下列何者可促進丙酮酸去氫酶去磷酸酶（pyruvate dehydrogenase phosphatase）活性？", "o": ["Zn2+", "Ca2+", "Cu2+", "Fe2+"], "a": "B", "e": "肌肉收縮時鈣離子增加，活化丙酮酸去氫酶去磷酸酶 → 丙酮酸去氫酶被打開，產能增加。", "x": ["A ✕ 鋅不是", "B ✓ 鈣離子", "C ✕ 銅不是", "D ✕ 鐵不是"], "w": "", "g": []}, {"id": "111-2-3102-40", "s": "2.3", "l": "111-2 第 40 題", "t": "丙酮酸去氫酶缺乏症", "q": "關於罕見疾病的先天性丙酮酸去氫酶（pyruvate dehydrogenase）缺乏症，下列敘述何者錯誤？", "o": ["丙酮酸去氫酶的去磷酸酶（pyruvate dehydrogenase phosphatase）缺乏（基因缺陷），可能導致此病", "易發生乳酸中毒（lactic acidosis）", "活化丙酮酸去氫激酶（pyruvate dehydrogenase kinase）之藥物可用於治療", "患者可使用生酮飲食"], "a": "C", "e": "丙酮酸去氫酶激酶會把它磷酸化「關掉」；活化激酶只會更糟。治療要抑制激酶（例：二氯乙酸）。", "x": ["A ✕ 正確：去磷酸酶缺乏 → 酵素打不開", "B ✕ 正確：丙酮酸堆積 → 乳酸中毒", "C ✓ 錯誤：活化激酶會更抑制它", "D ✕ 正確：生酮飲食繞過這一步"], "w": "", "g": []}, {"id": "115-2-3102-42", "s": "2.4", "l": "115-2 第 42 題", "t": "2,4-二硝基苯酚", "q": "服用減重補充品曾發生致死案件，可能是因為其中含有禁用之 2,4-dinitrophenol（2,4-二硝基苯酚）。關於 2,4-dinitrophenol 作用的敘述，下列何者錯誤？", "o": ["破壞粒線體質子濃度梯度", "降低 ATP 的合成效率", "去偶合氧化磷酸化", "抑制呼吸使人窒息而死"], "a": "D", "e": "DNP 是去偶合劑：把質子漏回粒線體基質，ATP 做不出來，能量變成熱。呼吸（耗氧）反而增加，致死原因是高體溫，不是窒息。", "x": ["A ✕ 正確", "B ✕ 正確", "C ✕ 正確", "D ✓ 錯誤：呼吸反而加快"], "w": "", "g": [["2,4-dinitrophenol", "2,4-二硝基苯酚"], ["ATP", "三磷酸腺苷"]]}, {"id": "115-1-3102-47", "s": "2.4", "l": "115-1 第 47 題", "t": "瘦體素與解偶聯蛋白", "q": "瘦體素（leptin）經由訊息傳遞後，會增加下列何種蛋白質的合成，進而導致產熱效應（thermogenesis）？", "o": ["AMP-activated protein kinase（AMPK）", "uncoupling protein 1（UCP1）", "adenylyl cyclase", "ATP synthase"], "a": "B", "e": "瘦體素作用在下視丘，經由交感神經刺激棕色脂肪組織，增加解偶聯蛋白 1（UCP1）的合成。UCP1 讓質子不經過 ATP 合成酶直接回到粒線體基質，能量以熱的形式散出。", "x": ["A ✕ AMPK 是能量感應酵素", "B ✓ UCP1 產熱", "C ✕ 腺苷酸環化酶做 cAMP", "D ✕ ATP 合成酶做 ATP，不產熱"], "w": "", "g": [["AMP-activated protein kinase", "AMP 活化蛋白激酶"], ["AMPK", "AMP 活化蛋白激酶"], ["uncoupling protein 1", "解偶聯蛋白 1"], ["UCP1", "解偶聯蛋白 1"], ["adenylyl cyclase", "腺苷酸環化酶"], ["ATP synthase", "ATP 合成酶"]]}, {"id": "115-1-3102-48", "s": "2.4", "l": "115-1 第 48 題", "t": "電子傳遞鏈的最終電子接受者", "q": "在電子傳遞鏈中，下列那一個分子是電子的最後接受者？", "o": ["NADH", "O2", "H2O", "CoQ"], "a": "B", "e": "電子傳遞鏈的電子最後在複合體 IV 交給氧氣，氧氣接受電子和質子後還原成水。", "x": ["A ✕ NADH 是電子提供者", "B ✓ 氧氣", "C ✕ 水是產物", "D ✕ CoQ 是中途的搬運工"], "w": "", "g": [["NADH", "還原態 NAD"], ["CoQ", "輔酶 Q"]]}, {"id": "114-1-3102-45", "s": "2.4", "l": "114-1 第 45 題", "t": "細胞色素", "q": "有關粒線體中參與有氧呼吸的細胞色素（cytochrome），下列敘述何者最適當？", "o": ["幫助電子傳遞且含有血基質（heme）的蛋白質", "電子傳遞鏈中的氫離子幫浦（proton pump）", "參與ATP合成酶催化之酵素反應的輔酶", "在粒線體內膜中幫助電子傳遞的非蛋白質成員"], "a": "A", "e": "細胞色素是含血基質的蛋白質，靠鐵在 Fe²⁺／Fe³⁺ 之間變化來傳電子。", "x": ["A ✓", "B ✕ 質子幫浦是複合體 I、III、IV 整體", "C ✕ 不是 ATP 合成酶的輔酶", "D ✕ 是蛋白質"], "w": "", "g": [["ATP", "三磷酸腺苷"]]}, {"id": "113-2-3102-50", "s": "2.4", "l": "113-2 第 50 題", "t": "輔酶 Q", "q": "下列何種抗氧化物在粒線體內膜參與電子傳遞？", "o": ["硫辛酸（lipoic acid）", "抗壞血酸（ascorbic acid）", "輔酶Q（coenzyme Q）或稱泛醌", "生育醌（tocopherol quinone）"], "a": "C", "e": "輔酶 Q（泛醌）是脂溶性分子，在粒線體內膜中把電子由複合體 I、II 傳到複合體 III；還原態的泛醇也有抗氧化作用。", "x": ["A ✕ 硫辛酸在丙酮酸去氫酶", "B ✕ 維生素 C 不在內膜", "C ✓ 輔酶 Q", "D ✕"], "w": "", "g": []}, {"id": "113-1-3102-48", "s": "2.4", "l": "113-1 第 48 題", "t": "NADH、FADH₂ 的來源", "q": "參與粒線體電子傳遞鏈反應的NADH或FADH2來自於下列何者？①檸檬酸循環 ②糖解作用 ③脂肪酸β氧化作用", "o": ["僅①②", "僅①③", "僅②③", "①②③"], "a": "D", "e": "檸檬酸循環、糖解、β-氧化都會產生 NADH 或 FADH₂，送去電子傳遞鏈。", "x": ["A ✕ 少了③", "B ✕ 少了②", "C ✕ 少了①", "D ✓ ①②③"], "w": "", "g": [["NADH", "還原態 NAD"], ["FADH2", "還原態 FAD"]]}, {"id": "111-1-3102-25", "s": "2.4", "l": "111-1 第 25 題", "t": "電子傳遞鏈與泛醌", "q": "在電子傳遞鏈的複合物中，何者不直接與泛醌（ubiquinone）聯結？", "o": ["complex I（reductase）", "complex II（reductase）", "complex III（reductase）", "complex IV（oxidase）"], "a": "D", "e": "複合體 I、II 把電子交給泛醌，複合體 III 再從泛醌拿電子；複合體 IV 是從細胞色素 c 拿電子交給氧，不直接接觸泛醌。", "x": ["A ✕ 複合體 I 把電子交給泛醌", "B ✕ 複合體 II 把電子交給泛醌", "C ✕ 複合體 III 從泛醌拿電子", "D ✓ 複合體 IV 接的是細胞色素 c"], "w": "", "g": [["complex I", "複合體 I"], ["reductase", "還原酶"], ["complex II", "複合體 II"], ["complex III", "複合體 III"], ["complex IV", "複合體 IV"], ["oxidase", "氧化酶"]]}, {"id": "111-1-3102-39", "s": "2.4", "l": "111-1 第 39 題", "t": "氧化磷酸化的偶合", "q": "所謂呼吸鏈偶合氧化磷酸化（coupling oxidative phosphorylation），意指以下那兩個反應伴隨（偶合）發生： ①NADH + 1/2 O2 + H+ → H2O + NAD+ ②Pyruvate + NADH + H+ → lactate + NAD+ ③ADP + Pi + H+ → ATP + H2O ④Creatine phosphate + ADP → ATP + creatine", "o": ["①③", "②③", "①④", "②④"], "a": "A", "e": "偶合＝NADH 被氧化（①）放出的能量，用來把 ADP 做成 ATP（③）。", "x": ["A ✓ ①＋③", "B ✕ ②是乳酸發酵，不是電子傳遞", "C ✕ ④是肌酸磷酸給 ATP，不是氧化磷酸化", "D ✕ 兩個都不對"], "w": "", "g": [["NADH", "還原態 NAD"], ["NAD", "菸鹼醯胺腺嘌呤二核苷酸"], ["Pyruvate", "丙酮酸"], ["lactate", "乳酸"], ["ADP", "二磷酸腺苷"], ["Pi", "無機磷酸"], ["ATP", "三磷酸腺苷"], ["Creatine phosphate", "磷酸肌酸"], ["creatine", "肌酸"]]}, {"id": "115-1-3102-26", "s": "2.5", "l": "115-1 第 26 題", "t": "糖解與糖質新生的交互調控", "q": "下列何者為糖解作用的中間產物，並可調控糖質新生作用（gluconeogenesis）？", "o": ["dihydroxyacetone phosphate", "fructose-6-phosphate", "lactate", "2-phosphoglycerate"], "a": "B", "e": "fructose-6-phosphate 是糖解作用的中間產物，也是合成 fructose-2,6-bisphosphate 的原料。後者會活化糖解的 PFK-1，同時抑制糖質新生的 fructose-1,6-bisphosphatase，是兩條路徑交互調控的關鍵。", "x": ["A ✕ DHAP 是中間產物，但不調控糖質新生", "B ✓ 果糖-6-磷酸 → F-2,6-BP，調控兩條路", "C ✕ 乳酸不是糖解中間產物", "D ✕ 2-磷酸甘油酸不做調控"], "w": "", "g": [["dihydroxyacetone phosphate", "磷酸二羥丙酮"], ["fructose-6-phosphate", "果糖-6-磷酸"], ["lactate", "乳酸"], ["phosphoglycerate", "磷酸甘油酸"]]}, {"id": "115-1-3102-28", "s": "2.5", "l": "115-1 第 28 題", "t": "肌肉為何無法釋出葡萄糖", "q": "肌肉細胞因缺乏下列何種酵素，而無法釋出葡萄糖於血液中？", "o": ["fumarase", "glucose-6-phosphatase", "hexokinase", "pyruvate dehydrogenase"], "a": "B", "e": "肝臟和腎臟有 glucose-6-phosphatase，可以把 glucose-6-phosphate 去掉磷酸變成葡萄糖釋入血液。肌肉缺乏這個酵素，肝醣分解的產物只能留在肌肉細胞內自己使用。", "x": ["A ✕ 延胡索酸酶在 TCA", "B ✓ 肌肉缺葡萄糖-6-磷酸酶", "C ✕ 肌肉有己糖激酶", "D ✕ 肌肉有丙酮酸去氫酶"], "w": "", "g": [["fumarase", "延胡索酸酶"], ["glucose-6-phosphatase", "葡萄糖-6-磷酸酶"], ["hexokinase", "己糖激酶"], ["pyruvate dehydrogenase", "丙酮酸去氫酶"]]}, {"id": "114-2-3102-28", "s": "2.5", "l": "114-2 第 28 題", "t": "糖質新生", "q": "有關gluconeogenesis之敘述，下列何者正確？", "o": ["Cori cycle中，gluconeogenesis發生於肌肉組織", "acetyl-CoA是pyruvate carboxylase的調節因子", "glycerol、lactate與ethanol可作為gluconeogenesis的前驅物", "oxaloacetate可穿透粒線體膜，在細胞質中經phosphoenolpyruvate carboxykinase催化轉變成phosphoenolpyruvate"], "a": "B", "e": "乙醯輔酶 A 是丙酮酸羧化酶的必需活化劑：脂肪酸氧化產生大量乙醯輔酶 A 時，促進丙酮酸轉成草醯醋酸以進行糖質新生。Cori 循環的糖質新生在肝臟；乙醇不是前驅物；草醯醋酸不能穿過粒線體膜，要轉成蘋果酸或天門冬胺酸才能出來。", "x": ["A ✕ 在肝臟", "B ✓ 乙醯輔酶 A 活化丙酮酸羧化酶", "C ✕ 乙醇不是前驅物", "D ✕ 草醯乙酸不能穿過粒線體膜"], "w": "", "g": [["gluconeogenesis", "糖質新生"], ["Cori cycle", "柯氏循環（乳酸循環）"], ["acetyl-CoA", "乙醯輔酶 A"], ["pyruvate carboxylase", "丙酮酸羧化酶"], ["glycerol", "甘油"], ["lactate", "乳酸"], ["ethanol", "乙醇"], ["oxaloacetate", "草醯乙酸"], ["phosphoenolpyruvate carboxykinase", "磷酸烯醇丙酮酸羧激酶"], ["phosphoenolpyruvate", "磷酸烯醇丙酮酸"]]}, {"id": "113-2-4102-5", "s": "2.5", "l": "113-2 營養學 第 5 題", "t": "糖質新生的關鍵酵素", "q": "肌肉及脂肪組織因缺乏下列何種酵素，無法進行糖質新生作用？", "o": ["pyruvate kinase", "lactate dehydrogenase", "glucose-6-phosphatase", "acetyl CoA carboxylase"], "a": "C", "e": "糖質新生最後一步要靠葡萄糖-6-磷酸酶把 G6P 水解成葡萄糖釋出到血液，這個酵素只存在於肝臟與腎臟。肌肉缺乏它，肝醣只能供自己使用。", "x": ["A ✕", "B ✕", "C ✓ 葡萄糖-6-磷酸酶", "D ✕"], "w": "", "g": [["pyruvate kinase", "丙酮酸激酶"], ["lactate dehydrogenase", "乳酸去氫酶"], ["glucose-6-phosphatase", "葡萄糖-6-磷酸酶"], ["acetyl CoA carboxylase", "乙醯輔酶 A 羧化酶"]]}, {"id": "113-1-3102-34", "s": "2.5", "l": "113-1 第 34 題", "t": "維持血糖的途徑", "q": "下列何者不是維持血糖的途徑？", "o": ["由飲食中吸收的糖類", "半乳糖、果糖在肝中轉變成葡萄糖", "肌肉中肝醣分解", "糖質新生作用"], "a": "C", "e": "肌肉沒有葡萄糖-6-磷酸酶，肌肝醣不能放出葡萄糖到血中。", "x": ["A ✕ 是", "B ✕ 是", "C ✓ 不是", "D ✕ 是"], "w": "", "g": []}, {"id": "113-1-3102-37", "s": "2.5", "l": "113-1 第 37 題", "t": "糖解與糖質新生的繞道", "q": "關於糖解作用及糖質新生作用的敘述，下列何者錯誤？", "o": ["糖解作用經由pyruvate kinase將phosphoenolpyruvate轉變為pyruvate", "糖質新生作用經由pyruvate carboxylase及phosphoenolpyruvate carboxykinase將pyruvate轉變為 phosphoenolpyruvate", "糖解作用經由phosphoenolpyruvate轉變為pyruvate時，會生成ATP", "糖質新生作用將pyruvate轉變為phosphoenolpyruvate時，利用ATP作為磷酸根的提供者"], "a": "D", "e": "丙酮酸羧化酶用 ATP，但 PEPCK 的磷酸來自 GTP。", "x": ["A ✕ 正確", "B ✕ 正確", "C ✕ 正確：受質層次磷酸化", "D ✓ 錯誤：磷酸由 GTP 提供"], "w": "", "g": [["pyruvate kinase", "丙酮酸激酶"], ["phosphoenolpyruvate", "磷酸烯醇丙酮酸"], ["pyruvate", "丙酮酸"], ["pyruvate carboxylase", "丙酮酸羧化酶"], ["phosphoenolpyruvate carboxykinase", "磷酸烯醇丙酮酸羧激酶"], ["ATP", "三磷酸腺苷"]]}, {"id": "112-1-3102-21", "s": "2.5", "l": "112-1 第 21 題", "t": "糖質新生的調控", "q": "關於糖質新生作用（gluconeogenesis）調控的敘述，下列何者正確？", "o": ["高濃度之 AMP 會抑制此作用之進行", "高濃度之 acetyl-CoA 會抑制此作用之進行", "高濃度之 glucose-6-phosphate 會抑制此作用之進行", "高濃度之 fructose-2,6-bisphosphate 會促進此作用之進行"], "a": "A", "e": "AMP 多＝能量不足 → 抑制果糖-1,6-雙磷酸酶，糖質新生停下來（先產能）。", "x": ["A ✓ AMP 抑制", "B ✕ 乙醯輔酶 A 活化丙酮酸羧化酶 → 促進", "C ✕ 不是主要抑制因子", "D ✕ F-2,6-BP 促進糖解、抑制糖質新生"], "w": "", "g": [["AMP", "單磷酸腺苷"], ["acetyl-CoA", "乙醯輔酶 A"], ["glucose-6-phosphate", "葡萄糖-6-磷酸"], ["fructose-2,6-bisphosphate", "果糖-2,6-雙磷酸"]]}, {"id": "111-2-3102-22", "s": "2.5", "l": "111-2 第 22 題", "t": "丙酮酸羧化酶", "q": "關於糖質新生起始步驟：丙酮酸（pyruvate）轉變為草醯醋酸（OAA）反應（pyruvate + CO2 + ATP → OAA + ADP + Pi ），下列敘述何者正確？ ① 此反應由磷酸烯醇丙酮酸羧基激酶（phosphoenolpyruvate carboxykinase）所催化 ② 催化此反應之酵素受高濃度乙醯-輔酶 A（acetyl CoA）活化 ③ 吡哆醛磷酸（PLP）為此催化反應所必需 ④ 此反應由丙酮酸羧化酶（pyruvate carboxylase）所催化", "o": ["①③", "①②", "②④", "③④"], "a": "C", "e": "丙酮酸 → 草醯乙酸是丙酮酸羧化酶做的；它需要生物素，並被乙醯輔酶 A 活化。", "x": ["A ✕ ①是 PEPCK（下一步），③是 B6 不對", "B ✕ ①錯", "C ✓ ②④", "D ✕ ③錯：需要生物素，不是 PLP"], "w": "", "g": [["CO2", "二氧化碳"], ["ATP", "三磷酸腺苷"], ["OAA", "草醯乙酸"], ["ADP", "二磷酸腺苷"], ["Pi", "無機磷酸"], ["acetyl CoA", "乙醯輔酶 A"]]}, {"id": "111-1-3102-26", "s": "2.5", "l": "111-1 第 26 題", "t": "糖解與糖質新生", "q": "下列有關糖解作用及糖質新生作用的敘述，何者正確？", "o": ["果糖無法作為肝臟中糖質新生作用之先質，因其無法經由磷酸化反應生成 fructose-6-phosphate", "紅血球只能藉由無氧糖解作用來分解葡萄糖，作為其能量的主要來源", "在骨骼肌中，糖質新生作用為糖解作用的逆反應", "亞麻油酸可以分解為 acetyl-CoA，故可以做為糖質新生作用的先質"], "a": "B", "e": "紅血球沒有粒線體，只能靠無氧糖解產能。", "x": ["A ✕ 果糖可在肝臟變成三碳醣，當糖質新生原料", "B ✓ 紅血球只能無氧糖解", "C ✕ 糖質新生主要在肝、腎，且不是糖解的單純逆反應", "D ✕ 偶數碳脂肪酸變成乙醯輔酶 A，不能做成葡萄糖"], "w": "", "g": [["fructose-6-phosphate", "果糖-6-磷酸"], ["acetyl-CoA", "乙醯輔酶 A"]]}, {"id": "111-1-3102-38", "s": "2.5", "l": "111-1 第 38 題", "t": "己醣激酶與葡萄糖-6-磷酸酶", "q": "葡萄糖經六碳醣激酶（hexokinase）作用生成葡萄糖-6-磷酸，其逆反應由葡萄糖-6-磷酸酶（phosphatase）催化移除磷酸根。關於這兩個酵素的敘述，下列何者錯誤？", "o": ["反應需要磷酸根的轉移，兩個酵素都屬於 IUB 系統的轉移酶（transferase）", "兩個酵素所催化的反應之 ΔG 都是負值", "激酶反應需要 ATP，而磷酸酶反應不需要 ATP", "兩個反應都在細胞質中進行"], "a": "A", "e": "己醣激酶是轉移酶（把 ATP 的磷酸轉給葡萄糖）；葡萄糖-6-磷酸酶是水解酶（用水切掉磷酸），兩者分類不同。", "x": ["A ✓ 錯誤：磷酸酶屬於水解酶", "B ✕ 正確：兩個反應都自發（ΔG 為負）", "C ✕ 正確：激酶要 ATP，磷酸酶不用", "D ✕ 考選部視為正確"], "w": " 也有疑義：葡萄糖-6-磷酸酶其實在內質網。", "g": [["IUB", "國際生化聯盟"], ["ATP", "三磷酸腺苷"]]}, {"id": "115-2-3102-28", "s": "2.6", "l": "115-2 第 28 題", "t": "肝醣來的葡萄糖多 1 ATP", "q": "由肝醣水解的葡萄糖進入糖解作用後，為何比游離態的葡萄糖（free glucose）能產生更多的 ATP？", "o": ["因肝醣分解後可釋放出 dextrin", "有 debranching enzyme 可額外協助肝醣降解", "因肝醣中的葡萄糖被 glycogen phosphorylase 作用", "因肝醣中的葡萄糖可進入 pentose phosphate pathway"], "a": "C", "e": "游離葡萄糖要花 1 ATP 才變成葡萄糖-6-磷酸；肝醣磷解酶用無機磷酸（Pi）切下葡萄糖-1-磷酸，已經帶磷酸，省下那 1 ATP。", "x": ["A ✕ 糊精不是原因", "B ✕ 去分支酶切下的是游離葡萄糖，反而沒省", "C ✓ 磷解酶直接給出帶磷酸的葡萄糖", "D ✕ 走五碳醣路徑不會多產 ATP"], "w": "", "g": [["ATP", "三磷酸腺苷"], ["dextrin", "糊精"], ["debranching enzyme", "去分支酶"], ["glycogen phosphorylase", "肝醣磷解酶"], ["pentose phosphate pathway", "五碳醣磷酸路徑"]]}, {"id": "115-1-3102-29", "s": "2.6", "l": "115-1 第 29 題", "t": "肝醣磷酸化酶的異位調節", "q": "下列何種glycogenolysis的allosteric調節因子，可促進不活化態phosphorylase b轉變為活化態？", "o": ["ADP", "AMP", "ATP", "cAMP"], "a": "B", "e": "肌肉能量不足時 AMP 上升，AMP 以異位調節的方式活化肝醣磷酸化酶 b。ATP 是抑制因子。cAMP 是透過蛋白激酶把酵素磷酸化，屬於共價修飾，不是異位調節。", "x": ["A ✕ ADP 不是主要調節因子", "B ✓ AMP 異位活化", "C ✕ ATP 是抑制", "D ✕ cAMP 走磷酸化（共價修飾），不是異位調節"], "w": "", "g": [["glycogenolysis", "肝醣分解"], ["allosteric", "異位（變構）"], ["phosphorylase b", "磷解酶 b（不活化型）"], ["ADP", "二磷酸腺苷"], ["AMP", "單磷酸腺苷"], ["ATP", "三磷酸腺苷"], ["cAMP", "環單磷酸腺苷"]]}, {"id": "114-1-3102-31", "s": "2.6", "l": "114-1 第 31 題", "t": "肝醣磷解酶", "q": "關於肝醣磷酸化酶（glycogen phosphorylase）的敘述，下列何者錯誤？", "o": ["升糖素（glucagon）可經由cyclic AMP之作用而刺激此酵素活性", "催化由肝醣非還原端釋出glucose-1-phosphate", "催化由肝醣α(1→6)鍵結進行磷酸裂解（phosphorolysis）", "此酵素之絲胺酸殘基（serine residue）磷酸化後才具活性"], "a": "C", "e": "磷解酶只切 α-1,4 鍵；α-1,6 分支點要靠去分支酶。", "x": ["A ✕ 正確", "B ✕ 正確：從非還原端切下 G-1-P", "C ✓ 錯誤：不切 α-1,6", "D ✕ 正確：絲胺酸磷酸化後活化"], "w": "", "g": [["cyclic AMP", "環單磷酸腺苷"], ["glucose-1-phosphate", "葡萄糖-1-磷酸"]]}, {"id": "113-2-3102-26", "s": "2.6", "l": "113-2 第 26 題", "t": "肝醣合成的酵素", "q": "下列何種酵素未參與肝醣合成之反應？", "o": ["glycogen synthase", "amylo-(1,4→1,6) transglycosylase", "phosphoglucomutase", "glucan transferase"], "a": "D", "e": "肝醣合成：葡萄糖-6-磷酸經磷酸葡萄糖變位酶轉成葡萄糖-1-磷酸，再形成 UDP-葡萄糖，由肝醣合成酶延長 α-1,4 鏈，分支酶（amylo-(1,4→1,6) 轉醣苷酶）形成分支。葡聚醣轉移酶是肝醣分解時去分支酶的一部分。", "x": ["A ✕ 參與", "B ✕ 分支酶，參與", "C ✕ 參與", "D ✓ 葡聚醣轉移酶屬於分解（去分支）"], "w": "", "g": [["glycogen synthase", "肝醣合成酶"], ["amylo-(1,4→1,6) transglycosylase", "分支酶"], ["transglycosylase", "轉醣苷酶"], ["phosphoglucomutase", "磷酸葡萄糖變位酶"], ["glucan transferase", "葡聚醣轉移酶"]]}, {"id": "113-2-3102-27", "s": "2.6", "l": "113-2 第 27 題", "t": "肝醣合成酶", "q": "關於肝醣合成酶（glycogen synthase）的敘述，下列何者錯誤？", "o": ["此酵素之反應受質為glucose-6-phosphate", "催化在非還原端以α(1→4) glycosidic linkage方式延長肝醣鏈", "昇糖素（glucagon）可經由cyclic AMP之作用降低此酵素活性", "此酵素之特定絲胺酸殘基（serine residue）被磷酸化後，則不具活性"], "a": "A", "e": "肝醣合成酶的受質是 UDP-葡萄糖，不是葡萄糖-6-磷酸（G6P 是它的變構活化劑）。它在非還原端以 α-1,4 鍵延長；升糖素經 cAMP 與蛋白質激酶 A 使它磷酸化而失去活性。", "x": ["A ✓ 錯誤：受質是 UDP-葡萄糖", "B ✕ 正確", "C ✕ 正確", "D ✕ 正確"], "w": "", "g": [["glucose-6-phosphate", "葡萄糖-6-磷酸"], ["glycosidic linkage", "醣苷鍵"], ["cyclic AMP", "環單磷酸腺苷"]]}, {"id": "113-1-3102-35", "s": "2.6", "l": "113-1 第 35 題", "t": "肌肉缺葡萄糖-6-磷酸酶", "q": "肌肉中因缺乏何種酵素，故肌肉中的肝醣無法轉變成為葡萄糖？", "o": ["glucokinase", "phosphorylase a", "hexokinase", "glucose-6-phosphatase"], "a": "D", "e": "葡萄糖-6-磷酸酶把磷酸拿掉才能放出葡萄糖，肌肉沒有。", "x": ["A ✕", "B ✕", "C ✕", "D ✓"], "w": "", "g": [["glucokinase", "葡萄糖激酶"], ["phosphorylase a", "磷解酶 a（活化型）"], ["hexokinase", "己糖激酶"], ["glucose-6-phosphatase", "葡萄糖-6-磷酸酶"]]}, {"id": "112-2-3102-30", "s": "2.6", "l": "112-2 第 30 題", "t": "肝醣的分解", "q": "關於肝醣的敘述，下列何者錯誤？", "o": ["von Gierke 氏症是一種肝醣儲存疾病，肝醣會聚集在肝細胞及腎小管", "cAMP 是主要調控或整合肝醣分解及肝醣合成的重要因子", "肌肉與肝臟中的肝醣，分解的最終產物均為葡萄糖，用以維持血糖濃度", "經 12~18 小時的禁食後，肝臟中的肝醣幾乎耗盡"], "a": "C", "e": "肌肉沒有葡萄糖-6-磷酸酶，肌肝醣分解後只能自己用，不能放出葡萄糖維持血糖。", "x": ["A ✕ 正確", "B ✕ 正確", "C ✓ 錯誤：肌肝醣不能維持血糖", "D ✕ 正確：禁食 12～18 小時肝醣幾乎用完"], "w": "", "g": [["von Gierke", "馮吉爾克氏病（第一型肝醣儲積症）"], ["cAMP", "環單磷酸腺苷"]]}, {"id": "111-2-3102-28", "s": "2.6", "l": "111-2 第 28 題", "t": "肝醣合成", "q": "關於醣類代謝的敘述，下列何者正確？", "o": ["紅血球中因缺乏葡萄糖分解所需的 NADPH，故對於氧化壓力特別敏感", "肝醣是人體儲存能量的型式，經過 12 小時的空腹，肝臟中的肝醣仍還有 50% 的量", "胰島素會抑制肝醣合成", "在肝醣合成途徑之 UDP-glucose，來自於 glucose-1-phosphate 與 UTP"], "a": "D", "e": "葡萄糖-1-磷酸 ＋ UTP → UDP-葡萄糖，再接到肝醣上。", "x": ["A ✕ 紅血球怕氧化是因為需要 NADPH 還原穀胱甘肽（G6PD 缺乏），葡萄糖分解不需要 NADPH", "B ✕ 空腹 12 小時後肝醣已大量消耗", "C ✕ 胰島素促進肝醣合成", "D ✓ UDP-葡萄糖來自 G1P＋UTP"], "w": "", "g": [["NADPH", "還原態 NADP"], ["UDP-glucose", "UDP-葡萄糖"], ["glucose-1-phosphate", "葡萄糖-1-磷酸"], ["UTP", "三磷酸尿苷"]]}, {"id": "111-1-3102-23", "s": "2.6", "l": "111-1 第 23 題", "t": "肝醣磷解酶的活化", "q": "利用肝醣時，下列何種酵素可直接將磷解酶 b（phosphorylase b）轉換成更具活性之磷解酶 a？", "o": ["cAMP 依賴型蛋白激酶（cAMP-dependent protein kinase）", "蛋白激酶 A（protein kinase A）", "磷解酶 b 激酶（phosphorylase b kinase）", "腺核苷酸環化酶（adenylate cyclase）"], "a": "C", "e": "磷解酶 b 激酶直接把磷解酶 b 磷酸化成 a。前面的 cAMP、蛋白激酶 A 是活化這個激酶的上游。", "x": ["A ✕ 蛋白激酶 A 是活化磷解酶 b 激酶，不是直接作用", "B ✕ 同 A（就是 cAMP 依賴型蛋白激酶）", "C ✓ 直接磷酸化", "D ✕ 腺苷酸環化酶只負責做 cAMP"], "w": "", "g": [["phosphorylase b", "磷解酶 b（不活化型）"], ["cAMP", "環單磷酸腺苷"], ["protein kinase A", "蛋白激酶 A"]]}, {"id": "115-1-3102-27", "s": "2.7", "l": "115-1 第 27 題", "t": "五碳糖磷酸途徑產生的 NADPH 的用途", "q": "NADPH是五碳糖磷酸途徑（pentose phosphate pathway）重要的產物，下列酵素何者依賴此分子參與反應？", "o": ["glutathione reductase", "glutathione peroxidase", "glucose 6-phosphate dehydrogenase", "malate dehydrogenase"], "a": "A", "e": "glutathione reductase 利用 NADPH 把氧化型的穀胱甘肽還原回還原型，維持細胞的抗氧化能力。glucose 6-phosphate dehydrogenase 是「產生」NADPH 的酵素；glutathione peroxidase 用的是還原型穀胱甘肽。", "x": ["A ✓ 穀胱甘肽還原酶用 NADPH", "B ✕ 過氧化酶用還原型穀胱甘肽", "C ✕ G6PD 是「產生」NADPH", "D ✕ 蘋果酸去氫酶用 NAD⁺"], "w": "", "g": [["NADPH", "還原態 NADP"], ["glutathione reductase", "穀胱甘肽還原酶"], ["glutathione peroxidase", "穀胱甘肽過氧化酶"], ["glucose 6-phosphate dehydrogenase", "葡萄糖-6-磷酸去氫酶"], ["malate dehydrogenase", "蘋果酸去氫酶"]]}, {"id": "115-1-3102-33", "s": "2.7", "l": "115-1 第 33 題", "t": "多元醇途徑", "q": "葡萄糖藉由山梨糖醇（sorbitol）轉變為果糖（fructose）的途徑，下列敘述何者正確？", "o": ["葡萄糖藉醛糖還原酶（aldose reductase）催化形成山梨糖醇，伴隨FADH2還原", "葡萄糖藉醛糖還原酶（aldose reductase）催化形成山梨糖醇，伴隨NADH氧化", "山梨糖醇經山梨糖醇去氫酶（sorbitol dehydrogenase）催化形成果糖，伴隨NAD⁺還原", "山梨糖醇經山梨糖醇去氫酶（sorbitol dehydrogenase）催化形成果糖，伴隨NADP⁺氧化"], "a": "C", "e": "多元醇途徑有兩步：葡萄糖由醛糖還原酶還原成山梨糖醇，消耗 NADPH（NADPH 被氧化）；山梨糖醇再由山梨糖醇去氫酶氧化成果糖，同時把 NAD⁺ 還原成 NADH。", "x": ["A ✕ 用的是 NADPH，不是 FADH₂", "B ✕ 用的是 NADPH", "C ✓ NAD⁺ 被還原成 NADH", "D ✕ 用的是 NAD⁺，且是被還原"], "w": "", "g": [["FADH2", "還原態 FAD"], ["NADH", "還原態 NAD"], ["NAD", "菸鹼醯胺腺嘌呤二核苷酸"], ["NADP", "菸鹼醯胺腺嘌呤二核苷酸磷酸"]]}, {"id": "114-1-3102-27", "s": "2.7", "l": "114-1 第 27 題", "t": "五碳醣磷酸路徑的調節", "q": "有關五碳糖磷酸途徑（pentose phosphate pathway）調節之敘述，下列何者正確？", "o": ["malic enzyme催化之反應是此途徑關鍵調節點", "受調節之關鍵酵素表現於粒線體內", "[NADP⁺]／[NADPH] 比值上升時，會異位活化其關鍵調節酵素", "當[NAD⁺]下降時，會使五碳糖磷酸途徑的反應速率下降"], "a": "C", "e": "關鍵酵素是細胞質中的葡萄糖-6-磷酸去氫酶（G6PD）。NADPH 被用掉 → NADP⁺／NADPH 比值上升 → 活化 G6PD。", "x": ["A ✕ 蘋果酸酶不屬於這條路", "B ✕ 在細胞質", "C ✓", "D ✕ 用的是 NADP⁺，不是 NAD⁺"], "w": "", "g": [["malic enzyme", "蘋果酸酶"], ["NADP", "菸鹼醯胺腺嘌呤二核苷酸磷酸"], ["NADPH", "還原態 NADP"], ["NAD", "菸鹼醯胺腺嘌呤二核苷酸"]]}, {"id": "113-2-3102-36", "s": "2.7", "l": "113-2 第 36 題", "t": "葡萄糖-6-磷酸的樞紐角色", "q": "下列何者是直接連結糖解作用、糖質新生、五碳糖磷酸途徑、肝醣合成與分解的重要化合物？", "o": ["乙醯輔酶A（acetyl-CoA）", "葡萄糖-6-磷酸（glucose-6-phosphate）", "丙酮酸（pyruvic acid）", "草醋酸（oxaloacetate）"], "a": "B", "e": "葡萄糖-6-磷酸可進入糖解、在糖質新生最後一步被水解成葡萄糖、進入五碳糖磷酸途徑，也可轉成葡萄糖-1-磷酸參與肝醣的合成與分解，是醣類代謝的樞紐。", "x": ["A ✕", "B ✓ 葡萄糖-6-磷酸", "C ✕", "D ✕"], "w": "", "g": []}, {"id": "112-2-3102-28", "s": "2.7", "l": "112-2 第 28 題", "t": "產生 NADPH 的酵素", "q": "下列那些酵素所催化的反應會產生 NADPH？①glyceraldehyde-3-phosphate dehydrogenase ②pyruvate dehydrogenase ③glucose-6-phosphate dehydrogenase ④isocitrate dehydrogenase ⑤malic enzyme", "o": ["③⑤", "①③", "②④", "②⑤"], "a": "A", "e": "葡萄糖-6-磷酸去氫酶（五碳醣磷酸路徑）和蘋果酸酶產生 NADPH。", "x": ["A ✓ ③⑤", "B ✕ ①產生 NADH", "C ✕ ②④產生 NADH", "D ✕ ②產生 NADH"], "w": "胞質中以 NADP⁺ 為輔酶的異檸檬酸去氫酶也會產生 NADPH；題目指的是 TCA 裡的那一個。", "g": [["NADPH", "還原態 NADP"], ["glyceraldehyde-3-phosphate dehydrogenase", "甘油醛-3-磷酸去氫酶"], ["pyruvate dehydrogenase", "丙酮酸去氫酶"], ["glucose-6-phosphate dehydrogenase", "葡萄糖-6-磷酸去氫酶"], ["isocitrate dehydrogenase", "異檸檬酸去氫酶"], ["malic enzyme", "蘋果酸酶"]]}, {"id": "112-1-3102-31", "s": "2.7", "l": "112-1 第 31 題", "t": "五碳醣磷酸路徑", "q": "關於六碳醣單磷酸路徑（hexose monophosphate shunt）的敘述，下列何者錯誤？", "o": ["主要提供 NADH", "可提供核糖（Ribose）", "需 Mg2+、Mn2+或 Ca2+之參與", "需轉酮酶（transketolase）之參與"], "a": "A", "e": "這條路主要產生 NADPH，不是 NADH。", "x": ["A ✓ 錯誤：是 NADPH", "B ✕ 正確：提供核糖", "C ✕ 正確：需要二價金屬離子", "D ✕ 正確：需要轉酮醇酶（要 B1）"], "w": "", "g": [["NADH", "還原態 NAD"]]}, {"id": "111-2-3102-29", "s": "2.7", "l": "111-2 第 29 題", "t": "五碳醣磷酸路徑的產物", "q": "關於五碳糖磷酸途徑（pentose phosphate shunt）的敘述，下列何者正確？", "o": ["可以產生 ATP", "能產生 NADH 提供氧化還原之反應", "能產生 NADPH 供脂肪酸及固醇類物質的生合成所需", "能生成 ribulose 供核苷酸及核酸生合成所需"], "a": "C", "e": "五碳醣磷酸路徑產生 NADPH（做脂肪酸、固醇用）和核糖-5-磷酸。", "x": ["A ✕ 不產生 ATP", "B ✕ 產生的是 NADPH，不是 NADH", "C ✓ NADPH 供合成", "D ✕ 給核酸的是核糖（ribose），不是核酮糖"], "w": "", "g": [["ATP", "三磷酸腺苷"], ["NADH", "還原態 NAD"], ["NADPH", "還原態 NADP"], ["ribulose", "核酮糖"]]}, {"id": "111-1-3102-22", "s": "2.7", "l": "111-1 第 22 題", "t": "五碳醣磷酸路徑的酵素", "q": "戊醣磷酸（pentose phosphate pathway）途徑中，將核酮糖-5-磷酸（ribulose-5-phosphate）轉變為木酮糖-5-磷酸（xylulose-5-phosphate），需要下列何酵素的參與？", "o": ["磷酸五碳糖異構酶（phosphopentose isomerase）", "磷酸五碳糖差向異構酶（phosphopentose epimerase）", "轉酮醇酶（transketolase）", "轉醛醇酶（transaldolase）"], "a": "B", "e": "核酮糖-5-磷酸 → 木酮糖-5-磷酸，只改變一個碳的立體方向，用差向異構酶。", "x": ["A ✕ 異構酶做的是核酮糖-5-磷酸 → 核糖-5-磷酸", "B ✓ 差向異構酶", "C ✕ 轉酮醇酶搬 2 碳單位", "D ✕ 轉醛醇酶搬 3 碳單位"], "w": "", "g": []}, {"id": "115-2-3102-33", "s": "2.8", "l": "115-2 第 33 題", "t": "糖尿病的代謝", "q": "糖尿病個體之代謝反應，下列敘述何者正確？", "o": ["因血糖濃度高，肝細胞以肝醣合成途徑生成肝醣貯存", "肌肉組織之蛋白質大量降解，直接提供個體能量來源", "肝細胞脂肪酸氧化反應速率提高，伴隨生成 acetyl-CoA", "因血糖濃度高，脂肪組織利用葡萄糖合成脂肪酸貯存"], "a": "C", "e": "胰島素不足 → 細胞以為在挨餓：脂肪大量分解，肝臟脂肪酸氧化增加，產生大量乙醯輔酶 A（再變成酮體）。", "x": ["A ✕ 肝醣合成反而減少", "B ✕ 蛋白質分解是提供糖質新生原料，不是直接供能", "C ✓", "D ✕ 脂肪合成會減少"], "w": "", "g": [["acetyl-CoA", "乙醯輔酶 A"]]}, {"id": "115-1-3102-31", "s": "2.8", "l": "115-1 第 31 題", "t": "三大營養素代謝的交會分子", "q": "三大營養素產能代謝途徑中，下列那些是主要的串聯分子？①glucose-6-phosphate　②pyruvate　③acetyl-CoA　④citrate　⑤malate", "o": ["①②", "②③", "③④", "④⑤"], "a": "B", "e": "醣類分解成丙酮酸再變成乙醯輔酶 A；脂肪酸經 β-氧化變成乙醯輔酶 A；許多胺基酸的碳骨架也轉成丙酮酸或乙醯輔酶 A。這兩個分子是三大營養素代謝交會的地方。", "x": ["A ✕ 葡萄糖-6-磷酸只屬醣類", "B ✓ 丙酮酸、乙醯輔酶 A", "C ✕ 檸檬酸已在 TCA 內", "D ✕ 都在 TCA 內"], "w": "", "g": [["glucose-6-phosphate", "葡萄糖-6-磷酸"], ["pyruvate", "丙酮酸"], ["acetyl-CoA", "乙醯輔酶 A"], ["citrate", "檸檬酸"], ["malate", "蘋果酸"]]}, {"id": "114-2-3102-30", "s": "2.8", "l": "114-2 第 30 題", "t": "進食後葡萄糖的利用", "q": "人體於飲食攝取葡萄糖後的兩小時內，在各組織中的葡萄糖利用，下列何者錯誤？", "o": ["在腦部可被氧化而產生ATP", "在紅血球可進入糖解作用", "在脂肪組織可成為合成三酸甘油酯的原料", "在肝臟優先進入脂肪酸合成途徑"], "a": "D", "e": "進食後肝臟先把葡萄糖合成肝醣儲存，肝醣補滿後，多餘的葡萄糖才轉成脂肪酸。腦部氧化葡萄糖產生 ATP；紅血球只能靠糖解；脂肪細胞用葡萄糖產生的甘油－3－磷酸合成三酸甘油酯。", "x": ["A ✕ 正確", "B ✕ 正確", "C ✕ 正確", "D ✓ 錯誤：肝臟先合成肝醣"], "w": "", "g": [["ATP", "三磷酸腺苷"]]}, {"id": "114-2-3102-33", "s": "2.8", "l": "114-2 第 33 題", "t": "脂聯素", "q": "關於脂聯素（adiponectin）的敘述，下列何者正確？", "o": ["是肝臟製造而儲存於脂肪組織的一種荷爾蒙", "會在下視丘和其接受器結合後促進neuropeptide Y分泌而降低食慾", "會增加骨骼肌細胞中脂肪酸的β-oxidation而促進能量利用", "和脂肪含量具相關性，在肥胖者血液中的脂聯素濃度偏高"], "a": "C", "e": "脂聯素由脂肪細胞分泌，可活化 AMPK、增加肌肉的脂肪酸氧化與胰島素敏感性。它和體脂肪呈負相關，肥胖者血中濃度反而偏低。", "x": ["A ✕ 由脂肪細胞分泌", "B ✕ 那不是脂聯素的作用", "C ✓", "D ✕ 肥胖者偏低"], "w": "", "g": [["neuropeptide Y", "神經胜肽 Y"], ["oxidation", "氧化作用"]]}, {"id": "114-1-3102-30", "s": "2.8", "l": "114-1 第 30 題", "t": "長期缺醣", "q": "下列何者為長期缺乏醣類可能引起的代謝作用異常？", "o": ["促進酮酸生成", "促進肝醣合成", "抑制尿酸生成", "抑制葡萄糖合成"], "a": "A", "e": "醣類不夠 → 胰島素低、脂肪大量分解 → 肝臟做大量酮體。", "x": ["A ✓ 酮酸增加", "B ✕ 肝醣反而減少", "C ✕ 酮體會和尿酸競爭排泄，尿酸反而升高", "D ✕ 糖質新生會增加"], "w": "", "g": []}, {"id": "114-1-3102-34", "s": "2.8", "l": "114-1 第 34 題", "t": "運動時的能量", "q": "關於運動時能量代謝的敘述，下列何者正確？", "o": ["低強度長時間的運動主要是進行glycolysis", "骨骼肌內會進行glycogenesis", "腎上腺素（epinephrine）促進脂肪組織的lipogenesis", "長時間的運動會進行脂肪酸β-oxidation"], "a": "D", "e": "長時間運動以脂肪酸 β-氧化為主。", "x": ["A ✕ 低強度長時間以脂肪為主", "B ✕ 運動時是肝醣「分解」", "C ✕ 腎上腺素促進脂肪分解", "D ✓"], "w": "", "g": [["glycolysis", "糖解作用"], ["glycogenesis", "肝醣生成"], ["lipogenesis", "脂肪生成"], ["oxidation", "氧化作用"]]}, {"id": "113-1-3102-26", "s": "2.8", "l": "113-1 第 26 題", "t": "cAMP 升高時的酵素", "q": "細胞內cyclic AMP濃度升高時，下列那些酵素活性會增加？①glycogen synthase ②fructose-1,6bisphosphatase ③phosphofructokinase-1 ④glycogen phosphorylase ⑤fructose-2,6bisphosphatase", "o": ["①③④", "②③④", "②④⑤", "①②⑤"], "a": "C", "e": "cAMP 升高（升糖素）＝要升血糖：肝醣磷解酶 ↑、果糖-2,6-雙磷酸酶 ↑（F-2,6-BP 減少）→ 果糖-1,6-雙磷酸酶 ↑（糖質新生）。", "x": ["A ✕ ①③是合成與糖解，會下降", "B ✕ ③ PFK-1 會下降", "C ✓ ②④⑤", "D ✕ ①肝醣合成酶會下降"], "w": "", "g": [["cyclic AMP", "環單磷酸腺苷"], ["glycogen synthase", "肝醣合成酶"], ["fructose-1,6bisphosphatase", "果糖-1,6-雙磷酸酶"], ["phosphofructokinase-1", "磷酸果糖激酶-1"], ["glycogen phosphorylase", "肝醣磷解酶"], ["fructose-2,6bisphosphatase", "果糖-2,6-雙磷酸酶"]]}, {"id": "112-2-3102-29", "s": "2.8", "l": "112-2 第 29 題", "t": "血糖調控", "q": "關於血糖的調控，下列敘述何者錯誤？", "o": ["腦下腺機能不全時，因會影響到促腎上腺皮質素（ACTH）的分泌，故會增加葡萄糖耐受性", "當有壓力時，會刺激腎上腺素的分泌，並活化磷酸化酶，導致肝臟與肌肉之肝醣分解作用", "升糖素會刺激骨骼肌中的胺基酸之異化作用，增加糖質新生作用", "胰島素並不會直接影響肝臟獲取（uptake）葡萄糖，但會調節糖解、肝醣合成及糖質新生相關酵素的作用"], "a": "C", "e": "升糖素主要作用在肝臟；骨骼肌沒有升糖素受體。分解肌肉蛋白提供糖質新生原料的是皮質醇。", "x": ["A ✕ 正確：ACTH 少 → 皮質醇少 → 血糖較低、耐受性增加", "B ✕ 正確", "C ✓ 錯誤：升糖素不作用在骨骼肌", "D ✕ 正確：肝臟靠 GLUT2，不受胰島素直接影響"], "w": "", "g": []}, {"id": "112-1-3102-22", "s": "2.8", "l": "112-1 第 22 題", "t": "升糖素的作用", "q": "關於升糖素（glucagon）的作用機制，下列敘述何者正確？", "o": ["使 glycogen synthase 磷酸化而具活性", "使 glycogen phosphorylase 磷酸化而不具活性", "使 cyclic AMP 濃度提高而增加 fructose-2,6-bisphosphate 之含量", "活化 phosphoenolpyruvate carboxykinase 之基因轉錄"], "a": "D", "e": "升糖素 → cAMP → 活化 PEPCK 的基因轉錄，增加糖質新生。", "x": ["A ✕ 肝醣合成酶磷酸化後是「失活」", "B ✕ 磷解酶磷酸化後是「活化」", "C ✕ cAMP 上升會「降低」F-2,6-BP", "D ✓ 活化 PEPCK 轉錄"], "w": "", "g": [["glycogen synthase", "肝醣合成酶"], ["glycogen phosphorylase", "肝醣磷解酶"], ["cyclic AMP", "環單磷酸腺苷"], ["fructose-2,6-bisphosphate", "果糖-2,6-雙磷酸"], ["phosphoenolpyruvate carboxykinase", "磷酸烯醇丙酮酸羧激酶"]]}, {"id": "111-2-3102-30", "s": "2.8", "l": "111-2 第 30 題", "t": "長期飢餓時肌肉的燃料", "q": "在長期饑餓時，肌肉會主要以下列何者做為能量來源？", "o": ["葡萄糖", "酮體", "甘油", "胺基酸"], "a": "B", "e": "長期飢餓時肝臟大量做酮體，肝外組織（肌肉、後期的大腦）用它產能。", "x": ["A ✕ 葡萄糖要留給大腦、紅血球", "B ✓ 酮體", "C ✕ 甘油主要拿去做糖質新生", "D ✕ 長期飢餓時身體會盡量保留蛋白質"], "w": "期飢餓時肌肉其實以脂肪酸為主，酮體留給大腦；選項沒有脂肪酸，依考選部答案 B。", "g": []}, {"id": "111-2-3102-39", "s": "2.8", "l": "111-2 第 39 題", "t": "爆發力的能量來源", "q": "短跑選手在起跑數秒內的急速爆發是依賴肌肉中的何種物質再生 ATP？", "o": ["磷酸肌酸（creatine phosphate）", "脂肪酸 β 氧化（fatty acid β-oxidation）", "肝醣分解（glycogenolysis）", "厭氧糖解（anaerobic glycolysis）"], "a": "A", "e": "最初幾秒靠磷酸肌酸把磷酸交給 ADP，最快再生 ATP。", "x": ["A ✓ 磷酸肌酸", "B ✕ 脂肪酸氧化太慢", "C ✕ 肝醣分解較慢", "D ✕ 無氧糖解在數秒到一兩分鐘接手"], "w": "", "g": [["ATP", "三磷酸腺苷"]]}],GL={"glut4": {"t": "GLUT4 第 4 型葡萄糖運輸蛋白", "d": "骨骼肌、心肌、脂肪細胞上的葡萄糖「門」，平常收在細胞裡。", "w": "骨骼肌、心肌、脂肪組織。", "f": "胰島素一來，GLUT4 被送到細胞膜上，葡萄糖才大量進入；運動收縮也能把它帶上膜。", "e": "第 2 型糖尿病的胰島素阻抗：GLUT4 上不了膜，血糖降不下來。", "m": "4 號門要胰島素這把鑰匙（運動也能開）。", "en": "glucose transporter 4|第 4 型葡萄糖運輸蛋白;insulin|胰島素;facilitated diffusion|促進擴散"}, "pfk": {"t": "PFK-1 磷酸果糖激酶-1", "d": "糖解的「總閘門」，決定糖解跑多快。", "f": "把果糖-6-磷酸變成果糖-1,6-雙磷酸（花 1 ATP）；AMP、果糖-2,6-雙磷酸活化，ATP、檸檬酸抑制。", "e": "能量夠（ATP 多）時關小，能量不夠（AMP 多）時開大。", "m": "糖解限速酶＝PFK-1。", "en": "phosphofructokinase-1|磷酸果糖激酶-1;fructose-2,6-bisphosphate|果糖-2,6-雙磷酸;rate-limiting enzyme|限速酶"}, "rbc": {"t": "紅血球的能量代謝", "d": "成熟紅血球沒有粒線體，只能靠糖解產能。", "f": "糖解做 ATP（終產物乳酸）；支路做 2,3-BPG 幫血紅素放氧；五碳醣路徑做 NADPH 抗氧化。", "e": "丙酮酸激酶缺乏、G6PD 缺乏都會造成溶血性貧血。", "m": "紅血球：只吃葡萄糖、只會糖解。", "en": "erythrocyte|紅血球;anaerobic glycolysis|無氧糖解;lactate|乳酸"}, "pdh": {"t": "丙酮酸去氫酶複合體 PDH", "d": "把丙酮酸變成乙醯輔酶 A 的大型酵素，是醣類進入檸檬酸循環的大門。", "w": "粒線體基質。", "f": "氧化去羧，產生乙醯輔酶 A、CO₂、NADH；不可逆。PDK 磷酸化關掉、PDH 磷酸酶（Ca²⁺、胰島素）打開。", "e": "缺 B1 或先天缺乏 PDH → 乳酸中毒。", "m": "5 個輔因子：B1、B2、B3、B5、硫辛酸。", "en": "pyruvate dehydrogenase complex|丙酮酸去氫酶複合體;pyruvate dehydrogenase kinase|丙酮酸去氫酶激酶;lactic acidosis|乳酸中毒"}, "coq": {"t": "輔酶 Q（泛醌）", "d": "在粒線體內膜裡游動的脂溶性電子搬運工。", "w": "粒線體內膜的脂質中。", "f": "把複合體 I、II 的電子搬到複合體 III；還原態（泛醇）也是抗氧化劑。", "e": "降膽固醇藥 statin 也會減少輔酶 Q 的合成（同一條類異戊二烯路徑）。", "m": "Q 只和 I、II、III 打交道，不直接接 IV。", "en": "coenzyme Q|輔酶 Q;ubiquinone|泛醌;ubiquinol|泛醇"}, "cyt": {"t": "細胞色素 cytochrome", "d": "含血基質的蛋白質，用鐵來傳電子。", "w": "粒線體內膜（複合體 III、IV、細胞色素 c）；肝臟的細胞色素 P450 也是同一家族。", "f": "鐵在 Fe²⁺（接到電子）和 Fe³⁺（交出電子）之間變換，把電子一棒一棒往下傳。", "e": "一氧化碳、氰化物抓住複合體 IV 的血基質鐵，電子就交不給氧。", "n": "cyto＝細胞，chrome＝顏色：它們有顏色。", "en": "cytochrome|細胞色素;cytochrome c|細胞色素 c;cytochrome oxidase|細胞色素氧化酶;heme|血基質"}, "oxphos": {"t": "氧化磷酸化", "d": "用電子傳遞鏈做出的質子梯度來做 ATP。", "w": "粒線體內膜。", "f": "電子傳遞（氧化）把質子打出去，質子經 ATP 合成酶流回時做 ATP（磷酸化）；兩者偶合在一起。", "e": "細胞九成以上的 ATP 來自這裡。", "m": "1 NADH ≈ 2.5 ATP；1 FADH₂ ≈ 1.5 ATP。", "en": "oxidative phosphorylation|氧化磷酸化;ATP synthase|ATP 合成酶;chemiosmosis|化學滲透;proton gradient|質子梯度"}, "uncoupler": {"t": "去偶合劑 uncoupler", "d": "讓質子不經過 ATP 合成酶就漏回粒線體基質的物質。", "f": "電子照樣傳、氧照樣用（甚至更多），但 ATP 做不出來，能量變成熱。", "e": "2,4-二硝基苯酚曾被當減肥藥，造成高燒死亡；棕色脂肪的 UCP1 是身體自己的去偶合蛋白，用來產熱。", "m": "抑制劑：呼吸停；去偶合劑：呼吸快、發熱。", "en": "uncoupler|去偶合劑;2,4-dinitrophenol|2,4-二硝基苯酚;uncoupling protein 1|解偶聯蛋白 1;thermogenesis|產熱作用"}, "cori": {"t": "柯氏循環 Cori cycle", "d": "肌肉的乳酸送到肝臟做回葡萄糖，再送回肌肉用。", "w": "肌肉、紅血球 ⇄ 血液 ⇄ 肝臟。", "f": "回收無氧糖解產生的乳酸，維持血糖；肝臟要花 ATP 來做。", "e": "劇烈運動後乳酸慢慢被肝臟清掉。", "n": "以發現它的 Cori 夫婦命名，又叫乳酸循環。", "en": "Cori cycle|柯氏循環;glucose-alanine cycle|葡萄糖-丙胺酸循環;gluconeogenesis|糖質新生"}, "g6pase": {"t": "葡萄糖-6-磷酸酶", "d": "把葡萄糖-6-磷酸的磷酸拿掉、放出游離葡萄糖的酵素。", "w": "肝臟、腎臟細胞的內質網；肌肉、脂肪沒有。", "f": "糖質新生和肝醣分解的最後一步，讓葡萄糖能離開細胞進入血液。", "e": "缺乏它就是第一型肝醣儲積症（von Gierke 病）：空腹低血糖、肝臟腫大。", "m": "肌肉沒有它 → 肌肝醣不能維持血糖。", "en": "glucose-6-phosphatase|葡萄糖-6-磷酸酶;von Gierke disease|馮吉爾克氏病;endoplasmic reticulum|內質網"}, "gs": {"t": "肝醣合成酶 glycogen synthase", "d": "把葡萄糖一個一個接到肝醣鏈上的酵素。", "f": "受質是 UDP-葡萄糖，在非還原端接 α1→4 鍵；胰島素讓它去磷酸化而活化，升糖素、腎上腺素讓它磷酸化而失活。", "e": "飯後肝臟和肌肉忙著用它補肝醣。", "m": "磷酸化＝關（合成酶）；受質是 UDP-葡萄糖。", "en": "glycogen synthase|肝醣合成酶;UDP-glucose|UDP-葡萄糖;branching enzyme|分支酶;glycogenin|肝醣素"}, "gp": {"t": "肝醣磷解酶 glycogen phosphorylase", "d": "用磷酸把葡萄糖一個一個從肝醣上切下來的酵素。", "f": "切 α1→4 鍵，放出葡萄糖-1-磷酸；需要 PLP（B6）；磷酸化（b → a）而活化，肌肉中 AMP、Ca²⁺ 也能活化它。", "e": "緊急時腎上腺素讓肌肉和肝臟的磷解酶都打開。", "m": "磷酸化＝開（磷解酶）；切不了 α1→6 分支。", "en": "glycogen phosphorylase|肝醣磷解酶;phosphorylase kinase|磷解酶激酶;debranching enzyme|去分支酶;glycogenolysis|肝醣分解"}, "g6pd": {"t": "G6PD 葡萄糖-6-磷酸去氫酶", "d": "五碳醣磷酸路徑的第一個、也是限速的酵素。", "w": "細胞質；紅血球特別依賴它。", "f": "把葡萄糖-6-磷酸氧化，產生 NADPH；NADP⁺／NADPH 比值高時被活化。", "e": "G6PD 缺乏（蠶豆症）：吃蠶豆或某些藥後紅血球溶血。", "m": "NADPH 工廠的大門＝G6PD。", "en": "glucose-6-phosphate dehydrogenase|葡萄糖-6-磷酸去氫酶;pentose phosphate pathway|五碳醣磷酸路徑;favism|蠶豆症"}},IDX={"2,4-dinitrophenol": "7eb37534a7", "acth": "5b98065a92", "adp": "6f09695604", "amp": "3b7cc3743d", "amp-activated protein kinase": "b562d171b4", "ampk": "b47c6a5697", "atp": "0fbae538fe", "atp synthase": "64ae92d176", "bpg": "0a92d91af4", "ca": "346dd877a9", "coq": "0309bf688e", "cori": "2225199a39", "cori cycle": "41ed5f409a", "creatine phosphate": "02bce3bc22", "dhap": "2e42c489d1", "dnp": "f1f70fb4d1", "dihydrolipoamide transacetylase": "4089ac2a4e", "f-2,6-bp": "ed840cc77a", "fos": "4e49389ff5", "fe": "d684f8322b", "g-1-p": "1176969c30", "gag": "26932655d3", "gos": "1d17b0980d", "gtp": "65dceb0acd", "iii": "d1332318b2", "iub": "bb4f884a60", "iv": "bd4c425610", "krebs cycle": "924cc4e686", "nad": "7e898d89c7", "nadh": "9684ca2ab1", "nadp": "22691d8c6d", "nadph": "a3df9b09ef", "oaa": "31b888a401", "pdh": "533d08b175", "pdk": "888a3ee6e8", "pepck": "c029c4043b", "pfk-1": "942d8469da", "plp": "1fe124993c", "pi": "127125672f", "pyruvate": "583a08160f", "ribose": "2e8cefcaa8", "tca": "71903641c4", "udp": "597e7b4dcd", "udp-glucose": "32426c9496", "utp": "99a759f51f", "acetyl coa": "19f164fcf7", "acetyl coa carboxylase": "ace62fd283", "acetyl-coa": "19f164fcf7", "adenylate cyclase": "2f7e7352e8", "adenylyl cyclase": "10d9ea3732", "adiponectin": "e85421411a", "agar": "03053c8c3f", "alanine": "7d0832b9f5", "aldose reductase": "77ea641f6c", "allosteric": "5a471590ff", "amylase": "cb2090545c", "amylo": "8f958ed52d", "amylopectin": "67c27b7052", "amylose": "cbafd2f2ac", "anaerobic glycolysis": "990ce29ae2", "anaplerotic reaction": "1b1edb1990", "ascorbic acid": "487822f066", "bisphosphoglycerate": "19a75d34a7", "branching enzyme": "a451f68fdd", "camp": "b619bc7fb7", "camp-dependent protein kinase": "0ce1f93343", "cellulose": "4751b0f6b5", "chemiosmosis": "bab994a628", "chitin": "255f0d2fa3", "chondroitin": "0ea5c309d3", "chrome": "554838a845", "citrate": "54cbeeace9", "citrate synthase": "e5efa18ada", "citric acid cycle": "402a8e72bc", "coenzyme a": "6c8f776e0e", "coenzyme q": "7748cd9ed4", "complex i": "ba0df83d3d", "complex ii": "01f3a014b6", "complex iii": "5be5d1c973", "complex iv": "e94ace131f", "coupling": "94b791f85a", "coupling oxidative phosphorylation": "cc5b91b423", "creatine": "1e10945119", "cyclic amp": "b619bc7fb7", "cyto": "369d1922e5", "cytochrome": "c3768d4aee", "cytochrome c": "3f4cc133f1", "cytochrome oxidase": "a46aff59c9", "debranching enzyme": "b11ea6eca5", "dextrin": "cd9625ee7b", "dihydroxyacetone phosphate": "954346d2b3", "dinitrophenol": "33f142928e", "endoplasmic reticulum": "1b516e726d", "epimerase": "d3eb20c984", "epinephrine": "b1d1af61ca", "erythrocyte": "d0e086ef96", "ethanol": "2d8f6676ab", "facilitated diffusion": "8738334d7d", "fatty acid β-oxidation": "ac3da6d28c", "favism": "715a354d6e", "free glucose": "49b71afca9", "fructooligosaccharides": "49c28c36f4", "fructose": "e085fe798a", "fructose-1,6-bisphosphatase": "a79814929b", "fructose-1,6bisphosphatase": "8271ebd79e", "fructose-2,6-bisphosphate": "d99ddd66b9", "fructose-2,6bisphosphatase": "f2e6770f36", "fructose-6-phosphate": "f963819c8a", "fumarase": "75c974654b", "fumarate": "9461f0e24b", "galactooligosaccharides": "0338065c8c", "glucagon": "b2e06d877b", "glucan transferase": "a02a9b0fe4", "glucokinase": "e8708fceb6", "gluconeogenesis": "340c4f5e1f", "glucose 6-phosphate dehydrogenase": "0634620ea9", "glucose transporter 4": "c5f27c3d1b", "glucose-1-phosphate": "12429731cc", "glucose-6-phosphatase": "3d8e0c2554", "glucose-6-phosphate": "570276aca7", "glucose-6-phosphate dehydrogenase": "0634620ea9", "glucose-6-phosphate kinase": "79ad5f43ec", "glucose-alanine cycle": "c728bea292", "glutathione peroxidase": "cbca1c87f7", "glutathione reductase": "7198cf8bf7", "glyceraldehyde-3-phosphate dehydrogenase": "e971999797", "glycerol": "f0445f81f5", "glycogen": "aac91c200a", "glycogen phosphorylase": "97818b6005", "glycogen synthase": "8c1f331c0a", "glycogenesis": "a370797856", "glycogenin": "8b73874a8c", "glycogenolysis": "6aa9885856", "glycolipids": "a48c841a30", "glycolysis": "c635660cc3", "glycoprotein": "156ac6c6c4", "glycosaminoglycan": "4805ba7c0f", "glycosaminoglycans": "224db1c6b1", "glycosidic linkage": "339f0e6936", "heme": "3403515154", "hemicellulose": "97d4ee0ef3", "hemoglobin": "7047cbcce0", "heparin": "4084c7bea9", "hexokinase": "166aa29a5f", "hexose monophosphate shunt": "8fd8507542", "hyaluronic acid": "4b1ed872cc", "insulin": "9db488ea44", "inulin": "de580689c5", "isocitrate": "6451e7eacf", "isocitrate dehydrogenase": "65b97bd80c", "keratan sulfate": "e44551854c", "lactate": "58873d69cd", "lactate dehydrogenase": "0284e17da8", "lactic acidosis": "8704ee769a", "lactose": "bd86653950", "leptin": "eb7afe3ccb", "lignin": "a9669cec90", "lipogenesis": "4c48bfa920", "lipoic acid": "08d2b85752", "longer-chain water-soluble fiber": "66a5cae651", "malate": "ecee44f064", "malate dehydrogenase": "b2cf128a0a", "malic enzyme": "8135dc557c", "maltose": "cbdad929c3", "neuropeptide y": "6c371daa79", "oxaloacetate": "765dc7900b", "oxidase": "7b8028e869", "oxidation": "413f3a95ae", "oxidative phosphorylation": "07244d4d7b", "pectin": "7cd9260079", "pentose phosphate pathway": "343de3c303", "pentose phosphate shunt": "6cd5a8d20c", "phosphatase": "2d0303975d", "phosphoenolpyruvate": "8c3d5121be", "phosphoenolpyruvate carboxykinase": "f2af73e728", "phosphofructokinase-1": "7813434284", "phosphofructose kinase": "5bd552c1ab", "phosphoglucomutase": "e3db9ecba9", "phosphoglycerate": "127c80dcd7", "phosphopentose epimerase": "f9a8817649", "phosphopentose isomerase": "235d56df4e", "phosphorolysis": "116a78d08b", "phosphorylase a": "a8fac7e85c", "phosphorylase b": "cf0bb6e1d4", "phosphorylase b kinase": "db8c302a04", "phosphorylase kinase": "caec082a0c", "polyol pathway": "21683a2538", "protein kinase a": "959d76c7a2", "proteoglycans": "3a8434aeee", "proton gradient": "f7d4171454", "proton pump": "f74bb0b3be", "pyruvate carboxylase": "5ca02d4f59", "pyruvate dehydrogenase": "ea9f1f12a3", "pyruvate dehydrogenase complex": "4cd75c6065", "pyruvate dehydrogenase kinase": "1aeae37980", "pyruvate dehydrogenase kinase, pdk": "af7f8d18fc", "pyruvate dehydrogenase phosphatase": "8358091b71", "pyruvate kinase": "4de975cd85", "pyruvic acid": "af94f0d848", "rate-limiting enzyme": "466f6309e5", "reductase": "7500d1d3e8", "reduction": "9477e24c78", "ribulose": "8b6c35ada6", "ribulose-5-phosphate": "a515cb0281", "serine residue": "1b58ff38bd", "sorbitol": "3d54ac0b50", "sorbitol dehydrogenase": "768bfa6cd2", "statin": "1ca021554f", "substrate level phosphorylation": "a17b35e971", "substrate- level phosphorylation": "a17b35e971", "subunit": "1b3e2876dd", "succinate": "50ef4409df", "succinate-coenzyme q reductase": "94276246ff", "succinyl coa": "0f8fdd65e9", "succinyl-coa": "0f8fdd65e9", "succinyl-coa synthetase": "98060436b4", "sucrose": "cb925101f5", "thermogenesis": "d062506f9b", "tocopherol quinone": "d375516bc2", "transaldolase": "64f6acff42", "transferase": "79c0ea2232", "transglycosylase": "c91233ad9b", "transketolase": "9b03791a33", "ubiquinol": "cce36509ba", "ubiquinone": "fddb37db50", "uncoupler": "c888439d8e", "uncoupling protein 1": "b158006c7a", "uptake": "b2ab0aa875", "von gierke": "187d972f25", "von gierke disease": "9b98373a3e", "xylulose-5-phosphate": "435873d24a", "α-ketoglutarate": "9cf3624fa7", "α-ketoglutarate dehydrogenase": "deff213c6c", "α-ketoglutarate dehydrogenase complex": "3f45b956b2", "β-hydroxybutyryl-coa": "45fda38fb5", "β-oxidation": "2a416c575f"},SECN={"2.1": "醣類的結構、消化與吸收", "2.2": "糖解作用", "2.3": "丙酮酸去氫酶與檸檬酸循環", "2.4": "電子傳遞鏈與氧化磷酸化", "2.5": "糖質新生", "2.6": "肝醣的合成與分解", "2.7": "五碳醣磷酸路徑", "2.8": "血糖調控與整合代謝"};
+/* 生化導讀共用：名詞小卡、英文發音、每節國考題（作答＋紀錄）、本章測驗 */
+var L='ABCD',M={};D.forEach(function(d){M[d.id]=d});
+var KEY='bio-'+CH_NO,S={},W={},H=[];
+try{S=JSON.parse(localStorage.getItem(KEY)||'{}');W=JSON.parse(localStorage.getItem(KEY+'-last')||'{}');H=JSON.parse(localStorage.getItem(KEY+'-tests')||'[]')}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S));localStorage.setItem(KEY+'-last',JSON.stringify(W));localStorage.setItem(KEY+'-tests',JSON.stringify(H))}catch(e){}}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+
+/* ---------- 英文發音（預錄音檔，第一次用時才下載） ---------- */
+var RUN=/[A-Za-zα-ωΔ][A-Za-z0-9α-ωΔ'’\-,:\/\.₀-₉⁰-⁹⁺⁻]*(?:\s[A-Za-z0-9α-ωΔ][A-Za-z0-9α-ωΔ'’\-,:\/\.₀-₉⁰-⁹⁺⁻]*)*/g;
+function trimRun(w){return w.replace(/^[\s,.:\/\-]+|[\s,.:\/\-]+$/g,'')}
+function enw(s){s=String(s);var out='',last=0;s.replace(RUN,function(m,i){var w=trimRun(m),j=i+m.indexOf(w),k=IDX[w.toLowerCase()];
+  if(!k||!w)return m;out+=esc(s.slice(last,j+w.length))+'<button class="sp" data-k="'+k+'" aria-label="發音">🔊<\/button>';last=j+w.length;return m});return out+esc(s.slice(last))}
+var audState=0,audWait=[],curA=null;
+function loadAud(cb){if(window.BIO_AUD&&BIO_AUD[CH_NO])return cb&&cb();if(cb)audWait.push(cb);if(audState)return;audState=1;var sc=document.createElement('script');sc.src='bio_aud_'+CH_NO+'.js';
+  sc.onload=function(){var w=audWait;audWait=[];w.forEach(function(f){f()})};sc.onerror=function(){audState=0;var w=audWait;audWait=[];w.forEach(function(f){f(true)})};document.head.appendChild(sc)}
+function playKey(k,btn,done){loadAud(function(){var A=window.BIO_AUD&&BIO_AUD[CH_NO],b=A&&A[k];
+  if(!b){if(done)done();return}try{if(curA)curA.pause()}catch(e){}var a=new Audio('data:audio/mpeg;base64,'+b);curA=a;if(btn)btn.classList.add('play');
+  var fin=function(){if(btn)btn.classList.remove('play');if(done){var d=done;done=null;d()}};a.onended=a.onerror=fin;var p=a.play();if(p&&p.catch)p.catch(fin)})}
+/* 內文的 <i class="en-term"> 和 名詞小卡英文：加上 🔊 */
+function addSay(root){(root||document).querySelectorAll('i.en-term').forEach(function(el){if(el.dataset.done)return;el.dataset.done=1;el.innerHTML=enw(el.textContent)})}
+
+/* ---------- 名詞小卡 ---------- */
+var sheet=document.createElement('div');sheet.id='glsheet';sheet.innerHTML='<div class="glbox"><button class="glx" aria-label="關閉">✕<\/button><div class="glin"><\/div><\/div>';document.body.appendChild(sheet);
+var GLAB=[['d','白話','n1'],['w','在哪裡','n2'],['f','做什麼','n3'],['e','例子','n4'],['n','名稱由來','n5'],['m','記法','n7']];
+function openGl(id){var g=GL[id];if(!g)return;var h='<div class="glt">'+esc(g.t)+'<\/div>';
+  GLAB.forEach(function(x){if(g[x[0]])h+='<div class="glrow"><span class="gllab '+x[2]+'">'+x[1]+'<\/span><div>'+enw(g[x[0]])+'<\/div><\/div>'});
+  if(g.en){h+='<div class="glrow"><span class="gllab n8">國考英文<\/span><div class="saybar">'+g.en.split(';').map(function(p){var a=p.split('|'),k=IDX[a[0].toLowerCase()];
+    return '<button class="say"'+(k?' data-k="'+k+'"':'')+'>'+esc(a[0])+(k?' 🔊':'')+' <small class="sayzh">'+esc(a[1]||'')+'<\/small><\/button>'}).join('')+'<\/div><\/div>'}
+  sheet.querySelector('.glin').innerHTML=h;sheet.classList.add('show');sheet.dataset.id=id}
+function closeGl(){sheet.classList.remove('show')}
+
+/* ---------- 每節國考題 ---------- */
+function expHtml(d,p){var ok=d.a.indexOf(p)>=0;
+  return '<div class="exp"><div class="v '+(ok?'ok':'no')+'">'+(ok?'答對了':'答錯了，正確答案是 '+d.a.split('').join('、'))+'<\/div><p>'+enw(d.e)+'<\/p><ul>'+d.x.map(function(s){return '<li>'+enw(s)+'<\/li>'}).join('')+'<\/ul>'
+   +(d.g&&d.g.length?'<div class="glz"><b>英文中譯<\/b>：'+d.g.map(function(g){return enw(g[0])+' ＝ '+esc(g[1])}).join('；')+'<\/div>':'')
+   +(d.w?'<div class="warn">註：'+enw(d.w)+'<\/div>':'')+'<\/div>'}
+function qHtml(d,p){var h='<div class="lb">'+esc(d.l)+'<\/div><div class="tp">考點：'+esc(d.t)+'<\/div><div class="st">'+enw(d.q)+'<\/div>'+(d.fig?'<div class="fig">附圖說明（原卷是圖，改寫成文字）：'+enw(d.fig)+'<\/div>':'');
+  d.o.forEach(function(o,i){var c='';if(p!==undefined){if(d.a.indexOf(L[i])>=0)c=' ok';else if(L[i]===p)c=' no'}h+='<div class="o'+c+'" role="button" tabindex="0" data-i="'+i+'"><b>'+L[i]+'<\/b>'+enw(o)+'<\/div>'});
+  if(p!==undefined)h+=expHtml(d,p);return h}
+function draw(el){var d=M[el.dataset.id],p=S[d.id];el.innerHTML=qHtml(d,p);el.classList.toggle('done',p!==undefined);el.classList.toggle('wrong',W[d.id]===false)}
+function secCount(){document.querySelectorAll('.qs').forEach(function(box){var qs=box.querySelectorAll('.q'),n=0,c=0;qs.forEach(function(q){var p=S[q.dataset.id];if(p!==undefined){n++;if(M[q.dataset.id].a.indexOf(p)>=0)c++}});
+  var t=box.parentElement.querySelector('.qhead .cnt');if(t)t.textContent=n?'已做 '+n+'／'+qs.length+'，答對 '+c:'共 '+qs.length+' 題'})}
+function answer(el,i){var id=el.dataset.id;if(S[id]!==undefined)return;var d=M[id];S[id]=L[i];W[id]=d.a.indexOf(L[i])>=0;save();draw(el);secCount();if(window.bioLis)bioLis.answered(el)}
+document.querySelectorAll('main .q').forEach(draw);secCount();addSay();
+
+document.addEventListener('click',function(e){
+  var sp=e.target.closest('.sp,.say[data-k]');if(sp){e.preventDefault();e.stopPropagation();playKey(sp.dataset.k,sp);return}
+  var g=e.target.closest('[data-gl]');if(g&&!e.target.closest('#tm')){e.preventDefault();openGl(g.dataset.gl);return}
+  if(e.target.closest('.glx')||e.target===sheet){closeGl();return}
+  var o=e.target.closest('main .q .o');if(o){answer(o.closest('.q'),+o.dataset.i);return}
+  var r=e.target.closest('.redo');if(r){r.closest('.quiz').querySelectorAll('.q').forEach(function(el){delete S[el.dataset.id];draw(el)});save();secCount();return}
+  var tb=e.target.closest('[data-test]');if(tb){Test.open(tb.dataset.test);return}
+},true);
+
+/* ---------- 📝 本章測驗 ---------- */
+var Test=(function(){var box=document.createElement('div');box.id='tm';box.innerHTML='<div class="in"><\/div>';document.body.appendChild(box);var inn=box.firstChild,cfg={r:'all',n:10},list=[],k=0,ans={};
+  function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+  function pool(){var r=cfg.r;return D.filter(function(d){if(r==='all')return true;if(r==='wrong')return W[d.id]===false;if(r==='todo')return S[d.id]===undefined;return d.s===r})}
+  function rname(r){if(r==='all')return '本章全部';if(r==='wrong')return '答錯過的';if(r==='todo')return '還沒做過的';return r+' '+(SECN[r]||'')}
+  function top(t){return '<div class="top"><b>'+t+'<\/b><button data-x="close">✕ 關閉<\/button><\/div>'}
+  function setup(){var h=top('📝 '+CH_TITLE+' 測驗')+'<p class="lead2">一題一題作答，答錯會馬上看到說明；做完會記錄分數。<\/p><h4>範圍<\/h4><div class="pick" data-g="r">';
+    [['all','本章全部'],['wrong','只考答錯過的'],['todo','還沒做過的']].forEach(function(x){h+='<button data-v="'+x[0]+'"'+(cfg.r===x[0]?' class="on"':'')+'>'+x[1]+'<\/button>'});
+    h+='<\/div><div class="pick" data-g="r">';Object.keys(SECN).forEach(function(s){h+='<button data-v="'+s+'"'+(cfg.r===s?' class="on"':'')+'>'+s+' '+SECN[s]+'<\/button>'});
+    h+='<\/div><h4>題數<\/h4><div class="pick" data-g="n">';[10,20,0].forEach(function(n){h+='<button data-v="'+n+'"'+(cfg.n===n?' class="on"':'')+'>'+(n?n+' 題':'全部')+'<\/button>'});
+    var P=pool().length;h+='<\/div><p class="lead2">這個範圍有 <b>'+P+'<\/b> 題，順序會打亂。<\/p><button class="go" data-x="start"'+(P?'':' disabled')+'>開始測驗<\/button>';
+    if(H.length){h+='<h4>成績紀錄<\/h4><table class="hist">';H.slice(-20).reverse().forEach(function(x){h+='<tr><td>'+x.d+'<\/td><td>'+esc(x.r)+'<\/td><td><b>'+x.c+'／'+x.n+'<\/b>（'+Math.round(x.c/x.n*100)+' 分）<\/td><\/tr>'});h+='<\/table><p><button class="redo2" data-x="clrh">清除成績紀錄<\/button><\/p>'}
+    inn.innerHTML=h}
+  function show(){var d=list[k],p=ans[d.id];var h=top('第 '+(k+1)+'／'+list.length+' 題')+'<div class="tprog"><i style="width:'+(k/list.length*100)+'%"><\/i><\/div><div class="q" data-id="'+d.id+'">'+qHtml(d,p)+'<\/div>';
+    if(p!==undefined)h+='<button class="go" data-x="next">'+(k+1<list.length?'下一題 →':'看成績')+'<\/button>';inn.innerHTML=h;box.scrollTop=0}
+  function finish(){var c=0,wr=[];list.forEach(function(d){if(d.a.indexOf(ans[d.id])>=0)c++;else wr.push(d)});var t=new Date(),ds=(t.getMonth()+1)+'/'+t.getDate()+' '+('0'+t.getHours()).slice(-2)+':'+('0'+t.getMinutes()).slice(-2);
+    H.push({d:ds,r:rname(cfg.r),n:list.length,c:c});if(H.length>100)H=H.slice(-100);save();
+    var h=top('測驗結果')+'<div class="score">'+c+'／'+list.length+'<\/div><p style="text-align:center">'+Math.round(c/list.length*100)+' 分　'+esc(rname(cfg.r))+'<\/p>';
+    if(wr.length)h+='<h4>答錯的題目（點一下看說明）<\/h4><ol class="wl">'+wr.map(function(d){return '<li><a href="#" data-w="'+d.id+'">'+esc(d.l)+'：'+esc(d.t)+'<\/a><\/li>'}).join('')+'<\/ol><button class="go" data-x="retry">只重考這 '+wr.length+' 題<\/button>';
+    else h+='<p style="text-align:center">全部答對！<\/p>';h+='<button class="go gray" data-x="setup">回到測驗設定<\/button>';inn.innerHTML=h;box.scrollTop=0;list._wr=wr}
+  box.addEventListener('click',function(e){var b=e.target.closest('button,a,.o');if(!b||b.classList.contains('sp'))return;
+    var g=b.parentElement&&b.parentElement.dataset.g;if(g){cfg[g]=g==='n'?+b.dataset.v:b.dataset.v;setup();return}
+    var x=b.dataset.x;
+    if(x==='close'){box.classList.remove('show');document.body.style.overflow='';document.querySelectorAll('main .q').forEach(draw);secCount();return}
+    if(x==='start'){list=shuffle(pool().slice());if(cfg.n)list=list.slice(0,cfg.n);k=0;ans={};show();return}
+    if(x==='next'){k++;if(k<list.length)show();else finish();return}
+    if(x==='retry'){list=shuffle(list._wr.slice());k=0;ans={};show();return}
+    if(x==='setup'){setup();return}
+    if(x==='clrh'){if(confirm('清除這一章的測驗成績紀錄？')){H=[];save();setup()}return}
+    if(b.dataset.w){e.preventDefault();var d=M[b.dataset.w],div=b.parentElement.querySelector('.q');if(div){div.remove();return}div=document.createElement('div');div.className='q';div.innerHTML=qHtml(d,ans[d.id]);b.parentElement.appendChild(div);return}
+    if(b.classList.contains('o')){var d2=list[k];if(ans[d2.id]!==undefined)return;var p=L[+b.dataset.i];ans[d2.id]=p;W[d2.id]=d2.a.indexOf(p)>=0;if(S[d2.id]===undefined)S[d2.id]=p;save();show()}});
+  return {open:function(r){cfg.r=r||'all';box.classList.add('show');document.body.style.overflow='hidden';setup()}}})();
+
+/* 🎧 聽讀：參考《人體生理學導讀》的聽讀模式。整頁連續念；按 🎤 可以打斷說指令；國考題照原文念（英文用英文發音）。 */
+(function(){
+  var ss=window.speechSynthesis,SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+  var segs=[],cur=-1,state='off',rate=1,voice=null,voiceName='',cont=true,qmode='auto',micOn=true,rec=null,recTries=0,queue=[],afterSpeak=null,gapT=null,asked=false,wake=null,bar=null,waitQ=null;
+  try{rate=+localStorage.getItem('bioLisRate')||1;cont=localStorage.getItem('bioLisCont')!=='0';qmode=localStorage.getItem('bioLisQ')||'auto';voiceName=localStorage.getItem('bioLisVoice')||'';micOn=localStorage.getItem('bioLisMic')!=='0'}catch(_){}
+  function st(k,v){try{localStorage.setItem(k,v)}catch(_){}}
+
+  /* ---------- 文字轉成念的句子 ---------- */
+  var MAP=[[/NADH\s*[＋+]\s*H\+/g,'NADH 加氫離子'],[/NADP\+/g,'NADP'],[/NAD\+/g,'NAD'],[/Na\+/g,'鈉離子'],[/K\+/g,'鉀離子'],[/H\+/g,'氫離子'],[/NAD⁺/g,'NAD'],[/NADP⁺/g,'NADP'],[/Na⁺\/K⁺/g,'鈉鉀'],[/Na⁺/g,'鈉離子'],[/K⁺/g,'鉀離子'],[/Ca²⁺/g,'鈣離子'],[/Mg²⁺/g,'鎂離子'],[/Fe²⁺/g,'亞鐵離子'],[/Zn²⁺/g,'鋅離子'],[/Mn²⁺/g,'錳離子'],[/Cu²⁺/g,'銅離子'],[/Fe³⁺/g,'三價鐵離子'],[/Cl⁻/g,'氯離子'],[/H⁺/g,'氫離子'],[/HCO₃⁻/g,'碳酸氫根'],
+    [/CO₂/g,'二氧化碳'],[/H₂O₂/g,'過氧化氫'],[/H₂O/g,'水'],[/PO₂/g,'氧分壓'],[/O₂/g,'氧氣'],[/NH₃/g,'氨'],[/COO⁻/g,'羧酸根'],[/–COOH|-COOH/g,'羧基'],[/–OH|-OH/g,'羥基'],[/–SH|-SH/g,'硫醇基'],
+    [/M⁻¹s⁻¹/g,'每莫耳每秒'],[/s⁻¹|sec⁻¹/g,'每秒'],[/mol\/L/g,'莫耳每公升'],[/kJ\/mol/g,'千焦耳每莫耳'],[/mmHg/g,'毫米汞柱'],[/\bmL\b/g,'毫升'],[/°C/g,'度'],
+    [/⇌/g,'可逆變成'],[/→/g,'，變成'],[/←/g,'，來自'],[/↑/g,'增加'],[/↓/g,'減少'],[/≈|≒/g,'約'],[/＞|>/g,'大於'],[/＜|<\/g,'小於'],[/(\d)\s*[–\-～~]\s*(\d)/g,'$1到$2'],[/×/g,'乘以'],[/÷/g,'除以'],[/＋/g,'加'],[/＝|=/g,'等於'],[/／/g,'或'],[/\bvs\.?\b/gi,'相對於'],
+    [/α/g,'阿法'],[/β/g,'貝塔'],[/γ/g,'伽瑪'],[/δ/g,'德爾塔'],[/ω/g,'歐米伽'],[/Δ/g,'德爾塔'],[/′/g,'撇'],
+    [/[₀-₉]/g,function(c){return '0123456789'['₀₁₂₃₄₅₆₇₈₉'.indexOf(c)]}],[/[⁰¹²³⁴⁵⁶⁷⁸⁹]/g,function(c){return '0123456789'['⁰¹²³⁴⁵⁶⁷⁸⁹'.indexOf(c)]}],[/[⁺⁻]/g,''],
+    [/[✓]/g,'對，'],[/[✕]/g,'錯，'],[/💡|📌|⚠|🔊|•|·/g,''],[/[|｜]/g,'，']];
+  // 講義（非考題）：括號裡全是英文就略過，其他括號改成逗號
+  function sayNote(t){for(var g=0;g<3;g++)t=t.replace(/[（(]([^（）()]*)[）)]/g,function(m,x){x=x.trim();if(!/[一-鿿]/.test(x))return '';return '，'+x+'，'});
+    return fix(t)}
+  // 考題：照原文念，括號改成停頓
+  function sayExam(t){t=t.replace(/[（(]/g,'，').replace(/[）)]/g,'，');return fix(t)}
+  function fix(t){MAP.forEach(function(p){t=t.replace(p[0],p[1])});
+    t=t.replace(/[，、]\s*。/g,'。').replace(/([？！。；])\s*[。，]/g,'$1');return t.replace(/，\s*([。；：！？、」])/g,'$1').replace(/(，\s*){2,}/g,'，').replace(/^[，、\s]+/,'').replace(/\s+/g,' ').trim()}
+  function tidy(t){return t.replace(/[，、]\s*。/g,'。').replace(/([？！。；])\s*[。，]+/g,'$1').replace(/。{2,}/g,'。')}
+  function plain(el){var c=el.cloneNode(true);c.querySelectorAll('.sp,.en-term,.en,button,svg').forEach(function(x){x.remove()});c.querySelectorAll('br').forEach(function(x){x.replaceWith(plain.br||' ')});return c.textContent}
+
+  /* ---------- 把整頁切成一段一段（參考人體生理學導讀） ---------- */
+  var NUM='一二三四五六七八九十';
+  var SEL='h2,.lead>div,.lead,.oneline,.think,h3,p,li,.eg,.nut,.warn,tr,figcaption,.path .step,.path .arr,.q';
+  function rowText(tr){var cs=tr.cells;if(!cs.length||[].every.call(cs,function(c){return c.tagName==='TH'}))return '';var tb=tr.closest('table'),hd=tb.rows[0],lab=[].map.call(hd.cells,function(c){return sayNote(plain(c).replace(/[（(][^）)]*[）)]/g,''))});
+    var first=tr===tb.rows[1];return (first?'我們用表格整理一下。':'')+[].map.call(cs,function(c,i){var v=sayNote(plain(c)).replace(/[。，\s]+$/,'');if(!v||v==='—')return '';return i===0?v+'，':(lab[i]&&cs.length>2?lab[i]+'是':'')+v+'。'}).join('').replace(/。，/g,'，').replace(/。{2,}/g,'。')}
+  function collect(){var out=[],main=document.querySelector('main'),h3n=0,pn=0;
+    var all=[].slice.call(main.querySelectorAll(SEL)).filter(function(el){return !el.closest('nav.toc,.qhead,.sum ~ ul,#tm')&&!(el.closest('.q')&&!el.classList.contains('q'))&&!(el.tagName==='P'&&el.closest('li,td,.eg,.nut,.warn,.lead,.sum'))&&!(el.tagName==='LI'&&el.closest('.q'))});
+    all=all.filter(function(el){return !(el.matches('.lead')&&el.querySelector('div'))});var set=new Set(all);
+    all=all.filter(function(el){var inner=el.querySelectorAll(SEL);for(var i=0;i<inner.length;i++)if(set.has(inner[i])&&inner[i]!==el&&!el.classList.contains('q'))return false;return true});
+    all.forEach(function(el,idx){var t='',kind='n',tag=el.tagName;
+      if(tag==='H2'){var no=el.querySelector('.no');var c=el.cloneNode(true);var n0=c.querySelector('.no');if(n0)n0.remove();var ti=sayNote(plain(c));
+        if(/本章地圖/.test(ti))t='我們先看這一章的地圖。';else if(/重點整理/.test(ti))t='最後，我們把這一章的重點整理一下。';else t=no?'好，我們進入第 '+no.textContent.trim()+' 節，'+ti+'。':'我們來看，'+ti+'。'}
+      else if(el.matches('.lead>div')){var c2=el.cloneNode(true);c2.querySelectorAll('.lt').forEach(function(x){var q=x.textContent.trim();x.textContent=/^這節要說明什麼/.test(q)?'這一節要講什麼呢？':/^為什麼/.test(q)?q.replace(/？?$/,'？'):q+'，'});t=sayNote(c2.textContent)}
+      else if(el.matches('.lead'))t=sayNote(plain(el).replace(/^破題\s*/,''));
+      else if(el.matches('.oneline'))t='簡單講一句話，'+sayNote(plain(el));
+      else if(el.matches('.think'))t='先想一個問題喔，'+sayNote(plain(el));
+      else if(tag==='H3'){var ti3=sayNote(plain(el));t=['接下來看「'+ti3+'」。','再來講「'+ti3+'」。','下一個重點，「'+ti3+'」。','我們來看「'+ti3+'」。'][h3n++%4]}
+      else if(el.matches('p.core'))t='先講重點，'+sayNote(plain(el));
+      else if(tag==='P'){t=sayNote(plain(el));if(/^V₀|^1\/V₀|^E ＋/.test(plain(el).trim()))t='公式是，'+t}
+      else if(tag==='LI'){var list=el.parentElement,items=[].filter.call(list.children,function(x){return x.tagName==='LI'}),k=items.indexOf(el),n=items.length;
+        t=(n<2?'':k===0?(n>=3?'分幾點來說。首先，':''):k===n-1?'最後，':['再來，','另外，','還有，'][k%3])+sayNote(plain(el))}
+      else if(el.matches('.eg,.nut,.warn')){var bt=el.querySelector('b.t'),lb=bt?bt.textContent.trim():'',c3=el.cloneNode(true);var b3=c3.querySelector('b.t');if(b3)b3.remove();
+        t=(/易混淆/.test(lb)?'這裡很容易搞混喔，':/營養連結/.test(lb)?'跟營養學連起來看，':/算算看/.test(lb)?'我們來算算看，':/考試/.test(lb)?'考試怎麼考呢？':lb?lb+(/[？?]$/.test(lb)?'':'，'):'')+sayNote(plain(c3).replace(/^[：:]\s*/,''))}
+      else if(tag==='TR')t=rowText(el);
+      else if(tag==='FIGCAPTION')t='我們看一下圖，'+sayNote(plain(el));
+      else if(el.matches('.path .step')){plain.br='。';t=sayNote(plain(el).replace(/^(\d\.\d)/,'第 $1 節，'));plain.br=''}
+      else if(el.matches('.path .arr'))t='接著，'+sayNote(plain(el).replace(/^[\s↓]+/,''));
+      else if(el.classList.contains('q'))kind='q';
+      if(kind==='q'||t.replace(/[，。\s]/g,'').length>1)out.push({el:el,kind:kind,text:t,sig:el.dataset.id||(tag+'|'+plain(el).replace(/\s/g,'').slice(0,24))})});
+    return out}
+  function qIntro(d){var m=d.l.match(/^(\d+)-(\d)\s*(營養學)?\s*第\s*(\d+)\s*題/);return '我們來做國考題。'+(m?m[1]+' 年第'+NUM[+m[2]-1]+'次'+(m[3]?'營養學':'')+'，第 '+m[4]+' 題。':'')}
+  function qText(d){var t=sayExam(d.q)+'。';if(d.fig)t+='附圖說明，'+sayNote(d.fig)+'。';d.o.forEach(function(o,i){t+='選項 '+'ABCD'[i]+'，'+sayExam(o)+'。'});return tidy(t)}
+  function expText(d,p){var ok=p===undefined?null:d.a.indexOf(p)>=0;var t=(ok===null?'':(ok?'答對了！':'答錯了喔。'))+'正確答案是 '+d.a.split('').join('、')+'。'+sayNote(d.e)+'。';
+    d.x.forEach(function(x){var m=x.match(/^([ABCD])\s*([✓✕])\s*(.*)$/);if(m)t+='選項 '+m[1]+(m[2]==='✓'?'，對，':'，錯，')+sayNote(m[3])+'。'});
+    if(d.w)t+='特別注意，'+sayNote(d.w)+'。';return tidy(t)}
+
+  /* ---------- 說話（中文用中文聲音，英文優先用錄好的發音） ---------- */
+  function zhVoices(){var v=(ss&&ss.getVoices())||[];var tw=v.filter(function(x){return /zh[-_]TW|cmn[-_]Hant|zh[-_]Hant/i.test(x.lang)}),ot=v.filter(function(x){return /^(zh|cmn)/i.test(x.lang)&&tw.indexOf(x)<0});
+    var g=function(x){return /Natural|Neural|Online|Premium|Enhanced/i.test(x.name)?0:/Google/i.test(x.name)?1:2};return tw.sort(function(a,b){return g(a)-g(b)}).concat(ot.sort(function(a,b){return g(a)-g(b)}))}
+  function pickVoice(){var z=zhVoices();voice=(voiceName&&z.filter(function(x){return x.name===voiceName})[0])||z[0]||null}
+  var enV=null;function pickEn(){var v=(ss&&ss.getVoices())||[];enV=v.filter(function(x){return /^en[-_]US/i.test(x.lang)&&/Google|Samantha|Aria|Jenny/i.test(x.name)})[0]||v.filter(function(x){return /^en[-_]US/i.test(x.lang)})[0]||v.filter(function(x){return /^en/i.test(x.lang)})[0]||null}
+  if(ss){pickVoice();if(ss.addEventListener)ss.addEventListener('voiceschanged',pickVoice);else ss.onvoiceschanged=pickVoice}
+  var RUN=/[A-Za-zα-ωΔ][A-Za-z0-9α-ωΔ'’\-,:\/\.₀-₉⁰-⁹⁺⁻]*(?:\s[A-Za-z0-9α-ωΔ][A-Za-z0-9α-ωΔ'’\-,:\/\.₀-₉⁰-⁹⁺⁻]*)*/g;
+  function spell(w){return w.split(/\s+/).map(function(x){var up=(x.match(/[A-Z]/g)||[]).length;return (up>=2||(/\d/.test(x)&&up>=1))&&x.length<=8?x.replace(/-/g,'').split('').join(' '):x}).join(' ')}
+  function pieces(t){var out=[];t.split(/(?<=[。！？；])/).forEach(function(p){p=p.trim();if(!p)return;
+      while(p.length>110){var k=p.lastIndexOf('，',110);if(k<20)k=110;out.push(p.slice(0,k+1));p=p.slice(k+1)}if(p)out.push(p)});
+    var res=[];out.forEach(function(c){var last=0;c.replace(RUN,function(m,i){var w=m.replace(/^[\s,.:\/\-]+|[\s,.:\/\-]+$/g,'');if(w.replace(/[^A-Za-z]/g,'').length<2)return m;var j=i+m.indexOf(w);
+        if(j>last)res.push({t:c.slice(last,j)});res.push({t:w,en:true,k:IDX[w.toLowerCase()]});last=j+w.length;return m});if(last<c.length)res.push({t:c.slice(last)})});
+    return res.filter(function(x){return x.en||/[一-鿿0-9]/.test(x.t)})}
+  function speak(text,done){stopRec();ss.cancel();try{curA&&curA.pause()}catch(_){}queue=pieces(text);afterSpeak=done;next()}
+  function busy(){return state==='speaking'||state==='card'}
+  function next(){if(!busy())return;if(!queue.length){var d=afterSpeak;afterSpeak=null;d&&d();return}
+    var it=queue.shift();
+    if(it.en&&it.k&&window.BIO_AUD&&BIO_AUD[CH_NO]&&BIO_AUD[CH_NO][it.k]){playKey(it.k,null,function(){setTimeout(function(){if(busy())next()},60)});return}
+    var u=new SpeechSynthesisUtterance(it.en?spell(it.t):it.t.replace(/、/g,'，'));
+    if(it.en){if(!enV)pickEn();if(enV){u.voice=enV;u.lang=enV.lang}u.rate=Math.max(.6,rate*.9)}else{if(voice){u.voice=voice;u.lang=voice.lang}else u.lang='zh-TW';u.rate=rate}
+    u.onend=function(){setTimeout(function(){if(busy())next()},80)};
+    u.onerror=function(e){if(e.error!=='interrupted'&&e.error!=='canceled'){ui('語音播放失敗（'+e.error+'），請改用 Chrome 開啟。');setTimeout(function(){if(busy())next()},300)}};
+    window._bioU=u;ss.speak(u)}
+
+  /* ---------- 流程 ---------- */
+  function mark(){document.querySelectorAll('.lisnow').forEach(function(x){x.classList.remove('lisnow')});var s=segs[cur];if(!s)return;
+    var det=s.el.closest('details');if(det)det.open=true;
+    s.el.classList.add('lisnow');var r=s.el.getBoundingClientRect();if(r.top<70||r.bottom>innerHeight-180)s.el.scrollIntoView({block:'center',behavior:'smooth'})}
+  function savePos(){var s=segs[cur];if(s)st('bioLisPos'+CH_NO,s.sig)}
+  function clearGap(){if(gapT){clearTimeout(gapT);gapT=null}}
+  function after(){if(cont){var nx=segs[cur+1];gapT=setTimeout(function(){gapT=null;if(state==='speaking')play(cur+1)},nx&&/^H[23]$/.test(nx.el.tagName)?1000:450)}else{state='wait';ui();listen()}}
+  function play(i){clearGap();asked=false;waitQ=null;if(i<0)i=0;
+    if(i>=segs.length){try{localStorage.removeItem('bioLisPos'+CH_NO)}catch(_){}state='card';ui();speak('這一章念完囉，辛苦了！',function(){stop()});return}
+    cur=i;mark();state='speaking';ui();savePos();var s=segs[cur];
+    if(s.kind!=='q')return speak(s.text,after);
+    var d=M[s.el.dataset.id],p=S[d.id];
+    speak(qIntro(d)+qText(d),function(){
+      if(p!==undefined)return speak('你之前選的是 '+p+'。'+expText(d,p),after);
+      if(qmode==='wait'){state='wait';waitQ=s.el;ui('請點選答案，或按 🎤 說「選 A」。');speak0('想好了就選答案。');listen();return}
+      state='card';ui('想一想答案…');gapT=setTimeout(function(){gapT=null;state='speaking';ui();speak(expText(d),after)},3500)})}
+  function speak0(t){var keep=state;state='card';speak(t,function(){state=keep;ui()})}
+  function answeredBy(el){if(state==='off')return;var s=segs[cur];if(!s||s.el!==el)return;var d=M[el.dataset.id];clearGap();waitQ=null;stopRec();state='speaking';ui();speak(expText(d,S[d.id]),after)}
+  function interrupt(){clearGap();ss.cancel();try{curA&&curA.pause()}catch(_){}queue=[];afterSpeak=null;state='wait';asked=true;ui();if(SR&&micOn)listen();else ui('沒有麥克風可用，按 ▶ 繼續。')}
+  function resume(){if(waitQ)return play(cur);play(asked?cur:cur+1)}
+  function nextSection(){for(var i=cur+1;i<segs.length;i++)if(/^H[23]$/.test(segs[i].el.tagName))return play(i);play(segs.length)}
+  function nextQ(){for(var i=cur+1;i<segs.length;i++)if(segs[i].kind==='q')return play(i)}
+  function setRate(r){rate=Math.round(r*100)/100;st('bioLisRate',rate)}
+  function command(raw){var t=raw.replace(/\s/g,'').toUpperCase();ui('聽到：「'+raw+'」');
+    var m=t.match(/(?:選|答案是?|我選)?([ABCD])$/)||t.match(/^(?:選|答案是?|我選)([ABCD]|[一二三四])/);
+    if(m&&waitQ){var i='ABCD'.indexOf(m[1]);if(i<0)i='一二三四'.indexOf(m[1]);var el=waitQ;waitQ=null;answer(el,i);return}
+    var mm=raw.replace(/\s/g,'').match(/(?:什麼是|甚麼是|小卡|解釋)(.+)/)||raw.replace(/\s/g,'').match(/(.+?)(?:是什麼|是甚麼|的意思)/);
+    if(mm){var id=findCard(mm[1]);if(id)return readCard(id);ui('找不到「'+mm[1]+'」的小卡。');return speak0('找不到這張小卡。')}
+    if(/停止|停|結束|關掉|不聽/.test(t))return stop();
+    if(/從頭|重頭|第一段/.test(t))return play(0);
+    if(/上一段|前一段|上一個|回去/.test(t))return play(cur-1);
+    if(/重複|再一次|再念|重念|沒聽清楚|再說一次/.test(t))return play(cur);
+    if(/下一題|跳到題目|做題/.test(t))return nextQ();
+    if(/下一節|下一個標題|跳過/.test(t))return nextSection();
+    if(/快一點|快點|加快/.test(t)){setRate(Math.min(1.6,rate+.15));return play(cur)}
+    if(/慢一點|慢點|放慢/.test(t)){setRate(Math.max(.6,rate-.15));return play(cur)}
+    if(/公布答案|看答案|答案/.test(t)&&waitQ){var s=segs[cur];waitQ=null;state='speaking';return speak(expText(M[s.el.dataset.id]),after)}
+    if(/繼續|下一段|下一個|好|可以|OK|往下|沒事/.test(t))return resume();
+    ui('沒聽懂「'+raw+'」。可以說：繼續、重複、上一段、下一節、下一題、選 A、什麼是○○、停');speak0('沒聽懂，請再說一次。');setTimeout(listen,1800)}
+
+  function findCard(q){var best=null,bl=0;for(var id in GL){var n=GL[id].t.split(/\s/)[0].replace(/[（(].*$/,'');if(n.length>=2&&(q.indexOf(n)>=0||n.indexOf(q)>=0)&&n.length>bl){bl=n.length;best=id}}return best}
+  function readCard(id){var g=GL[id];if(window.openGl)openGl(id);var t='小卡，'+sayNote(g.t.split(/\s/)[0])+'。'+sayNote(g.d)+'。'+(g.f?'它的作用是，'+sayNote(g.f)+'。':'')+(g.m?'記法，'+sayNote(g.m)+'。':'');
+    clearGap();state='card';ui('正在念小卡');speak(t,function(){try{closeGl()}catch(_){}if(cont&&segs.length){speak('好，我們接著剛剛的地方。',function(){state='speaking';play(cur)})}else{state='wait';ui();listen()}})}
+  /* ---------- 語音指令 ---------- */
+  function stopRec(){if(rec){rec.onend=null;try{rec.abort()}catch(_){}rec=null}}
+  function listen(){if(!SR||!micOn||state!=='wait')return ui();recTries=0;startRec()}
+  function startRec(){stopRec();if(state!=='wait')return;try{rec=new SR();rec.lang='zh-TW';rec.interimResults=false;rec.maxAlternatives=3;rec.continuous=false}catch(_){return}
+    var got=false;rec.onresult=function(e){got=true;var r=e.results[0],alts=[];for(var i=0;i<r.length;i++)alts.push(r[i].transcript);command(alts.filter(function(a){return /繼續|下一|重複|上一|停|選|答案|[ABCDabcd]|快|慢|從頭|什麼|小卡/.test(a)})[0]||alts[0])};
+    rec.onerror=function(e){if(e.error==='not-allowed'||e.error==='service-not-allowed'){micOn=false;ui('麥克風沒有開放，請用下面的按鈕操作。')}};
+    rec.onend=function(){rec=null;if(!got&&state==='wait'&&micOn){var lim=(cont&&asked&&!waitQ)?3:25;if(++recTries<lim)setTimeout(startRec,250);else if(cont&&asked&&!waitQ){ui('沒聽到指令，接著念。');resume()}else ui('等太久了，麥克風先關掉。按 ▶ 繼續。')}else ui()};
+    try{rec.start();ui()}catch(_){}}
+
+  /* ---------- 播放列 ---------- */
+  function ensureBar(){if(bar)return;bar=document.createElement('div');bar.id='lisbar';
+    bar.innerHTML='<div class="lisst"><\/div><div class="lisbtns"><button data-a="prev">⏮<span>上一段<\/span><\/button><button data-a="go" class="lisgo">⏸<span>暫停<\/span><\/button><button data-a="sec">⏭<span>下一節<\/span><\/button><button data-a="mic" class="lismic">🎤<span>發問<\/span><\/button><button data-a="set">⚙<span>設定<\/span><\/button><button data-a="stop">✕<span>結束<\/span><\/button><\/div>'
+      +'<div class="lisset" hidden><button data-a="cont" class="liscont"><\/button><button data-a="qm" class="lisq"><\/button><button data-a="rate" class="lisrate"><\/button><button data-a="voice" class="lisvoice"><\/button><\/div>';
+    document.body.appendChild(bar);document.body.classList.add('listening');
+    bar.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var a=b.dataset.a;
+      if(a==='go'){if(busy()){clearGap();ss.cancel();try{curA&&curA.pause()}catch(_){}queue=[];afterSpeak=null;state='wait';asked=true;stopRec();ui('已暫停。按 ▶ 從這段接著念。')}else resume()}
+      else if(a==='prev')play(cur-1);else if(a==='sec')nextSection();else if(a==='stop')stop();
+      else if(a==='mic'){if(busy()||(state==='wait'&&!rec))interrupt();else{stopRec();ui()}}
+      else if(a==='set'){var p=bar.querySelector('.lisset');p.hidden=!p.hidden;ui()}
+      else if(a==='cont'){cont=!cont;st('bioLisCont',cont?'1':'0');ui()}
+      else if(a==='qm'){qmode=qmode==='auto'?'wait':'auto';st('bioLisQ',qmode);ui()}
+      else if(a==='rate'){setRate(rate>=1.3?0.8:Math.round((rate+0.1)*10)/10);ui()}
+      else if(a==='voice'){var z=zhVoices();if(z.length<2){alert('這支手機只有一個中文聲音。可到手機「設定 → 文字轉語音」安裝其他中文（台灣）聲音。');return}
+        var i=0;z.forEach(function(x,j){if(voice&&x.name===voice.name)i=j});voice=z[(i+1)%z.length];voiceName=voice.name;st('bioLisVoice',voiceName);ui();speak0('你好，這是現在的聲音。')}})}
+  function ui(msg){if(!bar)return;var s=bar.querySelector('.lisst'),pos=segs.length?(cur+1)+'／'+segs.length:'';
+    bar.querySelector('.lisgo').innerHTML=busy()?'⏸<span>暫停<\/span>':'▶<span>繼續<\/span>';
+    var mic=bar.querySelector('.lismic');mic.classList.toggle('on',!!rec);mic.style.display=SR?'':'none';
+    bar.querySelector('.liscont').textContent=cont?'▶▶ 連續念':'⏯ 逐段停';
+    bar.querySelector('.lisq').textContent=qmode==='auto'?'題目：自動公布答案':'題目：等我作答';
+    bar.querySelector('.lisrate').textContent='速度 '+rate.toFixed(1)+'x';
+    bar.querySelector('.lisvoice').textContent='聲音：'+(voice?voice.name.replace(/Google|Microsoft|\(.*?\)|-.*$/g,'').trim().slice(0,10)||voice.name:'預設');
+    s.innerHTML=msg||(state==='speaking'?'🔊 '+pos+'　念讀中… 想說指令按 🎤':state==='card'?'🔊 '+pos:state==='wait'?(waitQ?'✋ 請點選答案，或按 🎤 說「選 A」「公布答案」':rec?'🎤 請說：繼續、重複、上一段、下一節、選 A…':'⏸ '+pos+'　已暫停'):'')}
+  function lockOn(){try{if(navigator.wakeLock&&!wake)navigator.wakeLock.request('screen').then(function(w){wake=w}).catch(function(){})}catch(_){}}
+  function stop(){lockOn=lockOn;try{wake&&wake.release()}catch(_){}wake=null;clearGap();state='off';stopRec();ss&&ss.cancel();try{curA&&curA.pause()}catch(_){}queue=[];waitQ=null;
+    document.querySelectorAll('.lisnow').forEach(function(x){x.classList.remove('lisnow')});if(bar){bar.remove();bar=null}document.body.classList.remove('listening')}
+  function start(){if(!ss||!window.SpeechSynthesisUtterance){alert('這個瀏覽器不支援朗讀。請點右上角「⋯」選「用預設瀏覽器開啟」，改用 Chrome 開啟。');return}
+    if(state!=='off'){stop();return}
+    pickVoice();pickEn();loadAud();segs=collect();
+    var i=-1;segs.some(function(s,j){if(s.el.getBoundingClientRect().top>=60&&s.el.offsetParent){i=j;return true}});if(i<0)i=0;
+    ensureBar();lockOn();var sv=null;try{sv=localStorage.getItem('bioLisPos'+CH_NO)}catch(_){}
+    var j=-1;if(sv)segs.some(function(s,k){if(s.sig===sv){j=k;return true}});
+    if(j>0&&window.scrollY<400){cur=j;state='card';ui('接著上次聽到的地方念。想從頭開始，按 🎤 說「從頭開始」。');speak('接著上次聽到的地方繼續。',function(){play(j)});return}
+    play(i)}
+  document.getElementById('lisBtn').addEventListener('click',start);
+  window.bioLis={start:start,stop:stop,on:function(){return state!=='off'},answered:answeredBy,speakExp:function(d,p){},_segs:function(){return segs},_cmd:command,_text:function(){return collect().map(function(s){return s.kind==='q'?qIntro(M[s.el.dataset.id])+qText(M[s.el.dataset.id])+' ‖ '+expText(M[s.el.dataset.id]):s.text})}};
+})();
+</script>
+</body></html>

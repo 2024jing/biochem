@@ -1,0 +1,980 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>生化導讀｜第 1 章　酵素、維生素輔酶與生物能量</title><style>  :root{
+    --ink:#1f2937; --sub:#4b5563; --line:#e5e7eb; --bg:#fafaf9; --card:#ffffff;
+    --rose:#e11d48; --rose-bg:#fff1f2; --blue:#2563eb; --blue-bg:#eff6ff;
+    --amber:#b45309; --amber-bg:#fffbeb; --purple:#7c3aed; --purple-bg:#f5f3ff;
+    --teal:#0f766e; --teal-bg:#f0fdfa; --green:#15803d; --green-bg:#f0fdf4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+       color:var(--ink);background:var(--bg);line-height:1.85;font-size:17px}
+  header{background:linear-gradient(135deg,#be123c,#7c3aed);color:#fff;padding:28px 18px 22px}
+  header .book{font-size:14px;opacity:.9}
+  header h1{margin:6px 0 4px;font-size:26px;line-height:1.35}
+  header .en{font-size:15px;opacity:.9}
+  main{max-width:820px;margin:0 auto;padding:0 14px 60px}
+  .note{background:var(--amber-bg);border-left:4px solid var(--amber);padding:12px 14px;border-radius:8px;
+        font-size:15px;margin:18px 0;color:#78350f}
+  nav.toc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:18px 0}
+  nav.toc b{display:block;margin-bottom:6px}
+  nav.toc a{display:block;color:var(--blue);text-decoration:none;padding:3px 0}
+  nav.toc a.sub{padding-left:18px;font-size:15px;color:var(--sub)}
+  section.sec{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 16px;margin:26px 0}
+  h2{font-size:22px;margin:0 0 4px;color:#9f1239}
+  h2 .no{display:inline-block;background:#9f1239;color:#fff;border-radius:6px;padding:0 8px;margin-right:6px;font-size:17px}
+  h2 + .en{color:var(--sub);font-size:14px;margin-bottom:10px}
+  h3{font-size:19px;margin:26px 0 6px;color:#1e3a8a;border-bottom:2px solid var(--blue-bg);padding-bottom:3px}
+  h4{font-size:17px;margin:18px 0 4px;color:#374151}
+  .oneline{background:var(--rose-bg);border-radius:10px;padding:10px 14px;margin:10px 0 14px;font-weight:600;color:#881337}
+  .oneline::before{content:"一句話先懂　";color:var(--rose);font-weight:700}
+  .think{background:var(--purple-bg);border-radius:10px;padding:10px 14px;margin:12px 0;color:#4c1d95;font-size:16px}
+  .think::before{content:"讀前先想　";font-weight:700;color:var(--purple)}
+  .eg{background:var(--teal-bg);border-left:4px solid var(--teal);border-radius:8px;padding:10px 14px;margin:12px 0;font-size:16px}
+  .eg b.t{color:var(--teal)}
+  .nut{background:var(--green-bg);border-left:4px solid var(--green);border-radius:8px;padding:10px 14px;margin:12px 0;font-size:16px}
+  .nut b.t{color:var(--green)}
+  .warn{background:#fef2f2;border-left:4px solid #dc2626;border-radius:8px;padding:10px 14px;margin:12px 0;font-size:16px}
+  .warn b.t{color:#b91c1c}
+  .en-term{color:var(--sub);font-size:.88em;font-style:normal}
+  .key{background:linear-gradient(transparent 60%,#fde68a 60%)}
+  table{width:100%;border-collapse:collapse;margin:10px 0;font-size:15px;background:#fff}
+  th,td{border:1px solid var(--line);padding:7px 8px;vertical-align:top;text-align:left}
+  th{background:#f3f4f6}
+  .tblwrap{overflow-x:auto}
+  details.stop{border:1px dashed var(--purple);border-radius:10px;padding:8px 12px;margin:14px 0;background:#fff}
+  details.stop summary{cursor:pointer;color:var(--purple);font-weight:600}
+  details.stop summary::before{content:"停下來想一想："}
+  details.stop div{margin-top:8px;color:#374151}
+  .sum{background:#fef9c3;border-radius:10px;padding:10px 14px 4px;margin:18px 0 4px}
+  .sum b.t{color:#854d0e}
+  .sum ul{margin:6px 0 8px;padding-left:22px}
+  .terms{margin-top:14px}
+  .terms summary{cursor:pointer;font-weight:600;color:var(--blue)}
+  figure{margin:14px 0;text-align:center}
+  figure svg{max-width:100%;height:auto}
+  figcaption{font-size:14px;color:var(--sub);margin-top:4px}
+  ol.steps li, ul.dots li{margin:4px 0}
+  /* quiz */
+  .q{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:14px 0;background:#fff}
+  .q .qt{font-weight:600;margin-bottom:8px}
+  .q button{display:block;width:100%;text-align:left;margin:6px 0;padding:9px 12px;border:1px solid #d1d5db;
+            border-radius:9px;background:#f9fafb;font-size:16px;font-family:inherit;cursor:pointer;color:var(--ink)}
+  .q button.ok{background:#dcfce7;border-color:#16a34a}
+  .q button.ng{background:#fee2e2;border-color:#dc2626}
+  .q .exp{display:none;margin-top:8px;padding:10px 12px;border-radius:9px;background:var(--blue-bg);font-size:15px}
+  .score{font-weight:700;text-align:center;margin:10px 0;color:#9f1239}
+  footer{text-align:center;color:var(--sub);font-size:13px;padding:20px}
+  .top{position:fixed;right:14px;bottom:16px;background:#9f1239;color:#fff;border-radius:50%;width:44px;height:44px;
+       display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:20px;box-shadow:0 2px 6px #0003}
+  /* 精簡／完整模式 */
+  .modebar{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line);padding:8px 12px;
+           display:flex;gap:8px;justify-content:center;align-items:center;box-shadow:0 1px 4px #0001}
+  .modebar span{font-size:14px;color:var(--sub)}
+  .modebar button{border:1px solid #9f1239;background:#fff;color:#9f1239;border-radius:20px;padding:5px 14px;
+                  font-size:15px;font-family:inherit;cursor:pointer}
+  .modebar button.on{background:#9f1239;color:#fff}
+  .briefhint{display:none;background:var(--blue-bg);border-radius:8px;padding:8px 12px;font-size:14px;color:#1e3a8a;margin:14px 0}
+  body.brief .briefhint{display:block}
+  .core{display:none;background:#f8fafc;border-left:4px solid #94a3b8;border-radius:6px;padding:8px 12px;font-size:16px}
+  body.brief .core{display:block}
+  body.brief .sec.open .core{display:none}
+  body.brief .sec.det:not(.open) p:not(.core), body.brief .sec.det:not(.open) ul.dots, body.brief .sec.det:not(.open) ol.steps,
+  body.brief .sec.det:not(.open) .eg, body.brief .sec.det:not(.open) .nut, body.brief .sec.det:not(.open) .think,
+  body.brief .sec.det:not(.open) details.stop{display:none}
+  .secbtn{display:none;margin:4px 0 10px;border:1px dashed var(--blue);background:var(--blue-bg);color:var(--blue);
+          border-radius:8px;padding:6px 12px;font-size:14px;font-family:inherit;cursor:pointer}
+  body.brief .secbtn{display:inline-block}
+  figure.pic{background:#fff;border-radius:10px;cursor:zoom-in}
+  figure.pic svg{width:100%}
+  figure.pic figcaption{text-align:left;font-size:15px;color:#374151;padding:0 4px}
+  figure.zoom{overflow-x:auto;cursor:zoom-out}
+  figure.zoom svg{width:720px;max-width:none}
+  .pichint{font-size:13px;color:var(--sub);text-align:center;margin:-4px 0 8px}
+  @media (max-width:520px){ main{padding:0 6px 60px} section.sec{padding:14px 10px} }
+  [data-gl]{cursor:pointer}
+  .gl{border-bottom:2px dotted #2563eb;cursor:pointer}
+  .gl::after{content:"ⓘ";font-size:.7em;color:#2563eb;margin-left:2px;vertical-align:super;font-weight:normal}
+  #glsheet{position:fixed;inset:0;background:#0006;display:none;z-index:20;align-items:flex-end;justify-content:center}
+  #glsheet.show{display:flex}
+  .glbox{background:#fff;width:100%;max-width:640px;max-height:75vh;overflow-y:auto;border-radius:16px 16px 0 0;padding:18px 16px 24px;position:relative;font-size:16px;line-height:1.75}
+  .glx{position:absolute;right:10px;top:8px;border:none;background:#f3f4f6;border-radius:50%;width:34px;height:34px;font-size:16px;cursor:pointer}
+  .glt{font-weight:700;font-size:18px;color:#9f1239;margin:0 40px 10px 0}
+  .glrow{display:flex;gap:10px;margin:8px 0}
+  .gllab{flex:0 0 auto;font-size:13px;font-weight:700;border-radius:6px;padding:1px 7px;height:fit-content;margin-top:3px}
+  .l1{background:#eff6ff;color:#1d4ed8}.l2{background:#f0fdfa;color:#0f766e}.l3{background:#fffbeb;color:#b45309}
+  .l4{background:#fff1f2;color:#be123c}.l0{background:#fef3c7;color:#92400e}.l6{background:#ecfdf5;color:#047857}.l5{background:#f5f3ff;color:#6d28d9}
+  .lead{background:#fff7ed;border:2px solid #fb923c;border-radius:12px;padding:10px 14px;margin:10px 0 12px;font-size:16px;line-height:1.8}
+  .lead > div + div{margin-top:6px}
+  .lead .lt{display:inline-block;background:#ea580c;color:#fff;border-radius:6px;padding:0 8px;font-size:14px;font-weight:700;margin-right:6px}
+  .lead .lt2{background:#9a3412}
+  .path{margin:10px 0}
+  .path .step{display:flex;gap:10px;align-items:flex-start;background:#fff;border:1px solid #fdba74;border-radius:10px;padding:8px 12px}
+  .path .sn{flex:0 0 auto;background:#9f1239;color:#fff;border-radius:6px;padding:0 8px;font-weight:700;margin-top:3px}
+  .path .sq{font-size:15px;color:#4b5563}
+  .path .arr{color:#c2410c;font-size:14px;padding:4px 0 4px 18px}
+  .chnav{display:flex;justify-content:space-between;gap:8px;margin:24px 0;font-size:15px}
+  .chnav a{color:#9f1239;text-decoration:none;border:1px solid #fecdd3;border-radius:10px;padding:8px 10px;background:#fff}
+/* 章節選單 */
+.modebar .chbtn{background:#9f1239;color:#fff}
+.chfab{position:fixed;right:14px;bottom:70px;background:#fff;color:#9f1239;border:2px solid #9f1239;border-radius:50%;width:44px;height:44px;font-size:20px;box-shadow:0 2px 6px #0003;z-index:6}
+#chsheet{position:fixed;inset:0;background:#0006;display:none;z-index:30;align-items:flex-end;justify-content:center}
+#chsheet.show{display:flex}
+#chsheet .box{background:#fff;width:100%;max-width:640px;max-height:80vh;border-radius:16px 16px 0 0;display:flex;flex-direction:column}
+#chsheet .hd{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-bottom:1px solid #eee}
+#chsheet .x{border:0;background:none;font-size:20px;width:44px;height:44px}
+#chsheet .tabs{display:flex;gap:8px;padding:10px 16px}
+#chsheet .tabs button{flex:1;border:1px solid #9f1239;background:#fff;color:#9f1239;border-radius:20px;padding:8px;font-size:15px}
+#chsheet .tabs button.on{background:#9f1239;color:#fff}
+#chsheet .pane{overflow-y:auto;padding:4px 16px 20px}
+#chsheet .pane a,#chsheet .pane span{display:block;padding:11px 4px;border-bottom:1px solid #f1f1f1;color:#1d4ed8;text-decoration:none;font-size:16px;cursor:pointer}
+#chsheet .pane a.sub{padding-left:20px;font-size:15px;color:#4b5563}
+#chsheet .pane .cur{color:#9f1239;font-weight:bold}
+#chsheet .pane .no{color:#9ca3af}
+.modebar button{white-space:nowrap}
+@media(max-width:480px){.modebar span{display:none}.modebar{gap:6px;padding:8px 8px}.modebar button{padding:5px 10px;font-size:14px}}
+  .bio{background:var(--purple-bg);border:1px solid #c4b5fd;border-radius:10px;padding:10px 14px;margin:14px 0}
+  .bio .bh{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+  .bio .bt{color:var(--purple);font-weight:700;font-size:15px}
+  .lv{display:inline-block;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;font-weight:600;margin:0 2px}
+  .lv.l1{background:#ccfbf1;color:#115e59}.lv.l2{background:#fde68a;color:#78350f}.lv.l3{background:#ddd6fe;color:#4c1d95}
+  .lv.l4{background:#bfdbfe;color:#1e3a8a}.lv.l5{background:#fecdd3;color:#881337}
+  .bio .pg{margin-left:auto;font-size:12px;color:var(--sub)}
+  .bio .b1{margin:6px 0 2px}
+  .bio summary{cursor:pointer;color:var(--purple);font-size:14px;padding:4px 0}
+  .bio .eq{background:#fff;border:1px dashed #a78bfa;border-radius:8px;padding:8px 10px;margin:8px 0;text-align:center;font-size:15px}
+  .bio .eq small{color:var(--sub);font-size:13px}
+  .bt2{width:100%;border-collapse:collapse;font-size:15px;margin:8px 0;background:#fff}
+  .bt2 th{width:30%;text-align:left;vertical-align:top;background:#ede9fe;color:#4c1d95;padding:6px 8px;border:1px solid #ddd6fe;font-weight:600}
+  .bt2 td{padding:6px 8px;border:1px solid #ddd6fe;vertical-align:top}
+  .bex{background:var(--rose-bg);border-radius:8px;padding:6px 10px;font-size:14px;margin-top:6px}
+  .lvkey{font-size:14px}.bnote{font-size:13px;color:var(--sub)}
+  td.nw{white-space:nowrap;font-size:13px}
+  .lv{white-space:nowrap} #biosum td .lv{display:block;width:max-content;margin:2px 0}
+.modebar .srbtn{padding:5px 10px}
+.srfab{bottom:124px}
+.srbar{display:block;width:100%;margin:16px 0 4px;padding:12px 14px;border:2px solid #9f1239;border-radius:12px;background:#fff;color:#9f1239;font-size:16px;text-align:left}
+#srsheet{position:fixed;inset:0;background:#0006;display:none;z-index:30;align-items:flex-end;justify-content:center}
+#srsheet.show{display:flex}
+#srsheet .box{background:#fff;width:100%;max-width:640px;height:85vh;border-radius:16px 16px 0 0;display:flex;flex-direction:column}
+#srsheet .hd{display:flex;gap:6px;align-items:center;padding:10px 12px;border-bottom:1px solid #eee}
+#srsheet input{flex:1;font-size:17px;padding:9px 12px;border:2px solid #9f1239;border-radius:10px;min-width:0}
+#srsheet .x{border:0;background:none;font-size:20px;width:44px;height:44px}
+#srsheet .flt{padding:8px 16px;font-size:14px;background:#fff7ed}
+#srsheet .flt button{border:1px solid #b45309;background:#fff;color:#b45309;border-radius:14px;padding:2px 10px;margin-left:6px}
+#srsheet .res{overflow-y:auto;padding:4px 14px 24px}
+#srsheet .tip{color:var(--sub);font-size:14px}
+#srsheet .grp{display:flex;justify-content:space-between;margin:14px 0 4px;font-weight:700;color:#9f1239;font-size:15px}
+#srsheet .grp span{font-weight:400;color:var(--sub);font-size:13px}
+#srsheet a{display:block;padding:9px 6px;border-bottom:1px solid #f1f1f1;color:var(--ink);text-decoration:none;font-size:15px;line-height:1.6;cursor:pointer}
+#srsheet a small{display:block;color:#2563eb;font-size:12px}
+#srsheet a.more{display:none}
+#srsheet a.glr{color:#1d4ed8}
+#srsheet mark{background:#fde68a;padding:0 1px}
+#srsheet .mr{margin:6px 0;border:1px dashed #9ca3af;background:#fff;border-radius:10px;padding:6px 12px;font-size:14px;color:var(--sub)}
+mark.hit{background:#fde047;padding:0 2px;border-radius:3px}
+.hitblk{outline:3px solid #facc15;outline-offset:3px;border-radius:4px;transition:outline-color 1s}
+.backpill{position:fixed;left:12px;bottom:16px;z-index:25;display:none;align-items:center;background:#1d4ed8;border-radius:24px;box-shadow:0 2px 8px #0004}
+.backpill.show{display:flex}
+.backpill button{border:0;background:none;color:#fff;font-size:15px;padding:10px 6px 10px 14px}
+.backpill .bx{padding:10px 12px 10px 6px;opacity:.8}
+.glsr{display:block;width:100%;margin-top:10px;padding:10px;border:1px solid #2563eb;border-radius:10px;background:#eff6ff;color:#1d4ed8;font-size:15px}
+a.glch{color:#1d4ed8;text-decoration:underline;cursor:pointer}
+.n1{background:#dcfce7;color:#166534}.n2{background:#e0e7ff;color:#3730a3}.n3{background:#ede9fe;color:#5b21b6}
+.n4{background:#fae8ff;color:#86198f}.n5{background:#e0f2fe;color:#075985}.n6{background:#ffe4e6;color:#9f1239}
+.gltag{display:inline-block;font-size:12px;background:#166534;color:#fff;border-radius:999px;padding:0 8px;margin-right:6px;vertical-align:middle}
+.n7{background:#fef9c3;color:#854d0e}
+/* 國考英文＋發音 */
+.gllab.n8{background:#e8eefc;color:#2b4a9a}
+.saybar{display:flex;flex-wrap:wrap;gap:6px}
+.say{display:inline-flex;align-items:baseline;gap:4px;border:1px solid #c9d6f5;background:#f5f8ff;color:#1d2f5e;border-radius:14px;padding:4px 10px;font:inherit;font-size:.92em;cursor:pointer;text-align:left}
+.say:active{background:#dde7ff}
+.say small{color:#5a6a8a;font-weight:400}
+.say .sayzh{color:#777}
+.sayi{font-size:.9em}
+@media (prefers-color-scheme:dark){.say{background:#1f2738;border-color:#34405a;color:#dbe5ff}.say small{color:#9fb0d0}.gllab.n8{background:#25314d;color:#bcd0ff}}
+#foxtip{position:fixed;left:12px;right:12px;bottom:18px;z-index:9999;background:#222;color:#fff;border-radius:12px;padding:12px 14px;font-size:.95em;line-height:1.6;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+/* 手機閱讀改善（2026-11-25） */
+.tblwrap{-webkit-overflow-scrolling:touch;position:relative}
+.tblwrap th,.tblwrap td{min-width:4.2em}
+.tblwrap th:first-child,.tblwrap td:first-child{min-width:7.5em}
+.tblhint{display:none;font-size:13px;color:var(--sub);text-align:right;margin:-6px 0 8px}
+.tblwrap.scroll + .tblhint{display:block}
+h3 .h3en{display:block;font-size:.66em;font-weight:500;color:var(--sub);margin-top:2px;line-height:1.35}
+.modebar .fzbtn{border-color:#64748b;color:#334155;padding-left:10px;padding-right:10px}
+body.fz-s main{zoom:.88} body.fz-l main{zoom:1.12}
+@media(max-width:600px){
+  .chfab{display:none}              /* 章節與搜尋都在上方工具列，手機不再浮在內文上 */
+  .top{width:38px;height:38px;right:10px;bottom:12px;opacity:.85}
+  .backpill{left:8px;bottom:12px;max-width:calc(100% - 70px)}
+  .backpill button{font-size:14px;padding:8px 4px 8px 12px}
+  .backpill .bx{padding:8px 10px 8px 4px}
+  .tblwrap table{font-size:14px}
+  .tblwrap th,.tblwrap td{padding:6px 6px}
+  h2{font-size:20px} h3{font-size:18px}
+  .modebar{overflow-x:auto;justify-content:flex-start;flex-wrap:nowrap}
+  .modebar button{flex:0 0 auto}
+}
+/* 手機字級統一與卡片式表格（2026-11-25 第二版） */
+@media(max-width:600px){
+  body{font-size:16px;line-height:1.75}
+  .core{font-size:15.5px}
+  table.tnum{font-size:13.5px}
+  table.tnum th,table.tnum td{min-width:3.2em}
+  table.tnum th:first-child,table.tnum td:first-child{min-width:6em}
+  .tblwrap.stackwrap{overflow:visible}
+  table.stack,table.stack tbody,table.stack thead,table.stack tr,table.stack td,table.stack th{display:block;width:auto;min-width:0!important}
+  table.stack{border:0;background:none;font-size:15px;margin:8px 0}
+  table.stack tr.thdr{display:none}
+  table.stack tr.tcap{background:none;border:0;padding:0;margin:4px 0 6px}
+  table.stack tr.tcap th{font-weight:700;color:#9f1239;padding:0}
+  table.stack tr:not(.thdr):not(.tcap){background:#fff;border:1px solid var(--line);border-left:4px solid #9f1239;border-radius:8px;margin:0 0 8px;padding:5px 10px;line-height:1.6}
+  table.stack td,table.stack th{border:0;padding:2px 0;text-align:left;background:none}
+  table.stack tr:not(.tcap)>:first-child{font-weight:700;color:#1e3a8a;font-size:15.5px;border-bottom:1px dashed var(--line);padding-bottom:3px;margin-bottom:2px}
+  table.stack td[data-label]:not(:first-child)::before{content:attr(data-label) "｜";font-size:13px;color:#9f1239;font-weight:700}
+  table.stack.two td[data-label]:not(:first-child)::before{display:none}
+}
+@media(max-width:600px){ table.stack td.sh,table.stack th.sh{display:inline-block;margin-right:16px} }
+/* 🎧 聽讀模式 */
+.modebar .lisbtn{border-color:#0f766e;color:#0f766e;font-weight:700}
+.lisnow{background:#fef9c3!important;outline:3px solid #facc15;outline-offset:3px;border-radius:6px;transition:background .2s}
+tr.lisnow td,tr.lisnow th{background:#fef9c3!important}
+#lisbar{position:fixed;left:0;right:0;bottom:0;z-index:9000;background:#0f172a;color:#fff;padding:8px 10px calc(8px + env(safe-area-inset-bottom));box-shadow:0 -4px 16px rgba(0,0,0,.25)}
+#lisbar .lisst{font-size:14px;line-height:1.5;min-height:21px;margin-bottom:6px;color:#e2e8f0}
+#lisbar .lisst b{color:#fde047}
+#lisbar .lisbtns{display:flex;gap:6px;justify-content:space-between}
+#lisbar button{flex:1 1 0;min-width:0;background:#1e293b;color:#fff;border:1px solid #334155;border-radius:10px;padding:6px 2px;font-size:18px;line-height:1.1;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px}
+#lisbar button span{font-size:11.5px;color:#cbd5e1}
+#lisbar .lisgo{background:#0f766e;border-color:#14b8a6;flex:1.4 1 0}
+#lisbar .lismic.on{background:#b91c1c;border-color:#f87171;animation:lispulse 1.2s infinite}
+#lisbar .lismic.off{opacity:.45}
+#lisbar .lisrate{font-size:13px}
+@keyframes lispulse{50%{box-shadow:0 0 0 4px rgba(248,113,113,.35)}}
+body.listening{padding-bottom:120px}
+body.listening .top,body.listening .backpill,body.listening .chfab{display:none!important}
+.glsay{display:block;width:100%;margin:8px 0 0;padding:9px;border:1px solid #14b8a6;background:#f0fdfa;color:#0f766e;border-radius:10px;font:inherit;font-size:15px;cursor:pointer}
+#lisbar .lisset{display:flex;gap:6px;margin-top:6px}
+#lisbar .lisset[hidden]{display:none}
+#lisbar .lisset button{font-size:13px;padding:8px 4px;flex-direction:row;justify-content:center}
+#lisbar .lisset2{display:flex;margin-top:6px}
+#lisbar .lisset2 button{font-size:14px;padding:9px 4px;flex-direction:row;justify-content:center;background:#334155}
+#lisbar .lisset[hidden]+.lisset2{display:none}
+
+/* 生化導讀追加 */
+.core{display:block!important}.modebar,.briefhint,.secbtn{display:none!important}
+header .tools{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+header .tools button,header .tools a{border:0;background:rgba(255,255,255,.2);color:inherit;border-radius:14px;padding:3px 12px;font-size:14px;text-decoration:none}
+.sp{display:inline-block;border:0;background:none;padding:0 2px;margin:0 1px;font-size:.8em;line-height:1;vertical-align:1px;cursor:pointer;opacity:.7}
+.sp.play,.say.play{opacity:1;filter:drop-shadow(0 0 2px #2563eb)}
+i.en-term{cursor:default}
+.quiz{border-top:3px solid #9f1239;margin-top:22px;padding-top:4px}
+.qhead{display:flex;flex-wrap:wrap;align-items:center;gap:8px;color:#9f1239}
+.qhead .cnt{font-size:13px;color:#6b7280;font-weight:400}
+.qhead button{font-size:13px;border:1px solid #9f1239;background:#fff;color:#9f1239;border-radius:12px;padding:1px 10px}
+.qhead button.t{background:#9f1239;color:#fff}
+main .q,#tm .q{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:10px 12px;margin:10px 0}
+.q .lb{font-size:13px;color:#9f1239;font-weight:700}.q .tp{font-size:13px;color:#6b7280}.q .st{margin:4px 0 8px}
+.q .o{display:block;text-align:left;background:#f8fafc;border:1px solid #e5e7eb;border-radius:9px;padding:7px 10px;margin:6px 0;font-size:16px;cursor:pointer}
+.q .o b{color:#9f1239;margin-right:6px}.q .o.ok{background:#dcfce7;border-color:#16a34a}.q .o.no{background:#fee2e2;border-color:#dc2626}
+.q.done .o{cursor:default}
+.q .exp{border-top:1px dashed #d1d5db;margin-top:8px;padding-top:6px;font-size:15.5px}
+.q .exp ul{list-style:none;padding-left:2px;margin:6px 0}.q .exp li{margin:3px 0}
+.v{font-weight:700}.v.ok{color:#16a34a}.v.no{color:#dc2626}
+.fig{background:#f3f4f6;border-radius:8px;padding:6px 10px;font-size:14.5px;color:#4b5563;margin:4px 0 6px}
+.glz{background:#eff6ff;border-radius:8px;padding:6px 10px;margin-top:6px;font-size:14.5px}.glz b{color:#1d4ed8}
+#tm{position:fixed;inset:0;background:#fafaf9;z-index:25;overflow:auto;display:none}#tm.show{display:block}
+#tm .in{max-width:760px;margin:0 auto;padding:12px 14px 120px}
+#tm .top{position:sticky;top:0;background:#9f1239;color:#fff;margin:-12px -14px 12px;padding:8px 14px;display:flex;align-items:center;gap:8px;z-index:2}
+#tm .top b{flex:1}#tm .top button{background:rgba(255,255,255,.2);color:#fff;border:0;border-radius:14px;padding:3px 12px;font-size:14px}
+.pick{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 12px}.pick button{border:1px solid #9f1239;background:#fff;color:#9f1239;border-radius:14px;padding:4px 12px;font-size:14.5px}
+.pick button.on{background:#9f1239;color:#fff}
+.go{display:block;width:100%;border:0;background:#9f1239;color:#fff;border-radius:12px;padding:10px;font-size:17px;margin:12px 0}.go.gray{background:#6b7280}
+.tprog{height:6px;background:#e5e7eb;border-radius:3px;margin:6px 0 10px;overflow:hidden}.tprog i{display:block;height:100%;background:#16a34a}
+.hist{width:100%;border-collapse:collapse;font-size:14px}.hist td{border-bottom:1px solid #e5e7eb;padding:4px 2px}
+.score{font-size:34px;font-weight:700;color:#9f1239;text-align:center;margin:10px 0 0}
+.redo2{font-size:13px;border:1px solid #6b7280;background:#fff;border-radius:12px;padding:2px 10px}
+.lead2{color:#4b5563}
+.chtest{display:block;width:100%;border:0;background:#9f1239;color:#fff;border-radius:12px;padding:10px;font-size:16px;margin:16px 0}
+.q button.sp,#tm .q button.sp{display:inline-block;width:auto;margin:0 1px;padding:0 2px;border:0;background:none;font-size:.8em;min-height:0}
+.lisfab{position:fixed;right:14px;bottom:18px;z-index:15;border:0;background:#9f1239;color:#fff;border-radius:24px;padding:10px 16px;font-size:16px;box-shadow:0 2px 10px rgba(0,0,0,.25)}
+body.listening .lisfab{display:none}
+
+.q .exp{display:block!important}</style></head>
+<body id="top" data-ch="1">
+<header>
+  <div class="book">營養師國考・生物化學導讀（依考選部命題大綱整理）</div>
+  <h1>第 1 章　酵素、維生素輔酶與生物能量</h1>
+  <div class="en">Chapter 1 Enzymes, Coenzymes and Bioenergetics</div>
+  <div class="tools"><button id="lisBtn">🎧 聽讀</button><button data-test="all">📝 本章測驗（42 題）</button><a href="index.html">全部章節</a><a href="#s0">本章目錄</a></div>
+</header>
+<main>
+<nav class="toc"><b>本章目錄</b><a href="#s0">本章地圖：為什麼生化從酵素開始？</a><a href="#s1">1.1 酵素的本質、組成與分類</a><a class="sub" href="#h11">催化劑與活化能</a><a class="sub" href="#h12">活性部位：受質怎麼和酵素結合</a><a class="sub" href="#h13">酵素的組成：全酶＝脫輔基酵素＋輔因子</a><a class="sub" href="#h14">酵素的命名與六大類</a><a class="sub" href="#h15">同功酶</a><a href="#s2">1.2 酵素動力學與抑制劑</a><a class="sub" href="#h21">受質濃度與反應速率：米氏方程式</a><a class="sub" href="#h22">雙倒數圖</a><a class="sub" href="#h23">可逆抑制劑：三種，看雙倒數圖分辨</a><a class="sub" href="#h24">不可逆抑制與其他影響因素</a><a href="#s3">1.3 酵素活性的調節</a><a class="sub" href="#h31">異位調節與回饋抑制</a><a class="sub" href="#h32">共價修飾：磷酸化開關</a><a class="sub" href="#h33">酶原活化</a><a class="sub" href="#h34">改變酵素的量與區隔化</a><a href="#s4">1.4 維生素與輔酶</a><a class="sub" href="#h41">B 群維生素 → 輔酶 → 反應類型</a><a class="sub" href="#h42">丙酮酸去氫酶：一次考五個輔因子</a><a class="sub" href="#h43">葉酸與 B12：一個碳的搬運</a><a class="sub" href="#h44">其他輔因子：維生素 C、脂溶性維生素、礦物質</a><a class="sub" href="#h45">用酵素活性評估維生素狀況</a><a href="#s5">1.5 生物能量學：自由能、ATP 與氧化還原</a><a class="sub" href="#h51">自由能：反應會不會自己發生</a><a class="sub" href="#h52">ATP：能量貨幣與偶聯反應</a><a class="sub" href="#h53">氧化還原：NADH、FADH₂、NADPH 搬電子</a><a class="sub" href="#h54">呼吸商：從 CO₂ 和 O₂ 看在燒什麼</a><a href="#s6">本章重點整理</a><a class="sub" href="#h61">讀完請自我檢查：我能不能……</a></nav>
+<div class="note">怎麼讀：先看橘色框「這節要說明什麼」和粉紅色「一句話先懂」，再往下讀；<span class="gl" data-gl="enzyme">藍色虛線</span>的名詞點一下會跳出小卡；英文旁的 🔊 可以聽發音（第一次按會下載發音檔）；每節最後有近五年國考題，選完才會出現解析。</div>
+<section class="sec" id="s0">
+<h2>本章地圖：為什麼生化從酵素開始？</h2>
+<div class="en">Big picture — 先懂這一章要說什麼</div>
+<div class="lead"><b>破題</b> 後面幾章要學的糖解、β-氧化、尿素循環……每一條代謝路徑，都是「一個酵素接一個酵素」排起來的；每一步需要的幫手（輔酶）多半來自維生素；整條路徑最後的目的，是做出或用掉 ATP。<span class="key">所以這一章先回答三個問題：反應靠誰加速（酵素）？酵素需要哪些幫手（維生素與輔酶）？能量用什麼形式存、怎麼傳（ATP 與氧化還原）？</span>這三樣工具學會了，後面每一條路徑都只是「把工具排列組合」。</div>
+<div class="path">
+<div class="step"><span class="sn">1.1</span><div><b>酵素的本質、組成與分類</b><br><span class="sq">酵素怎麼降低活化能、活性部位、全酶＝脫輔基酵素＋輔因子、六大類命名、同功酶。</span></div></div>
+<div class="arr">↓ 知道酵素是什麼了，那它「跑多快」怎麼量？藥物怎麼讓它變慢？</div>
+<div class="step"><span class="sn">1.2</span><div><b>酵素動力學與抑制劑</b><br><span class="sq">米氏方程式、Km 與 Vmax 的意義和單位、雙倒數圖、三種可逆抑制與不可逆抑制。</span></div></div>
+<div class="arr">↓ 身體不會亂吃藥，那它自己怎麼開關酵素？</div>
+<div class="step"><span class="sn">1.3</span><div><b>酵素活性的調節</b><br><span class="sq">異位調節與回饋抑制、磷酸化（共價修飾）、酶原活化、改變酵素的量。</span></div></div>
+<div class="arr">↓ 很多酵素少了幫手就不能工作，幫手從哪來？</div>
+<div class="step"><span class="sn">1.4</span><div><b>維生素與輔酶</b><br><span class="sq">B 群各自變成哪一種輔酶、負責哪一類反應；葉酸與 B12；脂溶性維生素與礦物質輔因子。</span></div></div>
+<div class="arr">↓ 酵素和輔酶推動反應，反應的能量怎麼算、怎麼存？</div>
+<div class="step"><span class="sn">1.5</span><div><b>生物能量學：自由能、ATP 與氧化還原</b><br><span class="sq">ΔG、偶聯反應、ATP 是能量貨幣、NADH／FADH₂ 搬電子、NADH 與 NADPH 的分工。</span></div></div>
+</div>
+<div class="nut"><b class="t">考試怎麼考</b>：111～115 年國考，這一章的範圍（酵素、維生素輔酶、能量）共出了 <b>42 題</b>，其中「哪個反應需要哪個維生素」最多（19 題）。命題大綱把它們歸在「酵素、能量」這一大類。</div>
+</section>
+
+<section class="sec" id="s1">
+<h2><span class="no">1.1</span>酵素的本質、組成與分類</h2>
+<div class="en">Enzymes: Nature, Composition and Classification</div>
+<div class="lead"><div><span class="lt">這節要說明什麼？</span>酵素為什麼能加速反應（降低<b>活化能</b>）、受質怎麼和<b>活性部位</b>結合、一個完整的酵素由哪些部分組成，以及酵素的<b>六大類</b>命名和<b>同功酶</b>。</div><div><span class="lt lt2">為什麼放第一節？</span>後面每一節、每一章都會用到「某某酶」的名字；先知道名字怎麼來、酵素由什麼組成，1.2 才能談它跑多快，1.4 才能談它需要哪個維生素。</div></div>
+<div class="oneline">酵素是生物體的催化劑：降低活化能讓反應變快，自己不被消耗，也不改變反應最後的平衡；它的活性部位只接受特定受質。</div>
+<div class="think">一顆方糖放在桌上好幾年也不會自己變成二氧化碳和水，但吃進身體後幾小時就被「燒」完了。身體並沒有點火，差在哪裡？</div>
+
+<h3 id="h11">催化劑與活化能</h3>
+<p class="core">酵素加快反應、不被消耗、不改變平衡；方法是降低活化能。</p>
+<p>化學反應要發生，反應物必須先「爬過一座能量山」，這座山的高度叫<b class="gl" data-gl="ea">活化能</b> <i class="en-term">activation energy</i>。實驗室可以加熱讓分子爬過去，但身體只有 37°C，不能隨便升溫，所以用<b class="gl" data-gl="enzyme">酵素</b> <i class="en-term">enzyme</i> 在山裡開一條隧道，讓分子不用爬那麼高。</p>
+<figure class="pic"><svg viewBox="0 0 480 280" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,sans-serif">
+<defs><marker id="m11" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="6" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#2563eb"/></marker></defs>
+<line x1="50" y1="235" x2="465" y2="235" stroke="#374151" stroke-width="2"/><line x1="50" y1="235" x2="50" y2="20" stroke="#374151" stroke-width="2"/>
+<text x="32" y="130" font-size="14" transform="rotate(-90 32 130)" text-anchor="middle">能量</text><text x="460" y="252" font-size="14" text-anchor="end">反應進行 →</text>
+<path d="M60,150 C150,150 170,40 240,40 C310,40 330,200 450,200" fill="none" stroke="#dc2626" stroke-width="4"/>
+<path d="M60,150 C150,150 185,105 240,105 C295,105 330,200 450,200" fill="none" stroke="#16a34a" stroke-width="4"/>
+<text x="70" y="140" font-size="14">反應物</text><text x="405" y="225" font-size="14">產物</text>
+<text x="268" y="34" font-size="14" fill="#b91c1c">沒有酵素：活化能高</text>
+<text x="290" y="100" font-size="14" fill="#15803d">有酵素：活化能低</text>
+<line x1="70" y1="150" x2="455" y2="150" stroke="#93c5fd" stroke-dasharray="3 3"/><line x1="455" y1="153" x2="455" y2="195" stroke="#2563eb" stroke-width="2" marker-end="url(#m11)"/>
+<text x="448" y="178" font-size="14" fill="#1d4ed8" text-anchor="end">ΔG（不變）</text>
+<text x="250" y="272" font-size="14" text-anchor="middle" fill="#374151">起點和終點一樣高：酵素只降低門檻，不改變放出多少能量</text>
+</svg><figcaption>紅線是沒有酵素時要爬的山，綠線是酵素開的隧道。兩條線的起點（反應物）和終點（產物）一樣，所以酵素不改變 ΔG，也不改變平衡。</figcaption></figure>
+<p>酵素的特性，國考常把它們寫成選項：</p>
+<ul class="dots">
+<li>可以把反應速率提高到百萬倍以上。</li>
+<li>反應前後<b>不被消耗</b>，可以一再使用，所以細胞只需要少量。</li>
+<li><b>不改變平衡常數和 ΔG</b>：只是讓反應「更快到達平衡」；本來不會自發的反應，酵素也沒辦法讓它自發（要靠下一節後面講的偶聯反應）。</li>
+<li>有<b>專一性</b>：一種酵素通常只催化一種（或一類）反應。</li>
+<li>大多是蛋白質，所以怕高溫、怕強酸強鹼（會變性）；少數 RNA 也有催化能力，叫<b>核酶</b> <i class="en-term">ribozyme</i>。</li>
+</ul>
+
+<h3 id="h12">活性部位：受質怎麼和酵素結合</h3>
+<p class="core">受質結合在活性部位，形成酵素－受質複合物（ES），再變成產物放出來；誘導契合模型比鎖鑰模型更接近真實。</p>
+<p>酵素作用的對象叫<b>受質</b> <i class="en-term">substrate</i>（S）。酵素表面有一個形狀、電荷剛好和受質相配的凹槽，叫<b class="gl" data-gl="active">活性部位</b> <i class="en-term">active site</i>。反應的流程是：</p>
+<p class="key" style="text-align:center">E ＋ S ⇌ ES → E ＋ P</p>
+<figure class="pic"><svg viewBox="0 0 480 170" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,sans-serif">
+<defs><marker id="m12" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#374151"/></marker></defs>
+<path d="M10,140 L10,80 L40,80 L40,100 L70,100 L70,80 L110,80 L110,140 Z" fill="#c4b5fd" stroke="#6d28d9" stroke-width="2"/>
+<rect x="42" y="30" width="26" height="40" rx="4" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+<text x="55" y="24" font-size="14" text-anchor="middle" fill="#92400e">受質 S</text><text x="60" y="160" font-size="14" text-anchor="middle" fill="#5b21b6">酵素 E</text>
+<path d="M118,110 L146,110" stroke="#374151" stroke-width="2.5" marker-end="url(#m12)"/>
+<path d="M155,140 L155,80 L185,80 L185,100 L215,100 L215,80 L255,80 L255,140 Z" fill="#c4b5fd" stroke="#6d28d9" stroke-width="2"/>
+<rect x="187" y="78" width="26" height="22" rx="3" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+<text x="205" y="160" font-size="14" text-anchor="middle">ES 複合物</text>
+<path d="M263,110 L291,110" stroke="#374151" stroke-width="2.5" marker-end="url(#m12)"/>
+<path d="M300,140 L300,80 L330,80 L330,100 L360,100 L360,80 L400,80 L400,140 Z" fill="#c4b5fd" stroke="#6d28d9" stroke-width="2"/>
+<rect x="410" y="40" width="22" height="20" rx="3" fill="#fca5a5" stroke="#b91c1c" stroke-width="2"/><rect x="440" y="62" width="22" height="20" rx="3" fill="#fca5a5" stroke="#b91c1c" stroke-width="2"/>
+<text x="436" y="30" font-size="14" text-anchor="middle" fill="#b91c1c">產物 P</text><text x="350" y="160" font-size="14" text-anchor="middle">酵素可以再用</text>
+</svg><figcaption>受質卡進活性部位 → 在酵素上被改造 → 產物離開，酵素回到原狀，再接下一個受質。</figcaption></figure>
+<ul class="dots">
+<li><b>鎖鑰模型</b> <i class="en-term">lock-and-key model</i>：活性部位是固定的鎖，受質是剛好的鑰匙。</li>
+<li><b class="gl" data-gl="induced">誘導契合模型</b> <i class="en-term">induced fit model</i>：受質靠近時，酵素會「變形」把受質包住，貼得更緊。現在認為這個比較接近真實。</li>
+</ul>
+<p>活性部位裡的胺基酸怎麼「動手」？常見三種手法：</p>
+<ul class="dots">
+<li><b>酸鹼催化</b> <i class="en-term">acid-base catalysis</i>：側鏈能給或接質子（H⁺）的胺基酸才做得到，例如<b>組胺酸</b>（最典型）、天門冬胺酸、麩胺酸、離胺酸、半胱胺酸、酪胺酸。甲硫胺酸的側鏈不會解離，做不到。</li>
+<li><b>共價催化</b> <i class="en-term">covalent catalysis</i>：酵素先和受質暫時接成共價鍵，例如絲胺酸蛋白酶（胰蛋白酶）的絲胺酸。</li>
+<li><b>金屬離子催化</b> <i class="en-term">metal ion catalysis</i>：靠 Zn²⁺、Mg²⁺、Fe²⁺ 等穩定電荷。</li>
+</ul>
+<p>另外還有「把受質扭成接近產物的形狀」（受質扭曲）、「把兩個受質拉近」等。例如溶菌酶（lysozyme）切細菌細胞壁，用的是受質扭曲、酸鹼催化（Glu35、Asp52）和共價中間物，<b>不需要金屬離子</b>。</p>
+<div class="eg"><b class="t">怎麼看到活性部位？</b>要看酵素的立體結構到原子層級，最常用的是 <b>X 光晶體繞射</b> <i class="en-term">X-ray crystallography</i> 和<b>核磁共振</b> <i class="en-term">NMR</i>；近年還有冷凍電子顯微鏡。</div>
+
+<h3 id="h13">酵素的組成：全酶＝脫輔基酵素＋輔因子</h3>
+<p class="core">很多酵素是「蛋白質＋小幫手」：蛋白質部分叫脫輔基酵素，小幫手叫輔因子（金屬離子或輔酶），合起來才是有活性的全酶。</p>
+<figure class="pic"><svg viewBox="0 0 480 200" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,sans-serif">
+<rect x="14" y="60" width="120" height="70" rx="16" fill="#c4b5fd" stroke="#6d28d9" stroke-width="2"/>
+<text x="74" y="92" font-size="15" text-anchor="middle" font-weight="700">脫輔基酵素</text><text x="74" y="114" font-size="13.5" text-anchor="middle">（蛋白質）</text>
+<text x="152" y="102" font-size="28" text-anchor="middle">＋</text>
+<circle cx="205" cy="70" r="26" fill="#fde68a" stroke="#b45309" stroke-width="2"/><text x="205" y="75" font-size="14" text-anchor="middle">輔酶</text>
+<circle cx="205" cy="135" r="22" fill="#bae6fd" stroke="#0369a1" stroke-width="2"/><text x="205" y="140" font-size="13.5" text-anchor="middle">金屬</text>
+<text x="205" y="182" font-size="13.5" text-anchor="middle" fill="#374151">輔因子 cofactor</text>
+<text x="258" y="102" font-size="28" text-anchor="middle">＝</text>
+<rect x="290" y="55" width="170" height="80" rx="18" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/>
+<text x="375" y="90" font-size="17" text-anchor="middle" font-weight="700">全酶</text><text x="375" y="114" font-size="14" text-anchor="middle">有活性</text>
+<text x="240" y="22" font-size="14" text-anchor="middle" fill="#374151">輔酶多由「維生素」做成；金屬是「礦物質」</text>
+</svg><figcaption>少了輔因子，蛋白質部分就沒辦法工作——這就是缺乏維生素或礦物質會造成代謝問題的原因。</figcaption></figure>
+<div class="tblwrap stackwrap"><table class="stack"><tr class="thdr"><th>名稱</th><th>是什麼</th><th>例子</th></tr><tr><td data-label="名稱"><b class="gl" data-gl="apo">脫輔基酵素</b><br><i class="en-term">apoenzyme</i></td><td data-label="是什麼">酵素的蛋白質部分，單獨存在時沒有活性</td><td data-label="例子">還沒接上 TPP 的丙酮酸去氫酶</td></tr><tr><td data-label="名稱"><b>輔因子</b><br><i class="en-term">cofactor</i></td><td data-label="是什麼">非蛋白質的幫手，總稱</td><td data-label="例子">金屬離子、輔酶</td></tr><tr><td data-label="名稱"><b class="gl" data-gl="coenzyme">輔酶</b><br><i class="en-term">coenzyme</i></td><td data-label="是什麼">有機小分子輔因子，多來自 B 群維生素；常在反應中被改變，再被別的反應還原回來</td><td data-label="例子">NAD⁺、FAD、輔酶 A、PLP</td></tr><tr><td data-label="名稱"><b>輔基</b><br><i class="en-term">prosthetic group</i></td><td data-label="是什麼">緊緊（常是共價）接在酵素上、不會離開的輔因子</td><td data-label="例子">血基質、生物素、FAD（部分酵素）</td></tr><tr><td data-label="名稱"><b>全酶</b><br><i class="en-term">holoenzyme</i></td><td data-label="是什麼">脫輔基酵素＋輔因子，有活性</td><td data-label="例子">—</td></tr></table></div>
+<p>含金屬的酵素叫<b>金屬酵素</b> <i class="en-term">metalloenzyme</i>，國考常考配對：</p>
+<ul class="dots">
+<li><b>硒</b>：穀胱甘肽過氧化酶 <i class="en-term">glutathione peroxidase</i>（活性部位是硒半胱胺酸）。</li>
+<li><b>鋅</b>：醇去氫酶、碳酸酐酶、羧肽酶。</li>
+<li><b>鐵、銅</b>：細胞色素氧化酶（複合體 IV）。</li>
+<li><b>鎂</b>：幾乎所有用 ATP 的激酶 <i class="en-term">kinase</i>（真正的受質是 Mg²⁺–ATP）。</li>
+<li><b>錳</b>：丙酮酸羧化酶、粒線體的超氧化物歧化酶。</li>
+</ul>
+
+<h3 id="h14">酵素的命名與六大類</h3>
+<p class="core">國際生化與分子生物學聯盟（IUBMB）依「催化哪種反應」把酵素分成六大類，每個酵素有一組 EC 編號。</p>
+<p>多數酵素的名字是「受質＋反應類型＋ase」，例如乳酸去氫酶 <i class="en-term">lactate dehydrogenase</i>＝把乳酸「去氫」的酵素。六大類依序是：</p>
+<div class="tblwrap stackwrap"><table class="stack"><tr class="thdr"><th>EC</th><th>類別</th><th>做什麼</th><th>例子</th></tr><tr><td data-label="EC">1</td><td data-label="類別"><b>氧化還原酶</b><br><i class="en-term">oxidoreductase</i></td><td data-label="做什麼">搬電子（氫），常用 NAD⁺、FAD</td><td data-label="例子">各種去氫酶 dehydrogenase、氧化酶</td></tr><tr><td data-label="EC">2</td><td data-label="類別"><b>轉移酶</b><br><i class="en-term">transferase</i></td><td data-label="做什麼">把一個基團從甲搬到乙</td><td data-label="例子">轉胺酶、激酶（搬磷酸）</td></tr><tr><td data-label="EC">3</td><td data-label="類別"><b>水解酶</b><br><i class="en-term">hydrolase</i></td><td data-label="做什麼">加水把鍵切開</td><td data-label="例子">消化酵素、脂解酶、磷酸酶</td></tr><tr><td data-label="EC">4</td><td data-label="類別"><b>裂解酶</b><br><i class="en-term">lyase</i></td><td data-label="做什麼">不靠水解或氧化，把鍵切開（或形成雙鍵）</td><td data-label="例子">醛縮酶、去羧酶、HMG-CoA 裂解酶</td></tr><tr><td data-label="EC">5</td><td data-label="類別"><b>異構酶</b><br><i class="en-term">isomerase</i></td><td data-label="做什麼">分子內重新排列</td><td data-label="例子">磷酸葡萄糖變位酶</td></tr><tr><td data-label="EC">6</td><td data-label="類別"><b>連接酶</b><br><i class="en-term">ligase</i></td><td data-label="做什麼">用 ATP 的能量把兩個分子接起來</td><td data-label="例子">DNA 接合酶、各種「合成酶」synthetase、羧化酶</td></tr></table></div>
+<div class="warn"><b class="t">易混淆</b>：名字裡有「去氫」<i class="en-term">dehydrogenase</i> 的都是第 1 類氧化還原酶；「激酶」<i class="en-term">kinase</i> 雖然用到 ATP，但它是把磷酸「搬」過去，屬第 2 類轉移酶；要用 ATP 的「合成酶」<i class="en-term">synthetase</i> 才是第 6 類連接酶。</div>
+
+<h3 id="h15">同功酶</h3>
+<p class="core">同功酶：胺基酸序列不同、催化同一個反應的一群酵素，分布在不同組織，可以用來診斷是哪個器官受傷。</p>
+<p><b class="gl" data-gl="isozyme">同功酶</b> <i class="en-term">isozyme</i>（isoenzyme）來自不同的基因（或不同的次單元組合），所以結構、Km、受調控的方式都不太一樣，但做的是同一件事。</p>
+<ul class="dots">
+<li><b>乳酸去氫酶（LDH）</b>：由 H（心）和 M（肌）兩種次單元組成四聚體，共 5 型（LDH1～LDH5）；心肌梗塞時 LDH1 升高。</li>
+<li><b>肌酸激酶（CK）</b>：CK-MM（骨骼肌）、CK-MB（心肌）、CK-BB（腦）；CK-MB 是心肌受損的指標。</li>
+<li><b>己糖激酶與葡萄糖激酶</b>：都把葡萄糖磷酸化。己糖激酶（多數組織）Km 很低、會被產物抑制；葡萄糖激酶（肝、胰臟 β 細胞）Km 高，只有血糖高時才忙起來（第 2 章詳細講）。</li>
+</ul>
+<div class="nut"><b class="t">營養連結</b>：臨床上抽血看 AST、ALT、CK、LDH，就是利用「組織受傷時酵素漏到血中」的原理；同功酶告訴我們是哪個器官漏出來的。</div>
+<div class="quiz"><h3 class="qhead">本節國考題 <span class="cnt"></span><button class="t" data-test="1.1">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="115-2-3102-48"></div><div class="q" data-id="115-1-3102-46"></div><div class="q" data-id="115-1-3102-49"></div><div class="q" data-id="114-2-3102-49"></div><div class="q" data-id="114-1-3102-50"></div><div class="q" data-id="113-2-3102-43"></div><div class="q" data-id="113-1-3102-30"></div><div class="q" data-id="112-1-3102-39"></div></div></div>
+</section>
+<section class="sec" id="s2">
+<h2><span class="no">1.2</span>酵素動力學與抑制劑</h2>
+<div class="en">Enzyme Kinetics and Inhibition</div>
+<div class="lead"><div><span class="lt">這節要說明什麼？</span>反應速率怎麼隨受質濃度改變（米氏方程式）、<b>Km</b> 和 <b>Vmax</b> 代表什麼、單位是什麼；怎麼用<b>雙倒數圖</b>分辨三種可逆抑制劑；不可逆抑制。</div><div><span class="lt lt2">為什麼接在 1.1 後面？</span>1.1 說酵素會加速反應；這節把「加速多少」變成可以比較的數字。很多藥物（降膽固醇藥、痛風藥、抗癌藥）就是酵素抑制劑，所以抑制劑是營養師也會碰到的內容。</div></div>
+<div class="oneline">受質越多反應越快，但酵素忙滿了就到頂（Vmax）；跑到一半速度時需要的受質濃度叫 Km，Km 越小代表酵素越「愛」這個受質。</div>
+<div class="think">便利商店結帳，客人越多、店員結帳的速度越快嗎？如果只有兩個店員，客人多到一個程度以後會怎樣？</div>
+
+<h3 id="h21">受質濃度與反應速率：米氏方程式</h3>
+<p class="core">V₀ ＝ Vmax［S］／（Km ＋［S］）。［S］很低時速率幾乎和［S］成正比；［S］很高時酵素飽和，速率接近 Vmax。</p>
+<p>剛開始反應時的速率叫<b>初速率</b> V₀。把不同受質濃度［S］下的 V₀ 畫出來，會得到一條先陡、後平的曲線（雙曲線）：</p>
+<figure class="pic"><svg viewBox="0 0 480 270" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,sans-serif">
+<line x1="60" y1="225" x2="460" y2="225" stroke="#374151" stroke-width="2"/><line x1="60" y1="225" x2="60" y2="20" stroke="#374151" stroke-width="2"/>
+<text x="455" y="248" font-size="14" text-anchor="end">受質濃度［S］→</text><text x="40" y="125" font-size="14" transform="rotate(-90 40 125)" text-anchor="middle">反應速率 V₀</text>
+<line x1="60" y1="55" x2="455" y2="55" stroke="#dc2626" stroke-dasharray="5 4"/><text x="452" y="48" font-size="14" fill="#b91c1c" text-anchor="end">Vmax（酵素全部忙滿）</text>
+<line x1="60" y1="140" x2="130" y2="140" stroke="#2563eb" stroke-dasharray="4 3"/><line x1="130" y1="140" x2="130" y2="225" stroke="#2563eb" stroke-dasharray="4 3"/>
+<text x="66" y="133" font-size="14" fill="#1d4ed8">½ Vmax</text><text x="130" y="242" font-size="14" fill="#1d4ed8" text-anchor="middle" font-weight="700">Km</text>
+<path d="M60,225 C90,170 115,145 140,133 C200,100 300,72 455,62" fill="none" stroke="#16a34a" stroke-width="4"/>
+<text x="185" y="185" font-size="14" fill="#15803d">一開始：受質多一點，速率就快很多</text>
+<text x="250" y="88" font-size="14" fill="#15803d">後來：再加受質也快不了多少</text>
+</svg><figcaption>Km 就是「速率到達一半 Vmax」時的受質濃度。Km 小的酵素，受質一點點就能跑到一半速度＝親和力高。</figcaption></figure>
+<p>這條曲線的公式叫<b>米氏方程式</b> <i class="en-term">Michaelis-Menten equation</i>：</p>
+<p class="key" style="text-align:center">V₀ ＝ Vmax ×［S］／（Km ＋［S］）</p>
+<ul class="dots">
+<li><b class="gl" data-gl="vmax">Vmax</b> <i class="en-term">maximum velocity</i>：所有酵素都和受質結合、全速工作時的最大速率。酵素越多，Vmax 越大。單位是「濃度／時間」（例如 μmol/L·min）。</li>
+<li><b class="gl" data-gl="km">Km</b> <i class="en-term">Michaelis constant</i>：V₀＝½Vmax 時的受質濃度。單位是<b>濃度</b>（mol/L）。<span class="key">Km 小＝親和力大</span>；Km 是酵素對某個受質的固定特性，和酵素的量無關。</li>
+<li><b>kcat</b> <i class="en-term">turnover number</i>（轉換數）：一個酵素分子每秒能轉換幾個受質，單位 s⁻¹。</li>
+<li><b>kcat/Km</b>：<b>催化效率</b> <i class="en-term">catalytic efficiency</i>，同時考慮「抓得住」和「做得快」，單位 M⁻¹s⁻¹（kcat 的 s⁻¹ 除以 Km 的 M）。</li>
+</ul>
+<div class="eg"><b class="t">算算看</b>：當［S］＝Km 時，V₀＝Vmax×Km／（Km＋Km）＝½Vmax。當［S］遠大於 Km 時，分母約等於［S］，V₀≈Vmax。</div>
+
+<h3 id="h22">雙倒數圖</h3>
+<p class="core">把公式兩邊取倒數，畫 1/V₀ 對 1/［S］會變成直線：y 截距＝1/Vmax，x 截距＝－1/Km，斜率＝Km/Vmax。</p>
+<p>曲線上很難準確讀出 Vmax（它永遠只是「接近」），所以把公式取倒數：</p>
+<p class="key" style="text-align:center">1/V₀ ＝（Km/Vmax）×（1/［S］）＋ 1/Vmax</p>
+<p>這叫<b>雙倒數圖</b> <i class="en-term">Lineweaver-Burk plot</i>，是一條直線，最適合用來判斷抑制劑的種類。</p>
+
+<h3 id="h23">可逆抑制劑：三種，看雙倒數圖分辨</h3>
+<p class="core">競爭型：Km↑、Vmax 不變，線交在 y 軸。非競爭型：Km 不變、Vmax↓，線交在 x 軸。不競爭型：兩者都↓，線平行。</p>
+<figure class="pic"><svg viewBox="0 0 480 236" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,sans-serif">
+<g transform="translate(0,0)">
+<text x="80" y="18" font-size="16" font-weight="700" text-anchor="middle">競爭型</text>
+<line x1="10" y1="150" x2="155" y2="150" stroke="#374151"/><line x1="60" y1="150" x2="60" y2="30" stroke="#374151"/>
+<line x1="35" y1="150" x2="150" y2="95" stroke="#16a34a" stroke-width="3"/><line x1="48" y1="150" x2="150" y2="50" stroke="#dc2626" stroke-width="3"/>
+<circle cx="60" cy="138" r="4" fill="#111"/><text x="80" y="172" font-size="14" text-anchor="middle">交在 y 軸</text>
+</g>
+<g transform="translate(160,0)">
+<text x="80" y="18" font-size="16" font-weight="700" text-anchor="middle">非競爭型</text>
+<line x1="10" y1="150" x2="155" y2="150" stroke="#374151"/><line x1="60" y1="150" x2="60" y2="30" stroke="#374151"/>
+<line x1="30" y1="150" x2="150" y2="105" stroke="#16a34a" stroke-width="3"/><line x1="30" y1="150" x2="150" y2="60" stroke="#dc2626" stroke-width="3"/>
+<circle cx="30" cy="150" r="4" fill="#111"/><text x="80" y="172" font-size="14" text-anchor="middle">交在 x 軸</text>
+</g>
+<g transform="translate(320,0)">
+<text x="80" y="18" font-size="16" font-weight="700" text-anchor="middle">不競爭型</text>
+<line x1="10" y1="150" x2="155" y2="150" stroke="#374151"/><line x1="60" y1="150" x2="60" y2="30" stroke="#374151"/>
+<line x1="30" y1="150" x2="150" y2="105" stroke="#16a34a" stroke-width="3"/><line x1="45" y1="120" x2="150" y2="80" stroke="#dc2626" stroke-width="3"/>
+<text x="80" y="172" font-size="14" text-anchor="middle">兩條線平行</text>
+</g>
+<text x="240" y="200" font-size="15" text-anchor="middle"><tspan fill="#15803d">綠線＝沒有抑制劑</tspan>　<tspan fill="#b91c1c">紅線＝加了抑制劑</tspan></text>
+<text x="240" y="224" font-size="14" text-anchor="middle" fill="#374151">橫軸 1/［S］，縱軸 1/V₀</text>
+</svg><figcaption>判斷口訣：交在 y 軸（Vmax 不變）＝競爭；交在 x 軸（Km 不變）＝非競爭；平行＝不競爭。</figcaption></figure>
+<div class="tblwrap stackwrap"><table class="stack"><tr class="thdr"><th>類型</th><th>抑制劑坐在哪</th><th>Km</th><th>Vmax</th><th>例子</th></tr><tr><td data-label="類型"><b class="gl" data-gl="comp">競爭型</b><br><i class="en-term">competitive</i></td><td data-label="抑制劑坐在哪">活性部位（和受質長得像，搶位子）</td><td data-label="Km">↑</td><td data-label="Vmax">不變</td><td data-label="例子">丙二酸抑制琥珀酸去氫酶；statin 抑制 HMG-CoA 還原酶；methotrexate 抑制二氫葉酸還原酶</td></tr><tr><td data-label="類型"><b class="gl" data-gl="noncomp">非競爭型</b><br><i class="en-term">noncompetitive</i></td><td data-label="抑制劑坐在哪">活性部位以外；E 和 ES 都能結合</td><td data-label="Km">不變</td><td data-label="Vmax">↓</td><td data-label="例子">部分重金屬</td></tr><tr><td data-label="類型"><b>不競爭型</b><br><i class="en-term">uncompetitive</i></td><td data-label="抑制劑坐在哪">只結合 ES 複合物</td><td data-label="Km">↓</td><td data-label="Vmax">↓</td><td data-label="例子">較少見</td></tr></table></div>
+<div class="eg"><b class="t">國考愛考的「長得像」</b>：琥珀酸是 ⁻OOC–CH₂–CH₂–COO⁻，丙二酸（malonate）是 ⁻OOC–CH₂–COO⁻，只少一個 CH₂，能佔住琥珀酸去氫酶的活性部位卻不能被反應，所以是典型的競爭型抑制劑。</div>
+
+<h3 id="h24">不可逆抑制與其他影響因素</h3>
+<p class="core">不可逆抑制劑用共價鍵把酵素「弄壞」；溫度、pH 會改變酵素形狀而影響活性。</p>
+<ul class="dots">
+<li><b>不可逆抑制劑</b> <i class="en-term">irreversible inhibitor</i>：和酵素形成共價鍵，酵素永久失效，只能等身體做新的。例：有機磷農藥抑制乙醯膽鹼酯酶；阿斯匹靈把環氧化酶（COX）乙醯化。</li>
+<li><b>自殺型抑制劑</b>：酵素把它當受質處理，結果反而把自己卡死。例：allopurinol 被黃嘌呤氧化酶轉成 oxypurinol 後緊緊抓住酵素（痛風用藥，第 5 章）。</li>
+<li><b>溫度</b>：在變性之前，溫度升高反應變快；超過最適溫度（人體酵素約 37°C），蛋白質變性，活性快速下降。</li>
+<li><b>pH</b>：每個酵素有最適 pH。胃蛋白酶約 pH 2，胰蛋白酶約 pH 8；pH 改變了活性部位胺基酸的帶電狀態。</li>
+<li><b>受質濃度</b>：影響反應速率，但不改變酵素本身（Km、Vmax 不變）。</li>
+</ul>
+<div class="quiz"><h3 class="qhead">本節國考題 <span class="cnt"></span><button class="t" data-test="1.2">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="115-2-3102-40"></div><div class="q" data-id="115-1-3102-50"></div><div class="q" data-id="114-2-3102-48"></div><div class="q" data-id="113-2-3102-49"></div><div class="q" data-id="113-1-3102-49"></div><div class="q" data-id="111-2-3102-26"></div></div></div>
+</section>
+
+<section class="sec" id="s3">
+<h2><span class="no">1.3</span>酵素活性的調節</h2>
+<div class="en">Regulation of Enzyme Activity</div>
+<div class="lead"><div><span class="lt">這節要說明什麼？</span>身體怎麼在幾秒到幾天之內開關酵素：<b>異位調節</b>（含回饋抑制）、<b>共價修飾</b>（磷酸化）、<b>酶原活化</b>、改變<b>酵素的量</b>，以及區隔化。</div><div><span class="lt lt2">為什麼接在 1.2 後面？</span>1.2 的抑制劑多是外來的藥物；這節講身體「自己的開關」。後面每一章講到「限速酶受什麼調控」，用的都是這幾招。</div></div>
+<div class="oneline">身體開關酵素的四招：小分子坐上去改形狀（異位調節）、接上或拿掉磷酸（共價修飾）、切掉一段才能用（酶原）、多做或少做酵素（基因表現）。</div>
+<div class="think">吃飽和餓肚子時，肝臟要做的事完全相反（存糖 vs 放糖）。同一批酵素，怎麼在一頓飯之內就切換方向？</div>
+
+<h3 id="h31">異位調節與回饋抑制</h3>
+<p class="core">異位調節劑坐在活性部位以外的位置，改變酵素形狀，可活化也可抑制，作用快、可逆。路徑的終產物常回頭抑制第一個酵素（回饋抑制）。</p>
+<p><b class="gl" data-gl="allo">異位調節</b> <i class="en-term">allosteric regulation</i>（又譯變構調節）：調節分子結合在活性部位以外的「調節部位」，改變酵素形狀，讓它更容易或更難抓受質。異位酵素的速率曲線通常是 <b>S 形</b>，不是 1.2 的雙曲線。</p>
+<figure class="pic"><svg viewBox="0 0 480 150" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,sans-serif">
+<defs><marker id="m31" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#374151"/></marker></defs>
+<g font-size="15" font-weight="700">
+<rect x="10" y="40" width="54" height="36" rx="8" fill="#fde68a" stroke="#b45309"/><text x="37" y="64" text-anchor="middle">A</text>
+<rect x="130" y="40" width="54" height="36" rx="8" fill="#fde68a" stroke="#b45309"/><text x="157" y="64" text-anchor="middle">B</text>
+<rect x="250" y="40" width="54" height="36" rx="8" fill="#fde68a" stroke="#b45309"/><text x="277" y="64" text-anchor="middle">C</text>
+<rect x="370" y="40" width="94" height="36" rx="8" fill="#fca5a5" stroke="#b91c1c"/><text x="417" y="64" text-anchor="middle">終產物 D</text></g>
+<path d="M66,58 L126,58" stroke="#374151" stroke-width="2.5" marker-end="url(#m31)"/><path d="M186,58 L246,58" stroke="#374151" stroke-width="2.5" marker-end="url(#m31)"/><path d="M306,58 L366,58" stroke="#374151" stroke-width="2.5" marker-end="url(#m31)"/>
+<text x="96" y="50" font-size="13.5" text-anchor="middle">酵素 1</text><text x="216" y="50" font-size="13.5" text-anchor="middle">酵素 2</text><text x="336" y="50" font-size="13.5" text-anchor="middle">酵素 3</text>
+<path d="M417,78 C417,130 96,130 96,66" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="250" y="143" font-size="14" fill="#b91c1c" text-anchor="middle">D 太多了 → 回頭抑制第一個酵素（回饋抑制）</text>
+</svg><figcaption>回饋抑制像水塔的浮球開關：水滿了（終產物多），浮球就關掉進水口（第一個酵素）。</figcaption></figure>
+<p>常見例子（後面幾章會一再看到）：</p>
+<ul class="dots">
+<li>磷酸果糖激酶-1（PFK-1）：ATP、檸檬酸抑制；AMP、果糖-2,6-雙磷酸活化（第 2 章）。</li>
+<li>乙醯輔酶 A 羧化酶（ACC）：檸檬酸活化；長鏈脂醯輔酶 A 抑制（第 3 章）。</li>
+<li>肝醣磷解酶（肌肉）：AMP 活化、ATP 抑制。</li>
+</ul>
+
+<h3 id="h32">共價修飾：磷酸化開關</h3>
+<p class="core">激酶用 ATP 把磷酸接到酵素的絲胺酸、蘇胺酸或酪胺酸上，磷酸酶再拿掉；這個開關由激素控制，可逆。</p>
+<p>最常見的<b class="gl" data-gl="phos">共價修飾</b> <i class="en-term">covalent modification</i> 是<b>磷酸化</b> <i class="en-term">phosphorylation</i>。升糖素、腎上腺素讓細胞內 cAMP 增加 → 活化蛋白激酶 A（PKA）→ 把一批酵素磷酸化；胰島素則活化磷酸酶，把磷酸拿掉。</p>
+<div class="warn"><b class="t">易混淆</b>：磷酸化不一定是「打開」。同一個訊號（升糖素）會讓<b>分解</b>的酵素打開、<b>合成</b>的酵素關掉：肝醣磷解酶磷酸化 → 活化；肝醣合成酶磷酸化 → 失活。記法：<span class="key">餓的時候（升糖素）磷酸化，分解開、合成關。</span></div>
+<div class="tblwrap stackwrap"><table class="stack"><tr class="thdr"><th>酵素</th><th>磷酸化後</th><th>章節</th></tr><tr><td data-label="酵素">肝醣磷解酶</td><td data-label="磷酸化後">活化（分解肝醣）</td><td data-label="章節">第 2 章</td></tr><tr><td data-label="酵素">肝醣合成酶</td><td data-label="磷酸化後">失活</td><td data-label="章節">第 2 章</td></tr><tr><td data-label="酵素">丙酮酸去氫酶</td><td data-label="磷酸化後">失活（PDH 激酶）</td><td data-label="章節">第 2 章</td></tr><tr><td data-label="酵素">激素敏感性脂解酶 HSL</td><td data-label="磷酸化後">活化（拆脂肪）</td><td data-label="章節">第 3 章</td></tr><tr><td data-label="酵素">乙醯輔酶 A 羧化酶 ACC</td><td data-label="磷酸化後">失活</td><td data-label="章節">第 3 章</td></tr><tr><td data-label="酵素">HMG-CoA 還原酶</td><td data-label="磷酸化後">失活</td><td data-label="章節">第 3 章</td></tr></table></div>
+
+<h3 id="h33">酶原活化</h3>
+<p class="core">有些酵素先做成沒有活性的酶原，要被切掉一段胜肽才活化；這是不可逆的。</p>
+<p>消化道的蛋白酶如果在胰臟裡就有活性，會把胰臟自己消化掉，所以先做成<b class="gl" data-gl="zymogen">酶原</b> <i class="en-term">zymogen</i>（proenzyme），到了腸道才被切開：</p>
+<figure class="pic"><svg viewBox="0 0 480 160" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,sans-serif">
+<defs><marker id="m33" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#374151"/></marker></defs>
+<rect x="10" y="30" width="130" height="40" rx="10" fill="#e5e7eb" stroke="#6b7280"/><text x="75" y="55" font-size="14" text-anchor="middle">胰蛋白酶原</text>
+<path d="M145,50 L225,50" stroke="#374151" stroke-width="2.5" marker-end="url(#m33)"/><text x="185" y="40" font-size="13.5" text-anchor="middle">腸激酶切開</text>
+<rect x="232" y="30" width="110" height="40" rx="10" fill="#bbf7d0" stroke="#15803d"/><text x="287" y="55" font-size="14" text-anchor="middle" font-weight="700">胰蛋白酶</text>
+<path d="M287,72 L287,105" stroke="#15803d" stroke-width="2.5" marker-end="url(#m33)"/>
+<text x="287" y="125" font-size="14" text-anchor="middle" fill="#166534">再去切開：胰凝乳蛋白酶原、彈性蛋白酶原、</text>
+<text x="287" y="144" font-size="14" text-anchor="middle" fill="#166534">羧肽酶原、更多胰蛋白酶原（連鎖反應）</text>
+</svg><figcaption>腸激酶（enteropeptidase）由小腸黏膜分泌，是整串活化的起點。胃蛋白酶原則是被胃酸和胃蛋白酶自己活化。</figcaption></figure>
+<p>其他酶原例子：凝血因子（凝血酶原 → 凝血酶）。</p>
+
+<h3 id="h34">改變酵素的量與區隔化</h3>
+<p class="core">長期調節靠增加或減少酵素的合成（基因表現）；另外把相反的路徑放在不同胞器，避免互相抵消。</p>
+<ul class="dots">
+<li><b>誘導與抑制合成</b>：例如長期高醣飲食會增加肝臟脂肪酸合成相關酵素的量；膽固醇少時 SREBP 增加 HMG-CoA 還原酶的基因表現。這種調節要幾小時到幾天。</li>
+<li><b>分解酵素</b>：把不要的酵素送去蛋白酶體分解。</li>
+<li><b>區隔化</b>：脂肪酸合成在細胞質、β-氧化在粒線體；酮體在粒線體做、膽固醇在細胞質和內質網做。同一個分子在不同地方走不同的路。</li>
+</ul>
+<div class="sum"><b class="t">調節方式比一比</b><ul>
+<li>最快（秒）：異位調節——可逆。</li>
+<li>快（秒～分）：磷酸化——可逆，激素控制。</li>
+<li>酶原切割——<b>不可逆</b>。</li>
+<li>最慢（時～天）：改變酵素的量。</li>
+</ul></div>
+<div class="quiz"><h3 class="qhead">本節國考題 <span class="cnt"></span><button class="t" data-test="1.3">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="115-1-3102-32"></div><div class="q" data-id="114-2-3102-39"></div><div class="q" data-id="113-1-3102-47"></div></div></div>
+</section>
+<section class="sec" id="s4">
+<h2><span class="no">1.4</span>維生素與輔酶</h2>
+<div class="en">Vitamins and Coenzymes</div>
+<div class="lead"><div><span class="lt">這節要說明什麼？</span>每一種 B 群維生素在體內變成哪一種<b>輔酶</b>、負責哪一類反應；葉酸與 B12 怎麼搬「一個碳」；維生素 C、脂溶性維生素和礦物質怎麼當輔因子；怎麼用酵素活性評估營養狀況。</div><div><span class="lt lt2">為什麼放在酵素之後？</span>1.1 說全酶＝脫輔基酵素＋輔因子；這節就是把「輔因子」一個一個認識。這是近五年考最多的一塊（19 題），後面每條路徑也都會回頭問「這一步要哪個維生素」。</div></div>
+<div class="oneline">B 群維生素本身不產生熱量，它們變成輔酶坐在酵素旁邊幫忙：B1 去羧、B2 和菸鹼酸搬電子、泛酸搬醯基、B6 處理胺基酸、生物素加 CO₂、葉酸和 B12 搬一個碳。</div>
+<div class="think">B 群維生素常被說「能幫助能量代謝」，可是它們本身沒有熱量。那它們到底在能量代謝的哪一步幫忙？</div>
+
+<h3 id="h41">B 群維生素 → 輔酶 → 反應類型</h3>
+<p class="core">背這張表就能解大部分輔酶題：看反應類型（去羧、搬電子、轉胺、羧化……）就知道要哪個維生素。</p>
+<div class="tblwrap stackwrap"><table class="stack"><tr class="thdr"><th>維生素</th><th>輔酶（活性形式）</th><th>反應類型</th><th>國考常考的酵素</th></tr><tr><td data-label="維生素"><b>B1</b> 硫胺素<br><i class="en-term">thiamin</i></td><td data-label="輔酶（活性形式）"><b class="gl" data-gl="tpp">TPP</b><br><i class="en-term">thiamin pyrophosphate</i></td><td data-label="反應類型">α-酮酸的<b>氧化去羧</b>；轉酮醇</td><td data-label="國考常考的酵素">丙酮酸去氫酶、α-酮戊二酸去氫酶、支鏈 α-酮酸去氫酶、轉酮醇酶</td></tr><tr><td data-label="維生素"><b>B2</b> 核黃素<br><i class="en-term">riboflavin</i></td><td data-label="輔酶（活性形式）"><b class="gl" data-gl="fad">FAD、FMN</b></td><td data-label="反應類型">氧化還原（搬 2 個氫）</td><td data-label="國考常考的酵素">琥珀酸去氫酶、醯基輔酶 A 去氫酶、穀胱甘肽還原酶、複合體 I（FMN）</td></tr><tr><td data-label="維生素"><b>B3</b> 菸鹼酸<br><i class="en-term">niacin</i></td><td data-label="輔酶（活性形式）"><b class="gl" data-gl="nad">NAD⁺、NADP⁺</b></td><td data-label="反應類型">氧化還原（搬氫負離子）</td><td data-label="國考常考的酵素">各種去氫酶（乳酸、蘋果酸、G6PD 用 NADP⁺）</td></tr><tr><td data-label="維生素"><b>B5</b> 泛酸<br><i class="en-term">pantothenic acid</i></td><td data-label="輔酶（活性形式）"><b class="gl" data-gl="coa">輔酶 A</b>、ACP</td><td data-label="反應類型">搬<b>醯基</b>（乙醯基等）</td><td data-label="國考常考的酵素">乙醯輔酶 A、脂肪酸合成酶的 ACP</td></tr><tr><td data-label="維生素"><b>B6</b> 吡哆醇<br><i class="en-term">pyridoxine</i></td><td data-label="輔酶（活性形式）"><b class="gl" data-gl="plp">PLP</b><br><i class="en-term">pyridoxal phosphate</i></td><td data-label="反應類型">胺基酸的<b>轉胺、去羧</b>、轉硫</td><td data-label="國考常考的酵素">轉胺酶（ALT、AST）、麩胺酸去羧酶（做 GABA）、胱硫醚合成酶、<b>肝醣磷解酶</b></td></tr><tr><td data-label="維生素"><b>B7</b> <b class="gl" data-gl="biotin">生物素</b><br><i class="en-term">biotin</i></td><td data-label="輔酶（活性形式）">生物素（接在酵素的離胺酸上）</td><td data-label="反應類型"><b>羧化</b>（加 CO₂）</td><td data-label="國考常考的酵素">丙酮酸羧化酶、乙醯輔酶 A 羧化酶、丙醯輔酶 A 羧化酶</td></tr><tr><td data-label="維生素"><b>B9</b> 葉酸<br><i class="en-term">folate</i></td><td data-label="輔酶（活性形式）"><b class="gl" data-gl="thf">四氫葉酸 THF</b></td><td data-label="反應類型">搬<b>一個碳</b>（甲基、亞甲基、甲醯基）</td><td data-label="國考常考的酵素">胸苷酸合成、嘌呤合成、同半胱胺酸再甲基化</td></tr><tr><td data-label="維生素"><b>B12</b> 鈷胺素<br><i class="en-term">cobalamin</i></td><td data-label="輔酶（活性形式）">甲鈷胺素、腺苷鈷胺素</td><td data-label="反應類型">甲基轉移；分子內重排</td><td data-label="國考常考的酵素">甲硫胺酸合成酶；甲基丙二醯輔酶 A 變位酶</td></tr></table></div>
+<div class="warn"><b class="t">易混淆：去羧 vs 羧化</b>　「去羧」是拿掉 CO₂：α-酮酸（丙酮酸、α-酮戊二酸）用 <b>TPP（B1）</b>；胺基酸去羧（做 GABA、組織胺、多巴胺）用 <b>PLP（B6）</b>。「羧化」是加上 CO₂：一律用<b>生物素</b>。</div>
+
+<h3 id="h42">丙酮酸去氫酶：一次考五個輔因子</h3>
+<p class="core">丙酮酸去氫酶複合體需要 TPP、硫辛酸、輔酶 A、FAD、NAD⁺，也就是 B1、B2、B3、B5 加硫辛酸；沒有 B6、葉酸、生物素。</p>
+<figure class="pic"><svg viewBox="0 0 480 230" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,sans-serif">
+<defs><marker id="m42" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#374151"/></marker></defs>
+<rect x="8" y="88" width="84" height="40" rx="10" fill="#fde68a" stroke="#b45309"/><text x="50" y="113" font-size="14" text-anchor="middle">丙酮酸</text>
+<path d="M95,108 L127,108" stroke="#374151" stroke-width="2.5" marker-end="url(#m42)"/>
+<rect x="130" y="60" width="226" height="96" rx="16" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+<text x="243" y="80" font-size="14" text-anchor="middle" fill="#5b21b6" font-weight="700">丙酮酸去氫酶複合體</text>
+<g font-size="13.5"><text x="140" y="102">E1：TPP（B1）</text><text x="140" y="122">E2：硫辛酸、輔酶 A（B5）</text><text x="140" y="142">E3：FAD（B2）、NAD⁺（B3）</text></g>
+<path d="M358,108 L384,108" stroke="#374151" stroke-width="2.5" marker-end="url(#m42)"/>
+<rect x="388" y="88" width="86" height="40" rx="10" fill="#bbf7d0" stroke="#15803d"/><text x="431" y="106" font-size="14" text-anchor="middle">乙醯</text><text x="431" y="122" font-size="14" text-anchor="middle">輔酶 A</text>
+<text x="240" y="186" font-size="14" text-anchor="middle">另外放出：CO₂、NADH</text>
+<text x="240" y="212" font-size="14" text-anchor="middle" fill="#b91c1c">缺 B1 → 丙酮酸卡住 → 轉成乳酸 → 乳酸堆積</text>
+</svg><figcaption>α-酮戊二酸去氫酶（檸檬酸循環）、支鏈 α-酮酸去氫酶（楓糖尿症缺的那個）也是同一套組合。</figcaption></figure>
+
+<h3 id="h43">葉酸與 B12：一個碳的搬運</h3>
+<p class="core">四氫葉酸搬一個碳去做胸苷酸和嘌呤；5-甲基四氫葉酸要靠 B12 把甲基交給同半胱胺酸，變成甲硫胺酸。</p>
+<figure class="pic"><svg viewBox="0 0 480 250" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,sans-serif">
+<defs><marker id="m43" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#374151"/></marker></defs>
+<rect x="150" y="10" width="180" height="36" rx="10" fill="#dbeafe" stroke="#2563eb"/><text x="240" y="33" font-size="14" text-anchor="middle">同半胱胺酸</text>
+<path d="M150,28 C70,28 70,110 128,110" fill="none" stroke="#374151" stroke-width="2" marker-end="url(#m43)"/>
+<text x="10" y="60" font-size="14">再甲基化</text><text x="10" y="78" font-size="14" fill="#b91c1c">需要 B12＋葉酸</text>
+<rect x="130" y="92" width="220" height="36" rx="10" fill="#bbf7d0" stroke="#15803d"/><text x="240" y="115" font-size="14" text-anchor="middle">甲硫胺酸 → SAM（給甲基）</text>
+<path d="M330,28 C410,28 410,190 330,190" fill="none" stroke="#374151" stroke-width="2" marker-end="url(#m43)"/>
+<text x="400" y="100" font-size="14">轉硫</text><text x="400" y="118" font-size="14" fill="#b91c1c">需要 B6</text>
+<rect x="150" y="172" width="180" height="36" rx="10" fill="#fde68a" stroke="#b45309"/><text x="240" y="195" font-size="14" text-anchor="middle">胱硫醚 → 半胱胺酸</text>
+<text x="240" y="238" font-size="14" text-anchor="middle">B12、葉酸、B6 任一不足 → 同半胱胺酸升高（心血管風險）</text>
+</svg><figcaption>甲硫胺酸夠用時，同半胱胺酸往右走轉硫（B6）；不夠時往左走再甲基化（B12＋葉酸）。</figcaption></figure>
+<ul class="dots">
+<li>葉酸的輔酶形式是<b>四氫葉酸</b>（THF），結構上帶有多個<b>麩胺酸</b>（不是麩醯胺酸）。</li>
+<li>THF 搬一個碳做 <b>dTMP</b>（DNA 的 T）和<b>嘌呤</b>；葉酸或 B12 不足 → DNA 做不出來 → 紅血球長不熟、變大（<b>巨球性貧血</b>）。</li>
+<li><b>甲基陷阱</b>：缺 B12 時，葉酸被卡在 5-甲基 THF 的形式回不來，所以缺 B12 也會出現像缺葉酸的貧血。</li>
+<li>抗癌藥 <b>methotrexate</b> 抑制<b>二氫葉酸還原酶</b>，THF 做不出來，快速分裂的癌細胞就做不出 DNA。</li>
+<li>B12 的另一個工作：甲基丙二醯輔酶 A → 琥珀醯輔酶 A（奇數碳脂肪酸的最後一步，用<b>腺苷鈷胺素</b>）。</li>
+</ul>
+
+<h3 id="h44">其他輔因子：維生素 C、脂溶性維生素、礦物質</h3>
+<p class="core">維生素 C 幫羥化酶（膠原蛋白）；維生素 K 幫羧化（凝血因子）；維生素 E 保護細胞膜；A、D 的活性形式像激素一樣調控基因。</p>
+<ul class="dots">
+<li><b>維生素 C</b>：讓脯胺酸、離胺酸羥化酶的鐵保持 Fe²⁺，膠原蛋白才穩定（缺乏 → 壞血病）；也是水溶性抗氧化劑。</li>
+<li><b>維生素 K</b>：幫凝血因子的麩胺酸加上羧基（γ-羧化），才能結合鈣。</li>
+<li><b>維生素 E</b>（生育醇）：脂溶性抗氧化劑，保護細胞膜的多元不飽和脂肪酸；缺乏時紅血球膜破裂 → <b>溶血性貧血</b>（早產兒）。E 清完自由基後由<b>維生素 C</b> 還原再生，C 再由<b>穀胱甘肽</b>還原；<b>硒</b>是穀胱甘肽過氧化酶的成分。維生素 B1 不參與這個循環。</li>
+<li><b>維生素 A、D</b>：都是類異戊二烯衍生物，魚肝油都很多；活性形式（視網酸、1,25-二羥維生素 D）進細胞核和受體一起調控基因，像激素。A 管視覺，D 管鈣，<b>D 沒有護眼功能</b>。</li>
+</ul>
+
+<h3 id="h45">用酵素活性評估維生素狀況</h3>
+<p class="core">測紅血球某個酵素的活性，再加入輔酶看活性增加多少：增加越多，代表原本越缺。</p>
+<div class="tblwrap stackwrap"><table class="stack"><tr class="thdr"><th>維生素</th><th>測哪個酵素</th></tr><tr><td data-label="維生素">B1</td><td data-label="測哪個酵素">紅血球<b>轉酮醇酶</b> <i class="en-term">transketolase</i></td></tr><tr><td data-label="維生素">B2</td><td data-label="測哪個酵素">紅血球<b>穀胱甘肽還原酶</b> <i class="en-term">glutathione reductase</i></td></tr><tr><td data-label="維生素">B6</td><td data-label="測哪個酵素">紅血球轉胺酶；色胺酸負荷後尿中代謝物（犬尿胺酸酶 <i class="en-term">kynureninase</i>）</td></tr><tr><td data-label="維生素">葉酸</td><td data-label="測哪個酵素">組胺酸負荷後尿中 FIGLU（亞胺甲基轉移酶 <i class="en-term">formiminotransferase</i>）</td></tr></table></div>
+<div class="nut"><b class="t">營養連結</b>：長期酗酒者常缺 B1，會出現乳酸中毒和神經症狀（魏尼克腦病變）；這就是丙酮酸去氫酶沒有 TPP 的結果。</div>
+<div class="quiz"><h3 class="qhead">本節國考題 <span class="cnt"></span><button class="t" data-test="1.4">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="115-2-3102-26"></div><div class="q" data-id="115-1-3102-30"></div><div class="q" data-id="115-1-3102-39"></div><div class="q" data-id="114-2-4102-26"></div><div class="q" data-id="114-2-3102-29"></div><div class="q" data-id="114-2-3102-34"></div><div class="q" data-id="114-2-3102-37"></div><div class="q" data-id="114-2-3102-46"></div><div class="q" data-id="114-2-3102-47"></div><div class="q" data-id="114-2-3102-50"></div><div class="q" data-id="114-1-3102-26"></div><div class="q" data-id="114-1-3102-49"></div><div class="q" data-id="113-2-3102-28"></div><div class="q" data-id="113-2-3102-33"></div><div class="q" data-id="113-2-3102-34"></div><div class="q" data-id="113-2-3102-45"></div><div class="q" data-id="113-1-3102-29"></div><div class="q" data-id="112-1-3102-29"></div><div class="q" data-id="112-1-3102-30"></div></div></div>
+</section>
+
+<section class="sec" id="s5">
+<h2><span class="no">1.5</span>生物能量學：自由能、ATP 與氧化還原</h2>
+<div class="en">Bioenergetics: Free Energy, ATP and Oxidation–Reduction</div>
+<div class="lead"><div><span class="lt">這節要說明什麼？</span>怎麼判斷反應會不會自己發生（<b>ΔG</b>）、身體怎麼用 <b>ATP</b> 把「放能」和「耗能」反應接起來、<b>NADH、FADH₂、NADPH</b> 各自搬電子去哪裡，以及同化與異化。</div><div><span class="lt lt2">為什麼放在本章最後？</span>酵素決定反應「多快」，這節決定反應「往哪走」。第 2 章的糖解、檸檬酸循環和電子傳遞鏈，算的就是這節的 ATP 和 NADH。</div></div>
+<div class="oneline">ΔG 是負的反應才會自己發生；身體把「拆食物」放出的能量存進 ATP 和 NADH，再用 ATP 推動「建造身體」這類 ΔG 為正的反應。</div>
+<div class="think">我們吃下的葡萄糖，最後在粒線體裡變成 CO₂ 和水。能量是在哪一步、用什麼形式交到肌肉手上的？</div>
+
+<h3 id="h51">自由能：反應會不會自己發生</h3>
+<p class="core">ΔG＜0 放能、會自發；ΔG＞0 吸能、要外加能量；ΔG＝0 達平衡。ΔG 和反應快慢無關。</p>
+<ul class="dots">
+<li><b class="gl" data-gl="dg">自由能變化</b> ΔG <i class="en-term">free energy change</i>：產物和反應物的能量差。</li>
+<li><b>放能反應</b> <i class="en-term">exergonic</i>：ΔG＜0，可以自發，例如葡萄糖氧化。</li>
+<li><b>吸能反應</b> <i class="en-term">endergonic</i>：ΔG＞0，不能自己發生，例如用胺基酸組成蛋白質。</li>
+<li>ΔG°′ 是標準狀態（pH 7、各物質 1 M）下的值；細胞裡的實際 ΔG 還要看濃度，濃度可以把 ΔG°′ 為正的反應推向進行。</li>
+<li>ΔG 說「會不會」，不說「多快」；多快是酵素（活化能）的事，回想 1.1 的圖。</li>
+</ul>
+
+<h3 id="h52">ATP：能量貨幣與偶聯反應</h3>
+<p class="core">ATP 水解成 ADP＋Pi 放出約 7.3 kcal/mol（30.5 kJ/mol）；把這個放能反應和吸能反應接在一起（偶聯），總 ΔG 變負，吸能反應就能進行。</p>
+<figure class="pic"><svg viewBox="0 0 480 240" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,sans-serif">
+<defs><marker id="m52" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#374151"/></marker></defs>
+<rect x="10" y="20" width="160" height="80" rx="14" fill="#fee2e2" stroke="#dc2626"/>
+<text x="90" y="46" font-size="14" text-anchor="middle" font-weight="700" fill="#991b1b">異化 catabolism</text><text x="90" y="68" font-size="14" text-anchor="middle">拆：醣、脂肪、蛋白質</text><text x="90" y="88" font-size="14" text-anchor="middle">→ CO₂、水（放能）</text>
+<rect x="310" y="20" width="160" height="80" rx="14" fill="#dcfce7" stroke="#16a34a"/>
+<text x="390" y="46" font-size="14" text-anchor="middle" font-weight="700" fill="#166534">同化 anabolism</text><text x="390" y="68" font-size="14" text-anchor="middle">建：肝醣、脂肪、蛋白質</text><text x="390" y="88" font-size="14" text-anchor="middle">（耗能）</text>
+<ellipse cx="240" cy="160" rx="60" ry="30" fill="#fde68a" stroke="#b45309" stroke-width="2"/><text x="240" y="166" font-size="16" text-anchor="middle" font-weight="700">ATP</text>
+<path d="M120,104 C130,150 160,165 176,162" fill="none" stroke="#dc2626" stroke-width="2.5" marker-end="url(#m52)"/><text x="10" y="150" font-size="14" fill="#991b1b">ADP＋Pi → ATP</text>
+<path d="M302,162 C330,165 360,150 370,104" fill="none" stroke="#16a34a" stroke-width="2.5" marker-end="url(#m52)"/><text x="470" y="150" font-size="14" fill="#166534" text-anchor="end">ATP → ADP＋Pi</text>
+<text x="240" y="212" font-size="14" text-anchor="middle">也用在：肌肉收縮、主動運輸、神經傳遞</text>
+<text x="240" y="232" font-size="14" text-anchor="middle" fill="#374151">ATP 不是用來「儲存」能量，而是隨做隨用的「零錢」</text>
+</svg><figcaption>異化放出的能量先換成 ATP（還有 NADH），同化、收縮、運輸再把 ATP 花掉。被動運輸順著濃度走，不花 ATP。</figcaption></figure>
+<ul class="dots">
+<li><b class="gl" data-gl="atp">ATP</b> <i class="en-term">adenosine triphosphate</i>：腺嘌呤＋核糖＋3 個磷酸。後兩個磷酸之間是「高能磷酸鍵」（酸酐鍵），水解時放能多。</li>
+<li>ATP 的量很少、周轉很快（一天周轉的量約等於體重），所以它是能量的<b>傳遞者</b>，不是倉庫。長期儲能靠脂肪和肝醣；肌肉的短期備用是<b>磷酸肌酸</b> <i class="en-term">creatine phosphate</i>，可在幾秒內把 ADP 補回 ATP（爆發力）。</li>
+<li>比 ATP 更「高能」的磷酸化合物：磷酸烯醇丙酮酸（PEP）、1,3-雙磷酸甘油酸、磷酸肌酸。它們可以直接把磷酸交給 ADP 做出 ATP，這叫<b class="gl" data-gl="slp">受質層次磷酸化</b> <i class="en-term">substrate-level phosphorylation</i>（糖解、檸檬酸循環裡各有幾步）。</li>
+<li>大部分 ATP 則來自粒線體的<b>氧化磷酸化</b> <i class="en-term">oxidative phosphorylation</i>：NADH、FADH₂ 的電子經電子傳遞鏈交給氧氣，產生質子梯度推動 ATP 合成酶（第 2 章）。</li>
+<li>GTP、UTP、CTP 也能提供能量：例如 PEPCK（糖質新生）用 GTP、肝醣合成用 UTP、磷脂合成用 CTP。</li>
+</ul>
+
+<h3 id="h53">氧化還原：NADH、FADH₂、NADPH 搬電子</h3>
+<p class="core">失去電子＝氧化，得到電子＝還原。NAD⁺、FAD 從燃料接走電子變成 NADH、FADH₂，送去電子傳遞鏈做 ATP；NADPH 則把電子用在合成與抗氧化。</p>
+<p>記法：<span class="key">「氧化失、還原得」</span>——失去電子（常常是失去氫）叫<b>氧化</b>，得到電子叫<b>還原</b>，兩者一定同時發生。食物被「燒」，其實就是被一步步氧化，電子交給搬運工：</p>
+<div class="tblwrap stackwrap"><table class="stack"><tr class="thdr"><th>搬運工</th><th>來自</th><th>主要在哪裡產生</th><th>電子送去哪</th></tr><tr><td data-label="搬運工"><b>NADH</b></td><td data-label="來自">菸鹼酸</td><td data-label="主要在哪裡產生">糖解、丙酮酸去氫酶、檸檬酸循環、β-氧化</td><td data-label="電子送去哪">電子傳遞鏈（約 2.5 ATP）→ <b>產能</b>（異化）</td></tr><tr><td data-label="搬運工"><b>FADH₂</b></td><td data-label="來自">核黃素</td><td data-label="主要在哪裡產生">琥珀酸去氫酶、β-氧化</td><td data-label="電子送去哪">電子傳遞鏈（約 1.5 ATP）→ 產能</td></tr><tr><td data-label="搬運工"><b class="gl" data-gl="nadph">NADPH</b></td><td data-label="來自">菸鹼酸</td><td data-label="主要在哪裡產生">五碳醣磷酸路徑（G6PD）、蘋果酸酶</td><td data-label="電子送去哪">合成脂肪酸、膽固醇；還原穀胱甘肽 → <b>合成與抗氧化</b>（同化）</td></tr></table></div>
+<div class="warn"><b class="t">易混淆：NADH vs NADPH</b>　只差一個磷酸，工作完全不同。NADH 是「拿去換錢」（送電子傳遞鏈產 ATP）；NADPH 是「拿去蓋房子」（合成、抗氧化），不進電子傳遞鏈。題目說「NADH 用於異化、NADPH 用於同化」就是對的。</div>
+<p>還原電位差 ΔE°′ 和自由能的關係：<b>ΔG°′ ＝ －nFΔE°′</b>（n＝搬幾個電子，F＝96.5 kJ/V·mol）。ΔE°′ 為正（電子往「更想要電子」的地方流）→ ΔG°′ 為負 → 會自發。電子傳遞鏈就是讓電子從 NADH（很不想要電子）一路流到氧氣（最想要電子）。</p>
+<div class="eg"><b class="t">算算看（112-2 國考）</b>：乙醇＋NAD⁺ → 乙醛＋NADH，ΔE°′＝－0.123 V，搬 2 個電子。ΔG°′＝－2 × 96.5 ×（－0.123）≈ ＋23.7 kJ/mol——正值，標準狀態下不自發，要靠細胞裡把乙醛、NADH 一直移走才能進行。</div>
+
+<h3 id="h54">呼吸商：從 CO₂ 和 O₂ 看在燒什麼</h3>
+<p class="core">呼吸商 RQ＝產生的 CO₂ ÷ 用掉的 O₂：醣 1.0、蛋白質約 0.8、脂肪約 0.7。</p>
+<p>脂肪含氧少、氫多，燒的時候需要更多氧氣，所以 RQ 最低；醣類本身含氧多，RQ＝1。一般混合飲食約 0.8～0.85。酒精的 RQ 約 0.67。注意蛋白質的氮最後變成尿素排出，不是變成氮氣。每公克產能：醣、蛋白質約 4 大卡，脂肪約 9 大卡，酒精約 7 大卡。</p>
+<div class="quiz"><h3 class="qhead">本節國考題 <span class="cnt"></span><button class="t" data-test="1.5">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="114-2-3102-27"></div><div class="q" data-id="113-2-3102-48"></div><div class="q" data-id="112-2-3102-39"></div><div class="q" data-id="112-2-3102-40"></div><div class="q" data-id="112-1-3102-40"></div><div class="q" data-id="111-1-3102-40"></div></div></div>
+</section>
+
+<section class="sec" id="s6">
+<h2>本章重點整理</h2>
+<div class="sum"><b class="t">必背</b><ul>
+<li>酵素降低活化能，不改變 ΔG 和平衡；全酶＝脫輔基酵素＋輔因子；輔酶多來自 B 群。</li>
+<li>六大類：氧化還原、轉移、水解、裂解、異構、連接；去氫酶屬第 1 類，激酶屬第 2 類。</li>
+<li>Km：½Vmax 時的受質濃度，單位濃度，越小親和力越大；kcat/Km 單位 M⁻¹s⁻¹。</li>
+<li>競爭型 Km↑ Vmax 不變（y 軸相交）；非競爭型 Km 不變 Vmax↓（x 軸相交）；不競爭型都↓（平行）。</li>
+<li>調節：異位（快、可逆）、磷酸化（可逆）、酶原切割（不可逆）、改變酵素量（慢）。</li>
+<li>B1 TPP 去羧；B2 FAD；B3 NAD；B5 CoA；B6 PLP 轉胺、去羧、肝醣磷解酶；生物素羧化；葉酸＋B12 一個碳。</li>
+<li>丙酮酸去氫酶：B1、B2、B3、B5、硫辛酸（沒有 B6）。</li>
+<li>ΔG＜0 自發；ΔG°′＝－nFΔE°′；ATP 是能量貨幣；NADH 產能、NADPH 合成。RQ：醣 1.0、脂 0.7。</li>
+</ul></div>
+<h3 id="h61">讀完請自我檢查：我能不能……</h3>
+<ul class="dots">
+<li>用活化能的圖說明酵素為什麼不改變 ΔG？</li>
+<li>看到雙倒數圖，馬上說出是哪一種抑制劑？</li>
+<li>看到「去羧、羧化、轉胺、搬一個碳」，馬上說出要哪個維生素？</li>
+<li>說出升糖素讓哪些酵素磷酸化後打開、哪些關掉？</li>
+<li>說明 NADH 和 NADPH 分別送去哪裡？</li>
+</ul>
+</section>
+
+<button class="chtest" data-test="all">📝 做本章測驗（42 題，可選範圍、記錄成績）</button>
+<footer>內容依考選部營養師「生理學與生物化學」命題大綱與一般生化教科書整理，用詞以國考題為準；國考題與答案來自考選部試題及標準答案（含更正答案）。標「註」的題目請與老師確認。</footer>
+</main>
+<button class="lisfab" onclick="document.getElementById('lisBtn').click()" aria-label="從這裡開始聽讀">🎧 從這裡聽</button>
+<script>var CH_NO="01",CH_TITLE="第 1 章",D=[{"id": "115-2-3102-48", "s": "1.1", "l": "115-2 第 48 題", "t": "酵素的六大類", "q": "Alcohol dehydrogenase 可將 NAD+轉變為 NADH＋H+，此酵素屬於國際生物化學與分子生物學聯盟（international union of biochemistry and molecular biology, IUBMB）六大類酵素系統命名方法中的那一類？", "o": ["hydrolase", "transferase", "lyase", "oxidoreductase"], "a": "D", "e": "酒精去氫酶把氫（電子）交給 NAD⁺：氧化還原反應 → 氧化還原酶。", "x": ["A ✕ 水解酶加水切開", "B ✕ 轉移酶搬基團", "C ✕ 裂解酶不靠水解或氧化地切開", "D ✓ 氧化還原酶"], "w": "", "g": [["Alcohol dehydrogenase", "醇去氫酶"], ["NAD", "菸鹼醯胺腺嘌呤二核苷酸"], ["NADH", "還原態 NAD"], ["IUBMB", "國際生物化學與分子生物學聯盟"], ["hydrolase", "水解酶"], ["transferase", "轉移酶"], ["lyase", "裂解酶"], ["oxidoreductase", "氧化還原酶"]]}, {"id": "115-1-3102-46", "s": "1.1", "l": "115-1 第 46 題", "t": "同功酶", "q": "下列何者為胺基酸序列不盡相同，但可催化相同生化反應的酵素？", "o": ["coenzyme", "isozyme", "apoenzyme", "holoenzyme"], "a": "B", "e": "同功酶（isozyme）是胺基酸序列不完全相同、但催化同一個反應的酵素，例如乳酸去氫酶有五種同功酶。coenzyme 是輔酶；apoenzyme 是還沒有結合輔因子的酵素蛋白；holoenzyme 是結合輔因子後的完整酵素。", "x": ["A ✕ 輔酶", "B ✓ 同功酶", "C ✕ 脫輔基酵素", "D ✕ 全酶"], "w": "", "g": [["coenzyme", "輔酶"], ["isozyme", "同功酶"], ["apoenzyme", "脫輔基酵素"], ["holoenzyme", "全酶"]]}, {"id": "115-1-3102-49", "s": "1.1", "l": "115-1 第 49 題", "t": "蛋白質立體結構的鑑定方法", "q": "下列何種方法常用來鑑定酵素蛋白質分子的催化中心（active site）3D立體結構？", "o": ["雙能量X光吸收分析技術（DEXA）、液相層析–高解析度質譜儀（LC-MS）", "穿透式電子顯微鏡技術（TEM）、酵素免疫分析技術（ELISA）", "X光晶體繞射分析（X-ray crystallography）、核磁共振分析（NMR）", "磁振造影技術（MRI）、共軛焦顯微鏡技術（confocal microscopy）"], "a": "C", "e": "X 光晶體繞射和核磁共振可以解析到原子層級，是鑑定蛋白質立體結構與催化中心最常用的方法。", "x": ["A ✕ DEXA 測骨密度；質譜測分子量", "B ✕ 看不到原子層級結構", "C ✓", "D ✕ 用在影像、細胞觀察"], "w": "", "g": []}, {"id": "114-2-3102-49", "s": "1.1", "l": "114-2 第 49 題", "t": "酸鹼催化的胺基酸", "q": "下列何種胺基酸不能做為酵素執行酸／鹼催化（acid/base catalysis）時的活性中心（active site）？", "o": ["組胺酸（histidine）", "甲硫胺酸（methionine）", "天門冬胺酸（aspartic acid）", "離胺酸（lysine）"], "a": "B", "e": "酸鹼催化需要能接受或給出質子的側鏈，例如組胺酸（咪唑基）、天門冬胺酸與麩胺酸（羧基）、離胺酸（胺基）、半胱胺酸、酪胺酸。甲硫胺酸側鏈是硫醚，不易解離，不能做酸鹼催化。", "x": ["A ✕ 可以", "B ✓ 甲硫胺酸不行", "C ✕ 可以", "D ✕ 可以"], "w": "", "g": []}, {"id": "114-1-3102-50", "s": "1.1", "l": "114-1 第 50 題", "t": "溶菌酶的催化機制", "q": "溶菌酶（lysozyme）可分解革蘭氏細菌的肽聚醣（peptidoglycan）分子，該反應速率較不受下列何者的影響？", "o": ["受質構形改變（substrate distortion）", "共價催化作用（covalent catalysis）", "酸鹼催化作用（acids/bases catalysis）", "金屬離子催化作用（metal ion catalysis）"], "a": "D", "e": "溶菌酶用受質扭曲、共價催化、酸鹼催化（Glu35、Asp52）；不需要金屬離子。", "x": ["A ✕ 會用", "B ✕ 會用", "C ✕ 會用", "D ✓ 金屬離子催化"], "w": "", "g": []}, {"id": "113-2-3102-43", "s": "1.1", "l": "113-2 第 43 題", "t": "含硒的酵素", "q": "下列何者為含硒成分的metalloenzymes（含金屬離子的酵素）？", "o": ["Kinase", "Alcohol dehydrogenase", "Cytochrome oxidase", "Glutathione peroxidase"], "a": "D", "e": "穀胱甘肽過氧化酶的活性位含硒半胱胺酸。細胞色素氧化酶含鐵與銅；醇去氫酶含鋅；激酶需要鎂。", "x": ["A ✕ 需要鎂", "B ✕ 含鋅", "C ✕ 含鐵、銅", "D ✓ 含硒"], "w": "", "g": [["Kinase", "激酶"], ["Alcohol dehydrogenase", "醇去氫酶"], ["Cytochrome oxidase", "細胞色素氧化酶"], ["Glutathione peroxidase", "穀胱甘肽過氧化酶"]]}, {"id": "113-1-3102-30", "s": "1.1", "l": "113-1 第 30 題", "t": "酵素的組成", "q": "下列有關酵素的架構或組成分何者非蛋白質？", "o": ["Apoenzyme", "Coenzyme", "Holoenzyme", "Isoenzyme"], "a": "B", "e": "輔酶是非蛋白質的小分子；脫輔基酵素（蛋白質部分）＋輔酶＝全酶。", "x": ["A ✕ 脫輔基酵素是蛋白質", "B ✓ 輔酶不是蛋白質", "C ✕ 全酶包含蛋白質", "D ✕ 同功酶是蛋白質"], "w": "", "g": [["Apoenzyme", "脫輔基酵素"], ["Coenzyme", "輔酶"], ["Holoenzyme", "全酶"], ["Isoenzyme", "同功酶"]]}, {"id": "112-1-3102-39", "s": "1.1", "l": "112-1 第 39 題", "t": "酵素的特性", "q": "關於酵素的特性和作用，下列敘述何者錯誤？", "o": ["酵素可以加速反應的進行", "酵素的作用具有專一性", "酵素都是由蛋白質組成的", "酵素具有調節性"], "a": "C", "e": "有些酵素是 RNA（核酶，例：核糖體的 rRNA），不是全部都是蛋白質。", "x": ["A ✕ 正確", "B ✕ 正確", "C ✓ 錯誤：也有 RNA 酵素", "D ✕ 正確"], "w": "", "g": []}, {"id": "115-2-3102-40", "s": "1.2", "l": "115-2 第 40 題", "t": "影響酵素活性的因素", "q": "下列何種狀況之改變，對酵素活性的影響最小？", "o": ["pH 值", "溫度", "抑制劑的有無", "反應基質的濃度"], "a": "D", "e": "pH、溫度、抑制劑會改變酵素本身的狀態或活性；受質濃度只改變反應速率（受質飽和後就不再變），不改變酵素本身。", "x": ["A ✕ pH 影響大", "B ✕ 溫度影響大", "C ✕ 抑制劑影響大", "D ✓ 受質濃度"], "w": "受質濃度其實會影響反應速率；題意是指不改變酵素本身的活性，依考選部答案 D。", "g": []}, {"id": "115-1-3102-50", "s": "1.2", "l": "115-1 第 50 題", "t": "競爭型抑制劑", "q": "根據琥珀酸（succinate）的化學結構式（⁻OOC–CH₂–CH₂–COO⁻），下列何者最可能為琥珀酸去氫酶（succinate dehydrogenase）作用於琥珀酸的競爭型抑制劑（competitive inhibitor）？", "o": ["⁻OOC–CH₂–COO⁻", "CH₃–CO–COO⁻", "⁻OOC–CH₂–CH₂–CO–S–CoA", "⁻OOC–CH(OH)–CH₂–COO⁻"], "a": "A", "e": "選項 A 是丙二酸（malonate），結構和琥珀酸很像，只少一個 CH₂，可以佔住酵素的活性中心卻無法被脫氫，是琥珀酸去氫酶典型的競爭型抑制劑。B 是丙酮酸，C 是琥珀醯輔酶 A，D 是蘋果酸。", "x": ["A ✓ 丙二酸，長得像琥珀酸", "B ✕ 丙酮酸", "C ✕ 琥珀醯輔酶 A", "D ✕ 蘋果酸"], "w": "", "g": [["CO", "一氧化碳"], ["CoA", "輔酶 A"]]}, {"id": "114-2-3102-48", "s": "1.2", "l": "114-2 第 48 題", "t": "非競爭性抑制", "q": "在酵素動力學中，非競爭性抑制劑（noncompetitive inhibitor）對酵素反應的Vmax與Km影響為何？", "o": ["Vmax與Km都下降", "Vmax與Km都上升", "Vmax下降；Km不變", "Vmax不變；Km上升"], "a": "C", "e": "非競爭性抑制劑結合在活性位以外，不影響受質結合，所以 Km 不變；但降低了有作用的酵素量，Vmax 下降。競爭性抑制是 Km 上升、Vmax 不變。", "x": ["A ✕ 這是不競爭型（uncompetitive）", "B ✕", "C ✓", "D ✕ 這是競爭型"], "w": "", "g": [["Vmax", "最大反應速率"], ["Km", "米氏常數"]]}, {"id": "113-2-3102-49", "s": "1.2", "l": "113-2 第 49 題", "t": "催化效率的單位", "q": "酵素動力學利用kcat/Km來評估酵素的催化效率（catalytic efficiency）；kcat的單位是s⁻¹，Km的單位是mol/L，kcat/Km的單位為下列何者？", "o": ["係數沒有單位", "含量單位（mole）", "時間單位（sec）", "速率單位（M⁻¹s⁻¹）"], "a": "D", "e": "kcat 的單位是 s⁻¹，Km 的單位是 M，所以 kcat/Km 的單位是 M⁻¹s⁻¹，與二級反應速率常數相同。", "x": ["A ✕", "B ✕", "C ✕", "D ✓ M⁻¹s⁻¹"], "w": "", "g": [["kcat/Km", "催化效率"], ["kcat", "催化常數（轉換數）"], ["Km", "米氏常數"], ["mol/L", "莫耳／公升"]]}, {"id": "113-1-3102-49", "s": "1.2", "l": "113-1 第 49 題", "t": "Km 和 Vmax 的單位", "q": "酵素動力學最常用的公式是：V₀ ＝ Vmax［S］／（［S］＋ Km），關於 Km 與 Vmax 的單位說明，下列何者正確？", "o": ["Km 與 Vmax 都是係數，故沒有單位", "Km 與 Vmax 都是反應速率常數，單位都是 sec⁻¹", "Km 是反應基質的含量，如莫耳數 mmol", "只有 Km 是濃度單位，如 mol/L"], "a": "D", "e": "Km 是受質濃度（mol/L）；Vmax 是速率（濃度／時間），所以只有 Km 是濃度單位。", "x": ["A ✕ 兩者都有單位", "B ✕ 都不是速率常數", "C ✕ Km 是濃度，不是莫耳數", "D ✓"], "w": "卷公式是圖片，這裡改打成文字。", "g": [["Vmax", "最大反應速率"], ["Km", "米氏常數"], ["sec", "秒"], ["mmol", "毫莫耳"], ["mol/L", "莫耳／公升"]]}, {"id": "111-2-3102-26", "s": "1.2", "l": "111-2 第 26 題", "t": "競爭型抑制的雙倒數圖", "q": "當競爭型可逆抑制劑加入酵素催化反應，則 Lineweaver-Burk plot 的：", "o": ["X 軸截距不變", "直線斜率變小", "Y 軸截距不變", "維持原形"], "a": "C", "e": "競爭型抑制：Vmax 不變（Y 軸截距不變），Km 變大（X 軸截距變、斜率變大）。", "x": ["A ✕ X 軸截距會變（Km 改變）", "B ✕ 斜率變大", "C ✓ Y 軸截距不變", "D ✕ 圖會改變"], "w": "", "g": [["Lineweaver-Burk plot", "雙倒數圖"]]}, {"id": "115-1-3102-32", "s": "1.3", "l": "115-1 第 32 題", "t": "不可逆的酵素活性調控", "q": "下列調控酵素活性的方式，何者為不可逆的（irreversible）？", "o": ["異位調節（allosteric regulation）", "磷酸化修飾（phosphorylation modification）", "酶原（zymogen）的蛋白質裂解（proteolysis）", "不競爭型抑制劑（uncompetitive inhibitor）的結合"], "a": "C", "e": "酶原要切掉一段胜肽才會變成有活性的酵素，胜肽鍵切斷後無法接回去，是不可逆的。異位調節、磷酸化修飾和抑制劑的結合都可以逆轉。", "x": ["A ✕ 可逆", "B ✕ 可去磷酸化，可逆", "C ✓ 切斷胜肽鍵不可逆", "D ✕ 抑制劑可脫離，可逆"], "w": "", "g": []}, {"id": "114-2-3102-39", "s": "1.3", "l": "114-2 第 39 題", "t": "胰蛋白酶原的活化", "q": "Trypsinogen是如何轉變成活化型式的trypsin？", "o": ["與鈣離子結合後活化", "形成trypsinogen dimers後活化", "經enteropeptidase作用後活化", "經protein kinase磷酸化後活化"], "a": "C", "e": "胰蛋白酶原進入十二指腸後，由腸黏膜分泌的腸激酶（enteropeptidase）切下一段胜肽而活化成胰蛋白酶，再由胰蛋白酶活化其他蛋白酶原。這是酵素原經部分水解而活化的例子。", "x": ["A ✕", "B ✕", "C ✓ 腸激酶切開", "D ✕ 不是磷酸化"], "w": "", "g": [["Trypsinogen", "胰蛋白酶原"], ["trypsin", "胰蛋白酶"], ["trypsinogen dimers", "胰蛋白酶原二聚體"], ["enteropeptidase", "腸激酶"], ["protein kinase", "蛋白激酶"]]}, {"id": "113-1-3102-47", "s": "1.3", "l": "113-1 第 47 題", "t": "分辨胃蛋白酶和胰蛋白酶", "q": "實驗課上某生分別配製了胃蛋白酶（pepsin）與胰蛋白酶（trypsin）酵素溶液，但忘記標示酵素名稱。下列何者可最快速且經濟的方法，分辨此二酵素溶液？", "o": ["取適量酵素溶液與白蛋白進行水解反應1小時後，測量胺基酸產物種類", "取適量酵素溶液與白蛋白在pH=2條件下進行水解反應後，利用雙脲試劑（Biuret reagent）進行呈色反應和比較", "利用單株抗體的專一性進行抗體與酵素的免疫分析反應（ELISA）後，測量特定波長的吸光值", "取適量酵素溶液與白蛋白在37℃下進行水解反應後，利用比色法測量產物肽鏈（peptide）的呈色反應"], "a": "B", "e": "胃蛋白酶在 pH 2 有活性，胰蛋白酶沒有；在 pH 2 下水解後用雙縮脲試劑看蛋白質剩多少，就分得出來。", "x": ["A ✕ 太費時", "B ✓ 最快又便宜", "C ✕ 太貴", "D ✕ 兩個在中性下都可能分解，分不出來"], "w": "", "g": []}, {"id": "115-2-3102-26", "s": "1.4", "l": "115-2 第 26 題", "t": "丙酮酸去氫酶的輔酶", "q": "下列何者不是丙酮酸脫氫酶複合體（pyruvate dehydrogenase complex）催化反應所需的輔酶（coenzyme）？", "o": ["黃素腺嘌呤二核苷酸（flavin adenine dinucleotide, FAD）", "硫辛酸（lipoic acid）", "硫胺焦磷酸（thiamine pyrophosphate）", "吡哆醛磷酸（pyridoxal phosphate）"], "a": "D", "e": "丙酮酸去氫酶複合體要 5 種輔酶：TPP（B1）、硫辛酸、CoA（泛酸 B5）、FAD（B2）、NAD⁺（菸鹼酸 B3）。記法：「Tender Loving Care For Nancy」。PLP（B6）是轉胺酶用的。", "x": ["A ✕ FAD 需要", "B ✕ 硫辛酸需要", "C ✕ TPP 需要", "D ✓ PLP 不需要（轉胺酶才用）"], "w": "", "g": [["FAD", "黃素腺嘌呤二核苷酸"]]}, {"id": "115-1-3102-30", "s": "1.4", "l": "115-1 第 30 題", "t": "維生素 E 與溶血性貧血", "q": "下列何者具有保護細胞膜的作用，缺乏時易造成溶血性貧血（hemolytic anemia）？", "o": ["鈷胺素（cobalamin）", "視網醇（retinol）", "四氫葉酸（tetrahydrofolate）", "生育醇（tocopherol）"], "a": "D", "e": "生育醇（維生素 E）是脂溶性抗氧化劑，保護細胞膜上的多元不飽和脂肪酸不被氧化。缺乏時紅血球膜容易破裂，造成溶血性貧血，早產兒尤其常見。", "x": ["A ✕ 缺 B12 是巨球性貧血", "B ✕ 維生素 A 不是", "C ✕ 缺葉酸是巨球性貧血", "D ✓ 維生素 E 保護細胞膜"], "w": "", "g": []}, {"id": "115-1-3102-39", "s": "1.4", "l": "115-1 第 39 題", "t": "葉酸與維生素 B12 的單碳代謝", "q": "有關葉酸參與胺基酸代謝之敘述，下列何者正確？", "o": ["葉酸之輔酶結構上帶有多個麩醯胺酸（glutamine）單元，可與酵素緊密結合催化單碳分子轉移", "5-甲基四氫葉酸（5-methyltetrahydrofolate）需要維生素B12，輔助甲硫胺酸（methionine）合成", "維生素B12缺乏會影響四氫葉酸攜帶單碳原子，阻礙絲胺酸（serine）合成甘胺酸（glycine）之反應進行", "過多的維生素B2、葉酸、維生素B12易導致同半胱胺酸（homocysteine）累積，影響心血管健康狀態"], "a": "B", "e": "5-甲基四氫葉酸要把甲基交給同半胱胺酸生成甲硫胺酸，這個反應需要維生素 B12 當輔酶。A：葉酸輔酶帶的是多個麩胺酸，不是麩醯胺酸。C：絲胺酸轉成甘胺酸需要的是四氫葉酸與維生素 B6。D：是這些維生素「缺乏」才會讓同半胱胺酸累積。", "x": ["A ✕ 帶的是麩胺酸", "B ✓", "C ✕ 絲胺酸 → 甘胺酸要四氫葉酸與 B6", "D ✕ 這些維生素「缺乏」才會同半胱胺酸累積"], "w": "", "g": [["5-methyltetrahydrofolate", "5-甲基四氫葉酸"]]}, {"id": "114-2-4102-26", "s": "1.4", "l": "114-2 營養學 第 26 題", "t": "同半胱胺酸的轉硫作用", "q": "若甲硫胺酸（methionine）濃度已足夠人體需求時，甲硫胺酸會促使同半胱胺酸（homocysteine）進行轉硫作用形成半胱胺酸（cysteine），此過程中需要下列何種維生素擔任輔酶？", "o": ["葉酸", "維生素B12", "維生素B6", "維生素B2"], "a": "C", "e": "甲硫胺酸足夠時，同半胱胺酸走轉硫途徑：與絲胺酸經胱硫醚 β-合成酶形成胱硫醚，再由胱硫醚裂解酶產生半胱胺酸，兩步驟都需要 PLP（B6）。甲硫胺酸不足時則走再甲基化，需要葉酸與 B12。", "x": ["A ✕ 葉酸用在再甲基化", "B ✕ B12 用在再甲基化", "C ✓ B6", "D ✕"], "w": "", "g": []}, {"id": "114-2-3102-29", "s": "1.4", "l": "114-2 第 29 題", "t": "丙酮酸羧化酶的輔酶", "q": "哺乳動物進行糖質新生反應時，利用丙酮酸羧化酶（pyruvate carboxylase）催化丙酮酸合成草醯醋酸（oxaloacetate），此酵素需要何種輔酵素參與？", "o": ["核黃素腺嘌呤二核苷酸（flavin adenine dinucleotide, FAD）", "生物素（biotin）", "硫胺素焦磷酸（thiamin pyrophosphate, TPP）", "鈷胺素（cobalamin）"], "a": "B", "e": "羧化酶以生物素作為 CO₂ 的攜帶者，丙酮酸羧化酶、乙醯輔酶 A 羧化酶、丙醯輔酶 A 羧化酶都需要生物素。", "x": ["A ✕", "B ✓ 生物素", "C ✕ TPP 用在去羧", "D ✕"], "w": "", "g": [["FAD", "黃素腺嘌呤二核苷酸"], ["TPP", "硫胺焦磷酸"]]}, {"id": "114-2-3102-34", "s": "1.4", "l": "114-2 第 34 題", "t": "參與脂質代謝的維生素", "q": "參與脂質代謝途徑的維生素，下列敘述何者正確？", "o": ["泛酸以coenzyme A之輔酶型式參與，於細胞質中大量使用於脂肪酸氫化反應途徑", "維生素B12以methylcobalamin之輔酶型式，參與奇數碳脂肪酸代謝成succinyl-CoA", "propionyl-CoA carboxylase帶有生物素的酵素，參與奇數碳脂肪酸代謝途徑", "acyl-CoA dehydrogenase需維生素B2以FMN型式，參與脂肪酸之氧化作用"], "a": "C", "e": "奇數碳脂肪酸最後產生丙醯輔酶 A，經含生物素的丙醯輔酶 A 羧化酶轉成甲基丙二醯輔酶 A，再由需要腺苷鈷胺素（adenosylcobalamin，不是 methylcobalamin）的變位酶轉成琥珀醯輔酶 A。醯基輔酶 A 去氫酶用的是 FAD，不是 FMN。", "x": ["A ✕ 細胞質是做脂肪酸合成，不是氫化", "B ✕ 應為腺苷鈷胺素", "C ✓", "D ✕ 用的是 FAD，不是 FMN"], "w": "", "g": [["coenzyme A", "輔酶 A"], ["methylcobalamin", "甲鈷胺素"], ["succinyl-CoA", "琥珀醯輔酶 A"], ["propionyl-CoA carboxylase", "丙醯輔酶 A 羧化酶"], ["acyl-CoA dehydrogenase", "醯基輔酶 A 去氫酶"], ["FMN", "黃素單核苷酸"]]}, {"id": "114-2-3102-37", "s": "1.4", "l": "114-2 第 37 題", "t": "需要 PLP 的反應", "q": "下列代謝反應何者不需要pyridoxal phosphate作為輔酶？", "o": ["glutamate生成α-ketoglutarate", "histidine生成histamine", "glutamate生成γ-aminobutyrate", "arginine生成nitric acid"], "a": "D", "e": "轉胺、脫羧都需要 PLP：麩胺酸轉胺成 α-酮戊二酸、組胺酸脫羧成組織胺、麩胺酸脫羧成 GABA。精胺酸生成一氧化氮由一氧化氮合成酶催化，需要 NADPH、BH₄、FAD、FMN 等，不需 PLP。D 的 nitric acid 應是 nitric oxide。", "x": ["A ✕ 轉胺要 PLP", "B ✕ 去羧要 PLP", "C ✕ 去羧要 PLP", "D ✓ NOS 不用 PLP"], "w": "", "g": [["pyridoxal phosphate", "磷酸吡哆醛（PLP）"], ["glutamate", "麩胺酸"], ["α-ketoglutarate", "α-酮戊二酸"], ["histidine", "組胺酸"], ["histamine", "組織胺"], ["γ-aminobutyrate", "γ-胺基丁酸（GABA）"], ["arginine", "精胺酸"], ["nitric acid", "硝酸（題目原文如此，指一氧化氮）"]]}, {"id": "114-2-3102-46", "s": "1.4", "l": "114-2 第 46 題", "t": "胱硫醚合成酶的輔酶", "q": "Homocysteine經cystathionine synthase催化產生cystathionine時，需要下列何者作為輔酶？", "o": ["pyridoxal phosphate（PLP）", "nicotinamide adenine dinucleotide（NAD）", "thiamin pyrophosphate（TPP）", "flavin adenine dinucleotide（FAD）"], "a": "A", "e": "同半胱胺酸與絲胺酸經胱硫醚 β-合成酶縮合成胱硫醚，此酵素需要 PLP（維生素 B6）。所以 B6 缺乏也會使同半胱胺酸升高。", "x": ["A ✓ PLP（B6）", "B ✕", "C ✕", "D ✕"], "w": "", "g": [["Homocysteine", "同半胱胺酸"], ["cystathionine synthase", "胱硫醚合成酶"], ["cystathionine", "胱硫醚"], ["pyridoxal phosphate", "磷酸吡哆醛（PLP）"], ["PLP", "磷酸吡哆醛"], ["nicotinamide adenine dinucleotide", "菸鹼醯胺腺嘌呤二核苷酸"], ["NAD", "菸鹼醯胺腺嘌呤二核苷酸"], ["thiamin pyrophosphate", "硫胺焦磷酸（TPP）"], ["TPP", "硫胺焦磷酸"], ["flavin adenine dinucleotide", "黃素腺嘌呤二核苷酸"], ["FAD", "黃素腺嘌呤二核苷酸"]]}, {"id": "114-2-3102-47", "s": "1.4", "l": "114-2 第 47 題", "t": "評估維生素 B1 營養狀況的酵素", "q": "下列何種酵素可用來評估vitamin B 1的營養狀況？", "o": ["kynureninase", "formiminotransferase", "transketolase", "glutathione reductase"], "a": "C", "e": "轉酮醇酶（transketolase）以 TPP 為輔酶，測紅血球轉酮醇酶活性及加入 TPP 後的活化程度，可評估 B1 狀況。犬尿胺酸酶評估 B6；亞胺甲基轉移酶（FIGLU）評估葉酸；穀胱甘肽還原酶評估 B2。", "x": ["A ✕ 評估 B6", "B ✕ 評估葉酸", "C ✓ 評估 B1", "D ✕ 評估 B2"], "w": "", "g": [["vitamin B 1", "維生素 B1"], ["kynureninase", "犬尿胺酸酶"], ["formiminotransferase", "亞胺甲基轉移酶"], ["transketolase", "轉酮醇酶"], ["glutathione reductase", "穀胱甘肽還原酶"]]}, {"id": "114-2-3102-50", "s": "1.4", "l": "114-2 第 50 題", "t": "丙酮酸去氫酶複合體的輔酶", "q": "下列那些維生素參與丙酮酸去氫酶（pyruvate dehydrogenase）催化的反應？①B1　②B2　③niacin　④folate　⑤pantothenate　⑥B6　⑦lipoic acid", "o": ["①③④⑤⑥", "②③⑤⑥⑦", "①②④⑤⑦", "①②③⑤⑦"], "a": "D", "e": "丙酮酸去氫酶複合體需要 5 種輔因子：TPP（B1）、硫辛酸、輔酶 A（泛酸）、FAD（B2）、NAD⁺（菸鹼酸）。", "x": ["A ✕ 葉酸、B6 不需要", "B ✕ B6 不需要", "C ✕ 葉酸不需要", "D ✓ B1、B2、菸鹼酸、泛酸、硫辛酸"], "w": "", "g": [["niacin", "菸鹼酸"], ["folate", "葉酸"], ["pantothenate", "泛酸"], ["lipoic acid", "硫辛酸"]]}, {"id": "114-1-3102-26", "s": "1.4", "l": "114-1 第 26 題", "t": "肝醣磷解酶的輔酶", "q": "下列何者為活化glycogen phosphorylase所需的輔酶？", "o": ["thiamin pyrophosphate", "NADH", "pyridoxal phosphate", "methylcobalamin"], "a": "C", "e": "肝醣磷解酶需要磷酸吡哆醛（PLP，維生素 B6）。", "x": ["A ✕ TPP 是 B1，用在去羧", "B ✕", "C ✓ PLP", "D ✕ B12 用在甲基轉移"], "w": "", "g": [["glycogen phosphorylase", "肝醣磷解酶"], ["thiamin pyrophosphate", "硫胺焦磷酸（TPP）"], ["NADH", "還原態 NAD"], ["pyridoxal phosphate", "磷酸吡哆醛（PLP）"], ["methylcobalamin", "甲鈷胺素"]]}, {"id": "114-1-3102-49", "s": "1.4", "l": "114-1 第 49 題", "t": "羧化酶的輔酶", "q": "Propionyl-CoA carboxylase需要何種維生素作為輔酶？", "o": ["vitamin B₁", "vitamin B₂", "lipoic acid", "biotin"], "a": "D", "e": "羧化酶（加 CO₂）都需要生物素：丙醯輔酶 A 羧化酶、丙酮酸羧化酶、乙醯輔酶 A 羧化酶。", "x": ["A ✕", "B ✕", "C ✕", "D ✓ 生物素"], "w": "", "g": [["Propionyl-CoA carboxylase", "丙醯輔酶 A 羧化酶"], ["lipoic acid", "硫辛酸"], ["biotin", "生物素"]]}, {"id": "113-2-3102-28", "s": "1.4", "l": "113-2 第 28 題", "t": "維生素 A 與 D 的共同點", "q": "關於脂溶性維生素A與D的共同點，下列敘述何者錯誤？", "o": ["魚肝油中富含此兩種維生素", "在構造上皆屬於類異戊烯（isoprenoid）", "兩者皆有保護眼睛之功效", "兩者在細胞中皆有類似荷爾蒙之作用"], "a": "C", "e": "魚肝油同時富含維生素 A 與 D；兩者的活性形式（視網酸、骨化三醇）都經核受體調控基因，有類似荷爾蒙的作用。維生素 A 與視覺有關，維生素 D 沒有保護眼睛的功能。", "x": ["A ✕ 正確", "B ✕ 正確", "C ✓ 錯誤：維生素 D 不護眼", "D ✕ 正確"], "w": "", "g": []}, {"id": "113-2-3102-33", "s": "1.4", "l": "113-2 第 33 題", "t": "維生素 E 的再生", "q": "下列何者不參與維生素E氧化還原循環（redox cycle）？", "o": ["維生素B1", "維生素C", "穀胱甘肽（glutathione）", "硒（selenium）"], "a": "A", "e": "維生素 E 清除自由基後由維生素 C 還原再生，維生素 C 再由穀胱甘肽（及 NADPH）還原；硒是穀胱甘肽過氧化酶的成分。維生素 B1 不參與這個循環。", "x": ["A ✓ B1 不參與", "B ✕ 參與", "C ✕ 參與", "D ✕ 參與"], "w": "", "g": []}, {"id": "113-2-3102-34", "s": "1.4", "l": "113-2 第 34 題", "t": "維生素參與的代謝反應", "q": "關於維生素參與代謝的敘述，下列何者錯誤？", "o": ["Transketolase的活性可以用於評估維生素B1之營養狀況", "維生素B2參與glutathione peroxidase與glutathione reductase的反應，故對紅血球有抗氧化及保護之作用", "Pyruvate carboxylase需要biotin作為輔因子", "Niacin缺乏與乳酸症的發生有關"], "a": "D", "e": "依標準答案 D 錯。乳酸堆積與 B1 缺乏較直接相關（丙酮酸去氫酶需要 TPP），菸鹼酸缺乏則是癩皮病。B2 以 FAD 參與穀胱甘肽還原酶，維持紅血球的抗氧化能力；轉酮醇酶評估 B1；丙酮酸羧化酶需要生物素。", "x": ["A ✕ 正確", "B ✕ 正確", "C ✕ 正確", "D ✓ 錯誤：乳酸堆積與 B1 較相關"], "w": "", "g": [["Transketolase", "轉酮醇酶"], ["glutathione peroxidase", "穀胱甘肽過氧化酶"], ["glutathione reductase", "穀胱甘肽還原酶"], ["Pyruvate carboxylase", "丙酮酸羧化酶"], ["biotin", "生物素"], ["Niacin", "菸鹼酸"]]}, {"id": "113-2-3102-45", "s": "1.4", "l": "113-2 第 45 題", "t": "methotrexate 的作用", "q": "抗癌藥物methotrexate主要是抑制下列何種生化作用？", "o": ["二氫葉酸（dihydrofolate）還原作用（reduction）", "生育醇（tocopherol）還原作用（reduction）", "脂肪酸（fatty acid）氧化作用（oxidation）", "葡萄糖（glucose）氧化作用（oxidation）"], "a": "A", "e": "methotrexate 是葉酸類似物，抑制二氫葉酸還原酶，使四氫葉酸不足，胸腺嘧啶與嘌呤無法合成，抑制快速分裂的癌細胞。", "x": ["A ✓", "B ✕", "C ✕", "D ✕"], "w": "", "g": [["methotrexate", "甲胺喋呤（抗癌藥）"]]}, {"id": "113-1-3102-29", "s": "1.4", "l": "113-1 第 29 題", "t": "轉胺酶的輔酶", "q": "胺基酸代謝時需要下列何種物質作為轉胺酶（transaminase）的輔酶？", "o": ["NADH", "血基質（heme）", "鎂離子（magnesium ion）", "磷酸吡哆醛（pyridoxal phosphate）"], "a": "D", "e": "轉胺酶需要 B6 的活性型：磷酸吡哆醛（PLP）。", "x": ["A ✕", "B ✕", "C ✕", "D ✓ PLP"], "w": "", "g": [["NADH", "還原態 NAD"]]}, {"id": "112-1-3102-29", "s": "1.4", "l": "112-1 第 29 題", "t": "輔酶 A 的來源", "q": "輔酶 A（coenzyme A）的部分結構來自於下列何者？", "o": ["菸鹼酸（niacin）", "泛酸（pantothenic acid）", "硫辛酸（lipoic acid）", "葉酸（folic acid）"], "a": "B", "e": "輔酶 A 的結構含有泛酸（B5）。", "x": ["A ✕ 菸鹼酸做 NAD⁺", "B ✓ 泛酸", "C ✕ 硫辛酸是另一個輔因子", "D ✕ 葉酸做四氫葉酸"], "w": "", "g": [["coenzyme A", "輔酶 A"]]}, {"id": "112-1-3102-30", "s": "1.4", "l": "112-1 第 30 題", "t": "醣類代謝的輔因子", "q": "一般而言，何者是醣類代謝中最重要的酵素輔因子？", "o": ["Mg2+", "Fe2+", "Zn2+", "Cu2+"], "a": "A", "e": "醣類代謝裡很多激酶都要 ATP-Mg²⁺ 複合物，所以鎂最重要。", "x": ["A ✓ 鎂", "B ✕", "C ✕", "D ✕"], "w": "", "g": []}, {"id": "114-2-3102-27", "s": "1.5", "l": "114-2 第 27 題", "t": "同化作用與異化作用", "q": "下列何種生化代謝反應屬於anabolism？", "o": ["glycolysis", "glycogenolysis", "glycogenesis", "fatty acid beta oxidation"], "a": "C", "e": "同化作用（anabolism）是由小分子合成大分子、消耗能量。肝醣生成（glycogenesis）是由葡萄糖合成肝醣；糖解、肝醣分解、β-氧化都是異化作用。", "x": ["A ✕ 分解：異化", "B ✕ 分解：異化", "C ✓ 合成肝醣：同化", "D ✕ 分解：異化"], "w": "", "g": [["anabolism", "同化作用"], ["glycolysis", "糖解作用"], ["glycogenolysis", "肝醣分解"], ["glycogenesis", "肝醣生成"], ["fatty acid beta oxidation", "脂肪酸 β-氧化"]]}, {"id": "113-2-3102-48", "s": "1.5", "l": "113-2 第 48 題", "t": "需要消耗 ATP 的反應", "q": "下列何者生化淨反應需要消耗ATP？①異化分解（catabolism）　②同化合成（anabolism）　③肌肉收縮　④神經傳遞　⑤主動運輸（active transport）　⑥被動運輸（passive transport）", "o": ["①③④⑤", "②③④⑤", "①③④⑥", "②③④⑥"], "a": "B", "e": "同化作用、肌肉收縮、神經傳遞（恢復離子梯度、釋放神經傳遞物）、主動運輸都需要消耗 ATP。異化作用的淨結果是產生 ATP；被動運輸順著濃度梯度，不需 ATP。", "x": ["A ✕ 異化是產生 ATP", "B ✓", "C ✕ 被動運輸不用 ATP", "D ✕"], "w": "", "g": [["ATP", "三磷酸腺苷"]]}, {"id": "112-2-3102-39", "s": "1.5", "l": "112-2 第 39 題", "t": "NADH 和 NADPH 的角色", "q": "NADH 與 NADPH 皆可攜帶電子或還原力，二者在代謝過程所扮演的角色何者正確？", "o": ["NADH 用於同化合成，NADPH 用於異化分解產生 ATP", "NADH 用於異化分解產生 ATP，NADPH 用於同化合成", "兩者代謝角色無差異", "二者皆只能用於呼吸鏈產生 ATP"], "a": "B", "e": "NADH 把電子送去電子傳遞鏈產能（異化）；NADPH 用來合成（同化）。", "x": ["A ✕ 剛好相反", "B ✓", "C ✕ 有差異", "D ✕ NADPH 不進呼吸鏈"], "w": "", "g": [["NADH", "還原態 NAD"], ["NADPH", "還原態 NADP"], ["ATP", "三磷酸腺苷"]]}, {"id": "112-2-3102-40", "s": "1.5", "l": "112-2 第 40 題", "t": "自由能計算", "q": "酒精在肝細胞中氧化代謝的反應式為：C2H5OH + NAD+→CH3CHO + NADH + H+；此反應的還原電位變化 ΔE’0 = -0.123 V。已知反應自由能與電位之間的關係是 ΔG’0 = -nFΔE’0，其中 n= 2， F = 96.5 kJ/V/mol。已知 1 kcal = 4.18 kJ。計算此反應的 ΔG’0 自由能變化值約為多少？", "o": ["-99 kcal/mol", "23.7 kJ/mol", "99.1 kcal/mol", "-5.67 kcal/mol"], "a": "B", "e": "ΔG ＝ −nFΔE ＝ −2 × 96.5 × （−0.123）≈ ＋23.7 kJ/mol。", "x": ["A ✕ 單位與數值都不對", "B ✓ ＋23.7 kJ/mol", "C ✕", "D ✕ 正負號錯"], "w": "", "g": [["C2H5OH", "乙醇"], ["NAD", "菸鹼醯胺腺嘌呤二核苷酸"], ["CH3CHO", "乙醛"], ["NADH", "還原態 NAD"], ["kcal/mol", "大卡／莫耳"], ["kJ/mol", "千焦耳／莫耳"]]}, {"id": "112-1-3102-40", "s": "1.5", "l": "112-1 第 40 題", "t": "呼吸商", "q": "在人體內，關於熱量代謝的敘述，何者錯誤？", "o": ["葡萄糖在體內可完全氧化代謝為 H2O 和 CO2，產生 CO2 和消耗 O2 比為 1", "長鏈脂肪酸在體內可完全氧化代謝為 H2O 和 CO2，產生 CO2 和消耗 O2 比為 0.7", "胺基酸在體內可完全氧化代謝為 H2O、CO2 和 N2，產生 CO2 和消耗 O2 比為 0.8", "酒精在體內可完全氧化代謝為 H2O 和 CO2，產生 CO2 和消耗 O2 比為 0.66"], "a": "C", "e": "蛋白質的氮會變成尿素排出，不是 N₂。", "x": ["A ✕ 正確：葡萄糖 RQ＝1", "B ✕ 正確：脂肪約 0.7", "C ✓ 錯誤：氮以尿素排出，不是 N₂", "D ✕ 正確：酒精約 0.67"], "w": "", "g": [["CO2", "二氧化碳"]]}, {"id": "111-1-3102-40", "s": "1.5", "l": "111-1 第 40 題", "t": "ATP 的功能", "q": "關於 ATP 的敘述，下列何者正確？", "o": ["含有 3 個高能磷酸鍵", "用來驅動吸熱反應（endergonic reaction）", "用來維持體溫", "在生熱素（thermogenin or UCP1）存在下由 ATP synthase 合成"], "a": "B", "e": "ATP 水解放能，用來推動需要能量的吸熱（耗能）反應。", "x": ["A ✕ 只有 2 個高能磷酸鍵", "B ✓ 驅動耗能反應", "C ✕ 體溫主要是代謝的副產熱", "D ✕ 生熱素（UCP1）讓氫離子漏掉，ATP 反而做不出來"], "w": "", "g": [["ATP", "三磷酸腺苷"], ["ATP synthase", "ATP 合成酶"]]}],GL={"enzyme": {"t": "酵素 enzyme", "d": "身體裡的「催化劑」：讓化學反應變快，自己用完還在。", "w": "細胞內各處、消化道、血液都有；每條代謝路徑都是一串酵素。", "f": "降低活化能，讓體溫下就能快速反應；不改變反應最後的平衡。", "e": "唾液澱粉酶讓饅頭越嚼越甜。", "n": "英文 enzyme 來自希臘文「在酵母裡」，因為最早是在酵母發酵中發現。", "m": "名字多半是「受質＋反應＋ase」。", "en": "enzyme|酵素;catalyst|催化劑;ribozyme|核酶"}, "ea": {"t": "活化能 activation energy", "d": "反應開始前要先爬過的「能量山」。", "f": "山越高反應越慢；酵素開隧道把山變矮。", "e": "火柴要先摩擦（給活化能）才會燒起來。", "m": "酵素改「山高」（活化能），不改「起點和終點」（ΔG）。", "en": "activation energy|活化能;transition state|過渡態"}, "active": {"t": "活性部位 active site", "d": "酵素上專門抓受質、進行反應的凹槽。", "w": "酵素蛋白質表面，由幾個關鍵胺基酸圍成。", "f": "形狀和電荷配合受質；裡面的胺基酸幫忙給或接質子、暫時接上受質。", "e": "競爭型抑制劑就是來搶這個位子。", "en": "active site|活性部位;substrate|受質;enzyme-substrate complex|酵素受質複合物"}, "induced": {"t": "誘導契合 induced fit", "d": "受質靠近時，酵素會變形把受質包得更緊。", "f": "讓結合更緊、更專一，也幫忙把受質扭成接近產物的樣子。", "e": "像手套：手伸進去後手套才貼合手形。", "n": "「誘導」＝受質引發，「契合」＝貼合。", "en": "induced fit|誘導契合;lock-and-key model|鎖鑰模型"}, "apo": {"t": "脫輔基酵素 apoenzyme", "d": "酵素的蛋白質部分，少了輔因子時沒有活性。", "f": "加上輔因子變成全酶才能工作。", "e": "沒有 TPP 的丙酮酸去氫酶。", "n": "apo＝分開、缺少；holo＝完整。", "m": "脫輔基酵素＋輔因子＝全酶。", "en": "apoenzyme|脫輔基酵素;holoenzyme|全酶;cofactor|輔因子;prosthetic group|輔基"}, "coenzyme": {"t": "輔酶 coenzyme", "d": "幫酵素工作的有機小分子，大多由 B 群維生素做成。", "f": "搬運電子、氫、醯基、一個碳等，反應後再被別的反應還原回來。", "e": "NAD⁺ 接走電子變 NADH，送到粒線體再變回 NAD⁺。", "m": "輔酶＝有機；金屬離子不是輔酶，但都是輔因子。", "en": "coenzyme|輔酶;cofactor|輔因子;vitamin|維生素"}, "isozyme": {"t": "同功酶 isozyme", "d": "長得不一樣（胺基酸序列不同）、做同一件事的酵素。", "w": "不同組織有不同的型，例如心臟和骨骼肌的乳酸去氫酶不同。", "f": "讓不同器官依需要調整速度；臨床上可判斷是哪個器官受傷。", "e": "CK-MB 升高 → 心肌受損。", "n": "iso＝相同，「同功」＝功能相同。", "en": "isozyme|同功酶;isoenzyme|同功酶;lactate dehydrogenase|乳酸去氫酶;creatine kinase|肌酸激酶"}, "km": {"t": "Km 米氏常數", "d": "反應速率到達最大值一半時的受質濃度。", "f": "代表酵素對受質的親和力：Km 越小越容易抓住受質。", "e": "己糖激酶 Km 很低（血糖低也能抓），葡萄糖激酶 Km 高（血糖高才忙）。", "n": "以 Michaelis 命名。", "m": "Km 小＝愛得深；單位是濃度 mol/L。", "en": "Michaelis constant|米氏常數;Michaelis-Menten equation|米氏方程式;affinity|親和力"}, "vmax": {"t": "Vmax 最大反應速率", "d": "所有酵素都忙滿時的反應速率。", "f": "和酵素的量成正比；單位是濃度／時間。", "e": "店員全部都在結帳時的最快速度。", "m": "非競爭型抑制劑讓 Vmax 下降。", "en": "maximum velocity|最大反應速率;turnover number|轉換數;catalytic efficiency|催化效率"}, "comp": {"t": "競爭型抑制 competitive inhibition", "d": "抑制劑長得像受質，跑去搶活性部位。", "f": "Km 變大、Vmax 不變；加大量受質可以贏回來。", "e": "丙二酸抑制琥珀酸去氫酶；statin 抑制 HMG-CoA 還原酶；methotrexate 抑制二氫葉酸還原酶。", "m": "雙倒數圖的線交在 y 軸。", "en": "competitive inhibitor|競爭型抑制劑;malonate|丙二酸;Lineweaver-Burk plot|雙倒數圖"}, "noncomp": {"t": "非競爭型抑制 noncompetitive inhibition", "d": "抑制劑坐在活性部位以外的地方，讓酵素變慢。", "f": "Km 不變、Vmax 下降；加再多受質也救不回來。", "m": "雙倒數圖的線交在 x 軸。", "en": "noncompetitive inhibitor|非競爭型抑制劑;uncompetitive inhibitor|不競爭型抑制劑;irreversible inhibitor|不可逆抑制劑"}, "allo": {"t": "異位調節 allosteric regulation", "d": "小分子坐在活性部位以外的「調節部位」，改變酵素形狀。", "f": "可以活化或抑制，作用快、可逆；常見於路徑的限速酶。", "e": "ATP 多時抑制磷酸果糖激酶-1，AMP 多時活化它。", "n": "allo＝其他，steric＝空間：在「別的位置」作用。", "m": "回饋抑制是異位調節最常見的形式。", "en": "allosteric|異位（變構）;feedback inhibition|回饋抑制;rate-limiting enzyme|限速酶"}, "phos": {"t": "磷酸化 phosphorylation", "d": "把磷酸接到酵素上當開關。", "w": "接在絲胺酸、蘇胺酸或酪胺酸上。", "f": "激酶接上、磷酸酶拿掉；由激素（升糖素、胰島素）控制。", "e": "升糖素 → cAMP → PKA → 肝醣磷解酶磷酸化（打開）、肝醣合成酶磷酸化（關掉）。", "m": "餓的時候磷酸化：分解開、合成關。", "en": "phosphorylation|磷酸化;kinase|激酶;phosphatase|磷酸酶;protein kinase A|蛋白激酶 A;covalent modification|共價修飾"}, "zymogen": {"t": "酶原 zymogen", "d": "還沒有活性的酵素「前身」，切掉一段才活化。", "w": "胰臟的消化酵素、胃蛋白酶原、凝血因子。", "f": "避免酵素在不該作用的地方作用（例如消化胰臟自己）。", "e": "胰蛋白酶原被腸激酶切開成胰蛋白酶。", "m": "酶原活化是不可逆的。", "en": "zymogen|酶原;proenzyme|酶原;trypsinogen|胰蛋白酶原;enteropeptidase|腸激酶"}, "tpp": {"t": "TPP 硫胺焦磷酸", "d": "維生素 B1 的活性形式。", "f": "α-酮酸的氧化去羧（丙酮酸、α-酮戊二酸、支鏈 α-酮酸去氫酶），以及轉酮醇酶。", "e": "酗酒缺 B1 → 丙酮酸代謝卡住 → 乳酸中毒、腳氣病。", "m": "去羧（α-酮酸）找 B1。", "en": "thiamin pyrophosphate|硫胺焦磷酸;thiamin|硫胺素;transketolase|轉酮醇酶"}, "fad": {"t": "FAD／FMN", "d": "維生素 B2（核黃素）做成的電子搬運工。", "f": "接 2 個氫變成 FADH₂，送電子到電子傳遞鏈（約 1.5 ATP）。", "e": "琥珀酸去氫酶、醯基輔酶 A 去氫酶、穀胱甘肽還原酶都用 FAD。", "m": "評估 B2：紅血球穀胱甘肽還原酶。", "en": "flavin adenine dinucleotide|黃素腺嘌呤二核苷酸;flavin mononucleotide|黃素單核苷酸;riboflavin|核黃素"}, "nad": {"t": "NAD⁺／NADH", "d": "菸鹼酸做成的電子搬運工。", "f": "從燃料接走電子變 NADH，送到電子傳遞鏈換 ATP（約 2.5 ATP）。", "e": "糖解、檸檬酸循環、β-氧化都產生 NADH。", "m": "NADH 拿去換錢（產能）。", "en": "nicotinamide adenine dinucleotide|菸鹼醯胺腺嘌呤二核苷酸;niacin|菸鹼酸;dehydrogenase|去氫酶"}, "nadph": {"t": "NADPH", "d": "比 NADH 多一個磷酸的電子搬運工，專門給「合成」用。", "w": "主要由五碳醣磷酸路徑（G6PD）和蘋果酸酶產生。", "f": "合成脂肪酸、膽固醇；讓穀胱甘肽保持還原態（保護紅血球）。", "e": "蠶豆症（G6PD 缺乏）→ NADPH 不夠 → 紅血球容易溶血。", "m": "NADPH 拿去蓋房子（合成、抗氧化）。", "en": "NADPH|還原態菸鹼醯胺腺嘌呤二核苷酸磷酸;glucose-6-phosphate dehydrogenase|葡萄糖-6-磷酸去氫酶;malic enzyme|蘋果酸酶"}, "coa": {"t": "輔酶 A coenzyme A", "d": "泛酸（B5）做成的「醯基搬運工」。", "f": "用 –SH 接住乙醯基等醯基，變成乙醯輔酶 A、脂醯輔酶 A。", "e": "丙酮酸去氫酶做出乙醯輔酶 A；脂肪酸合成酶上的 ACP 也來自泛酸。", "m": "CoA 的 A 是 acyl（醯基）。", "en": "coenzyme A|輔酶 A;pantothenic acid|泛酸;acetyl-CoA|乙醯輔酶 A;acyl carrier protein|醯基載體蛋白"}, "plp": {"t": "PLP 磷酸吡哆醛", "d": "維生素 B6 的活性形式。", "f": "胺基酸的轉胺、去羧、轉硫；也是肝醣磷解酶的輔酶。", "e": "ALT、AST 轉胺酶；麩胺酸 → GABA；組胺酸 → 組織胺；同半胱胺酸 → 胱硫醚。", "m": "胺基酸的事找 B6；精胺酸做一氧化氮不用 PLP。", "en": "pyridoxal phosphate|磷酸吡哆醛;pyridoxine|吡哆醇;transaminase|轉胺酶;decarboxylase|去羧酶"}, "biotin": {"t": "生物素 biotin", "d": "維生素 B7，專門幫酵素「加 CO₂」。", "f": "所有羧化酶的輔酶。", "e": "丙酮酸羧化酶（糖質新生）、乙醯輔酶 A 羧化酶（脂肪酸合成）、丙醯輔酶 A 羧化酶（奇數碳脂肪酸）。", "m": "羧化＝生物素。生雞蛋白的抗生物素蛋白會抓住它。", "en": "biotin|生物素;carboxylase|羧化酶;pyruvate carboxylase|丙酮酸羧化酶;avidin|抗生物素蛋白"}, "thf": {"t": "四氫葉酸 THF", "d": "葉酸的活性形式，負責搬「一個碳」。", "f": "做胸苷酸（dTMP）和嘌呤；5-甲基 THF 經 B12 把甲基交給同半胱胺酸。", "e": "缺葉酸或 B12 → 巨球性貧血；methotrexate 抑制二氫葉酸還原酶。", "m": "葉酸結構帶多個麩胺酸（不是麩醯胺酸）。", "en": "tetrahydrofolate|四氫葉酸;folate|葉酸;cobalamin|鈷胺素;homocysteine|同半胱胺酸;methotrexate|甲胺喋呤"}, "dg": {"t": "自由能變化 ΔG", "d": "反應前後「可用能量」的差。", "f": "ΔG＜0 會自己發生（放能）；ΔG＞0 要外加能量（吸能）。", "e": "葡萄糖氧化 ΔG 很負；用胺基酸接成蛋白質 ΔG 為正，要 ATP 幫忙。", "m": "ΔG°′＝－nFΔE°′；ΔG 管「會不會」，酵素管「多快」。", "en": "free energy|自由能;exergonic|放能;endergonic|吸能;equilibrium|平衡"}, "atp": {"t": "ATP 三磷酸腺苷", "d": "細胞的「能量零錢」。", "f": "水解成 ADP＋Pi 放出約 7.3 kcal/mol，推動耗能反應、肌肉收縮、主動運輸。", "e": "短跑前幾秒先用磷酸肌酸補 ATP。", "m": "ATP 是傳遞者不是倉庫；倉庫是脂肪和肝醣。", "en": "adenosine triphosphate|三磷酸腺苷;creatine phosphate|磷酸肌酸;coupled reaction|偶聯反應"}, "slp": {"t": "受質層次磷酸化", "d": "高能化合物直接把磷酸交給 ADP，做出 ATP。", "f": "不需要氧氣和粒線體；糖解有 2 步、檸檬酸循環有 1 步（做 GTP）。", "e": "紅血球沒有粒線體，只能靠這種方式做 ATP。", "m": "另一種是氧化磷酸化（電子傳遞鏈，量最多）。", "en": "substrate-level phosphorylation|受質層次磷酸化;oxidative phosphorylation|氧化磷酸化;phosphoenolpyruvate|磷酸烯醇丙酮酸"}},IDX={"acp": "5de0048452", "adp": "6f09695604", "alt": "31d030c616", "amp": "3b7cc3743d", "ast": "fe31a111ee", "atp": "0fbae538fe", "atp synthase": "64ae92d176", "atp-mg": "bcf077b9bb", "alcohol dehydrogenase": "484c25c873", "apoenzyme": "fce0ef7cab", "asp52": "e9b1e8896a", "biuret reagent": "77b42dcd34", "ch3cho": "065473c552", "ck-mb": "cc007faa07", "co": "66993255ff", "coa": "dcf6225dee", "coenzyme": "fabae8e544", "cytochrome oxidase": "a2a61fc678", "dexa": "c6657f86ae", "elisa": "97e1ec714d", "fad": "ece3b16d15", "figlu": "b1035b1cc3", "fmn": "4bec79714b", "gaba": "2e5945c2dd", "gtp": "65dceb0acd", "glu35": "e75b37db49", "glutathione peroxidase": "cbca1c87f7", "hmg-coa": "05f5f34d61", "holoenzyme": "e0b6c7748d", "homocysteine": "3c01f3f440", "iubmb": "0abf50abf3", "isoenzyme": "aeb7609f6d", "kinase": "d566c7267a", "km": "5d2199741c", "lc-ms": "568d4837ec", "lineweaver-burk plot": "a860dff548", "mri": "49d498b329", "michaelis": "61a0543e99", "michaelis constant": "df0a8580ad", "michaelis-menten equation": "a4f147f4d3", "nad": "7e898d89c7", "nadh": "9684ca2ab1", "nadph": "a3df9b09ef", "nmr": "fb2d6034c9", "nos": "563a033e0c", "niacin": "0f6c1ab6ac", "pka": "38ecefb428", "plp": "1fe124993c", "pi": "127125672f", "propionyl-coa carboxylase": "3644a47435", "pyruvate carboxylase": "5ca02d4f59", "rna": "1b0ca5c639", "rq": "a9962747bf", "tem": "68e0236a52", "thf": "2dc6adb6d3", "tpp": "f36d879b22", "tender loving care for nancy": "931fe924a9", "transketolase": "9b03791a33", "trypsinogen": "a0bb2a281e", "vmax": "f9ff6502f0", "x-ray crystallography": "07a85835fb", "acetyl-coa": "19f164fcf7", "acid-base catalysis": "ebc37a41e4", "acid/base catalysis": "d634d30bf5", "acids/bases catalysis": "7c19d49712", "activation energy": "7af21dd3e3", "active site": "6868f8ecbe", "active transport": "5efdcc14ea", "acyl": "73250dc2f3", "acyl carrier protein": "c63e9cb0eb", "acyl-coa dehydrogenase": "b13ccbbbfa", "adenosine triphosphate": "3212aafe5c", "adenosylcobalamin": "6e9837ddf6", "affinity": "1474047fb0", "allo": "ce92c299bb", "allosteric": "5a471590ff", "allosteric regulation": "8b024af4d6", "anabolism": "4b1da06632", "apo": "b89d50982a", "arginine": "9a1407676e", "ase": "8ea3b58eb8", "aspartic acid": "0929ed8041", "avidin": "9504c4fcdf", "biotin": "3121dc8f0c", "camp": "b619bc7fb7", "carboxylase": "9bb871531c", "catabolism": "8aeafa7590", "catalyst": "3e00226a75", "catalytic efficiency": "b59940b9e3", "cobalamin": "deda70353d", "coenzyme a": "6c8f776e0e", "cofactor": "f89ed0d19f", "competitive": "14f4aeb5be", "competitive inhibitor": "9793c05e93", "confocal microscopy": "f7f38168d7", "coupled reaction": "433a38c405", "covalent catalysis": "c6079d2aea", "covalent modification": "bc14ef941e", "creatine kinase": "e8e0f502f5", "creatine phosphate": "02bce3bc22", "cystathionine": "d758d5710a", "cystathionine synthase": "3ed665488c", "cysteine": "3ec90ee7bd", "dtmp": "903a7210b0", "decarboxylase": "03a5ded12a", "dehydrogenase": "4cb12ec6a6", "dihydrofolate": "431ebf49b1", "endergonic": "5ca586d47b", "endergonic reaction": "09ce05d76f", "enteropeptidase": "6d51df56d7", "enzyme": "a4113cefc3", "enzyme-substrate complex": "7fbe2c96fa", "equilibrium": "3e8f57ef55", "exergonic": "92613c8607", "fatty acid": "8b0bc5e34c", "fatty acid beta oxidation": "ac3da6d28c", "feedback inhibition": "9de837f0ad", "flavin adenine dinucleotide": "72b7af97a8", "flavin adenine dinucleotide, fad": "fa8b0ea888", "flavin mononucleotide": "4bd5933ebc", "folate": "1ef26f61d1", "folic acid": "5471bbbf1d", "formiminotransferase": "85813a8eb0", "free energy": "4bee709362", "free energy change": "dae4354406", "glucose": "28c2106b9e", "glucose-6-phosphate dehydrogenase": "0634620ea9", "glutamate": "12ea2245c0", "glutamine": "f91e23557b", "glutathione": "b745d21b8f", "glutathione reductase": "7198cf8bf7", "glycine": "3a778f248f", "glycogen phosphorylase": "97818b6005", "glycogenesis": "a370797856", "glycogenolysis": "6aa9885856", "glycolysis": "c635660cc3", "heme": "3403515154", "hemolytic anemia": "f81d2a4eee", "histamine": "7035582d11", "histidine": "77d85f9928", "holo": "34a60f45f2", "hydrolase": "c1e420d104", "induced fit": "244879a005", "induced fit model": "4d9c784729", "international union of biochemistry and molecular biology, iubmb": "34c182eaf8", "irreversible": "7e6e4eb3ff", "irreversible inhibitor": "c2330f87eb", "iso": "e906ec779a", "isomerase": "15eef8a852", "isoprenoid": "68b0e8c4ef", "isozyme": "12e1ff12a9", "kj": "9dd31d2afc", "kj/v/mol": "fa80ad6676", "kj/mol": "9b4d1a5702", "kcal": "a79e04e7ec", "kcal/mol": "db00a076d9", "kcat": "bcec8a309d", "kcat/km": "1f5f78510f", "kynureninase": "ac88958a1b", "lactate dehydrogenase": "0284e17da8", "ligase": "df3c791306", "lipoic acid": "08d2b85752", "lock-and-key model": "2a734ae112", "lyase": "55d284a8c1", "lysine": "183c564fc4", "lysozyme": "1e32ceab03", "magnesium ion": "3a779623a0", "malic enzyme": "8135dc557c", "malonate": "db852d7cc3", "maximum velocity": "fc7e91391c", "metal ion catalysis": "ca790bce0a", "metalloenzyme": "26dbf55157", "metalloenzymes": "ada7925d0d", "methionine": "3d2f71c3aa", "methotrexate": "934f11095e", "methylcobalamin": "34e459fcf7", "methyltetrahydrofolate": "ac6f4f595b", "mmol": "b4e67e9be4", "mol/l": "e08dca1a38", "mole": "fc66df1287", "nfδe": "05b7e39ab9", "nfδe’0": "28b49d4d62", "nicotinamide adenine dinucleotide": "1cfc5183d6", "nitric acid": "53b57cbb71", "nitric oxide": "34d8dfd699", "noncompetitive": "c0af62798b", "noncompetitive inhibitor": "e406a04be7", "oxaloacetate": "765dc7900b", "oxidation": "413f3a95ae", "oxidative phosphorylation": "07244d4d7b", "oxidoreductase": "65473a8b49", "ph": "6ada6432db", "ph 2": "febdf898ac", "pantothenate": "70d3827a4e", "pantothenic acid": "a7b1d6c5b2", "passive transport": "3aebf2a123", "pepsin": "6c79cf719e", "peptide": "4fb6c9b45d", "peptidoglycan": "92700383ce", "phosphatase": "2d0303975d", "phosphoenolpyruvate": "8c3d5121be", "phosphorylation": "fe9546701d", "phosphorylation modification": "10d392bbf5", "proenzyme": "af6ce0f07e", "prosthetic group": "1654941c6a", "protein kinase": "8d1774218e", "protein kinase a": "959d76c7a2", "proteolysis": "4a29ae594f", "pyridoxal phosphate": "df6cb350d0", "pyridoxine": "7ea61161d1", "pyruvate dehydrogenase": "ea9f1f12a3", "pyruvate dehydrogenase complex": "4cd75c6065", "rrna": "dcb5617205", "rate-limiting enzyme": "466f6309e5", "redox cycle": "3320445948", "reduction": "9477e24c78", "retinol": "33e955b37e", "riboflavin": "a249a5b317", "ribozyme": "1d98c78fe4", "sec": "783e8e29e6", "sec⁻": "fcff86d5e5", "selenium": "8e00596ad8", "serine": "a693d51661", "statin": "1ca021554f", "steric": "a208c4fcb5", "substrate": "3afcd8da45", "substrate distortion": "866f62d3aa", "substrate-level phosphorylation": "a17b35e971", "succinate": "50ef4409df", "succinate dehydrogenase": "dbd7d93c1f", "succinyl-coa": "0f8fdd65e9", "synthetase": "b1e2f4b285", "tetrahydrofolate": "e770fcbc4c", "thermogenin or ucp1": "73867e5f32", "thiamin": "5ba9bd903c", "thiamin pyrophosphate": "be1a907ae5", "thiamin pyrophosphate, tpp": "7bdaa266a3", "thiamine pyrophosphate": "5d6e0f6f7d", "tocopherol": "c725bd1c5c", "transaminase": "523354f562", "transferase": "79c0ea2232", "transition state": "a7dcccc68c", "trypsin": "0753b8fc9a", "trypsinogen dimers": "7586e07fb2", "turnover number": "6781586426", "uncompetitive": "6663361737", "uncompetitive inhibitor": "9edbd7791e", "vitamin": "b34c018582", "vitamin b 1": "58883ae5ef", "vitamin b₁": "58883ae5ef", "vitamin b₂": "7ef4de86db", "zymogen": "0741be083a", "α-ketoglutarate": "9cf3624fa7", "γ-aminobutyrate": "f854c2d299"},SECN={"1.1": "酵素的本質、組成與分類", "1.2": "酵素動力學與抑制劑", "1.3": "酵素活性的調節", "1.4": "維生素與輔酶", "1.5": "生物能量學"};
+/* 生化導讀共用：名詞小卡、英文發音、每節國考題（作答＋紀錄）、本章測驗 */
+var L='ABCD',M={};D.forEach(function(d){M[d.id]=d});
+var KEY='bio-'+CH_NO,S={},W={},H=[];
+try{S=JSON.parse(localStorage.getItem(KEY)||'{}');W=JSON.parse(localStorage.getItem(KEY+'-last')||'{}');H=JSON.parse(localStorage.getItem(KEY+'-tests')||'[]')}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S));localStorage.setItem(KEY+'-last',JSON.stringify(W));localStorage.setItem(KEY+'-tests',JSON.stringify(H))}catch(e){}}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+
+/* ---------- 英文發音（預錄音檔，第一次用時才下載） ---------- */
+var RUN=/[A-Za-zα-ωΔ][A-Za-z0-9α-ωΔ'’\-,:\/\.₀-₉⁰-⁹⁺⁻]*(?:\s[A-Za-z0-9α-ωΔ][A-Za-z0-9α-ωΔ'’\-,:\/\.₀-₉⁰-⁹⁺⁻]*)*/g;
+function trimRun(w){return w.replace(/^[\s,.:\/\-]+|[\s,.:\/\-]+$/g,'')}
+function enw(s){s=String(s);var out='',last=0;s.replace(RUN,function(m,i){var w=trimRun(m),j=i+m.indexOf(w),k=IDX[w.toLowerCase()];
+  if(!k||!w)return m;out+=esc(s.slice(last,j+w.length))+'<button class="sp" data-k="'+k+'" aria-label="發音">🔊<\/button>';last=j+w.length;return m});return out+esc(s.slice(last))}
+var audState=0,audWait=[],curA=null;
+function loadAud(cb){if(window.BIO_AUD&&BIO_AUD[CH_NO])return cb&&cb();if(cb)audWait.push(cb);if(audState)return;audState=1;var sc=document.createElement('script');sc.src='bio_aud_'+CH_NO+'.js';
+  sc.onload=function(){var w=audWait;audWait=[];w.forEach(function(f){f()})};sc.onerror=function(){audState=0;var w=audWait;audWait=[];w.forEach(function(f){f(true)})};document.head.appendChild(sc)}
+function playKey(k,btn,done){loadAud(function(){var A=window.BIO_AUD&&BIO_AUD[CH_NO],b=A&&A[k];
+  if(!b){if(done)done();return}try{if(curA)curA.pause()}catch(e){}var a=new Audio('data:audio/mpeg;base64,'+b);curA=a;if(btn)btn.classList.add('play');
+  var fin=function(){if(btn)btn.classList.remove('play');if(done){var d=done;done=null;d()}};a.onended=a.onerror=fin;var p=a.play();if(p&&p.catch)p.catch(fin)})}
+/* 內文的 <i class="en-term"> 和 名詞小卡英文：加上 🔊 */
+function addSay(root){(root||document).querySelectorAll('i.en-term').forEach(function(el){if(el.dataset.done)return;el.dataset.done=1;el.innerHTML=enw(el.textContent)})}
+
+/* ---------- 名詞小卡 ---------- */
+var sheet=document.createElement('div');sheet.id='glsheet';sheet.innerHTML='<div class="glbox"><button class="glx" aria-label="關閉">✕<\/button><div class="glin"><\/div><\/div>';document.body.appendChild(sheet);
+var GLAB=[['d','白話','n1'],['w','在哪裡','n2'],['f','做什麼','n3'],['e','例子','n4'],['n','名稱由來','n5'],['m','記法','n7']];
+function openGl(id){var g=GL[id];if(!g)return;var h='<div class="glt">'+esc(g.t)+'<\/div>';
+  GLAB.forEach(function(x){if(g[x[0]])h+='<div class="glrow"><span class="gllab '+x[2]+'">'+x[1]+'<\/span><div>'+enw(g[x[0]])+'<\/div><\/div>'});
+  if(g.en){h+='<div class="glrow"><span class="gllab n8">國考英文<\/span><div class="saybar">'+g.en.split(';').map(function(p){var a=p.split('|'),k=IDX[a[0].toLowerCase()];
+    return '<button class="say"'+(k?' data-k="'+k+'"':'')+'>'+esc(a[0])+(k?' 🔊':'')+' <small class="sayzh">'+esc(a[1]||'')+'<\/small><\/button>'}).join('')+'<\/div><\/div>'}
+  sheet.querySelector('.glin').innerHTML=h;sheet.classList.add('show');sheet.dataset.id=id}
+function closeGl(){sheet.classList.remove('show')}
+
+/* ---------- 每節國考題 ---------- */
+function expHtml(d,p){var ok=d.a.indexOf(p)>=0;
+  return '<div class="exp"><div class="v '+(ok?'ok':'no')+'">'+(ok?'答對了':'答錯了，正確答案是 '+d.a.split('').join('、'))+'<\/div><p>'+enw(d.e)+'<\/p><ul>'+d.x.map(function(s){return '<li>'+enw(s)+'<\/li>'}).join('')+'<\/ul>'
+   +(d.g&&d.g.length?'<div class="glz"><b>英文中譯<\/b>：'+d.g.map(function(g){return enw(g[0])+' ＝ '+esc(g[1])}).join('；')+'<\/div>':'')
+   +(d.w?'<div class="warn">註：'+enw(d.w)+'<\/div>':'')+'<\/div>'}
+function qHtml(d,p){var h='<div class="lb">'+esc(d.l)+'<\/div><div class="tp">考點：'+esc(d.t)+'<\/div><div class="st">'+enw(d.q)+'<\/div>'+(d.fig?'<div class="fig">附圖說明（原卷是圖，改寫成文字）：'+enw(d.fig)+'<\/div>':'');
+  d.o.forEach(function(o,i){var c='';if(p!==undefined){if(d.a.indexOf(L[i])>=0)c=' ok';else if(L[i]===p)c=' no'}h+='<div class="o'+c+'" role="button" tabindex="0" data-i="'+i+'"><b>'+L[i]+'<\/b>'+enw(o)+'<\/div>'});
+  if(p!==undefined)h+=expHtml(d,p);return h}
+function draw(el){var d=M[el.dataset.id],p=S[d.id];el.innerHTML=qHtml(d,p);el.classList.toggle('done',p!==undefined);el.classList.toggle('wrong',W[d.id]===false)}
+function secCount(){document.querySelectorAll('.qs').forEach(function(box){var qs=box.querySelectorAll('.q'),n=0,c=0;qs.forEach(function(q){var p=S[q.dataset.id];if(p!==undefined){n++;if(M[q.dataset.id].a.indexOf(p)>=0)c++}});
+  var t=box.parentElement.querySelector('.qhead .cnt');if(t)t.textContent=n?'已做 '+n+'／'+qs.length+'，答對 '+c:'共 '+qs.length+' 題'})}
+function answer(el,i){var id=el.dataset.id;if(S[id]!==undefined)return;var d=M[id];S[id]=L[i];W[id]=d.a.indexOf(L[i])>=0;save();draw(el);secCount();if(window.bioLis)bioLis.answered(el)}
+document.querySelectorAll('main .q').forEach(draw);secCount();addSay();
+
+document.addEventListener('click',function(e){
+  var sp=e.target.closest('.sp,.say[data-k]');if(sp){e.preventDefault();e.stopPropagation();playKey(sp.dataset.k,sp);return}
+  var g=e.target.closest('[data-gl]');if(g&&!e.target.closest('#tm')){e.preventDefault();openGl(g.dataset.gl);return}
+  if(e.target.closest('.glx')||e.target===sheet){closeGl();return}
+  var o=e.target.closest('main .q .o');if(o){answer(o.closest('.q'),+o.dataset.i);return}
+  var r=e.target.closest('.redo');if(r){r.closest('.quiz').querySelectorAll('.q').forEach(function(el){delete S[el.dataset.id];draw(el)});save();secCount();return}
+  var tb=e.target.closest('[data-test]');if(tb){Test.open(tb.dataset.test);return}
+},true);
+
+/* ---------- 📝 本章測驗 ---------- */
+var Test=(function(){var box=document.createElement('div');box.id='tm';box.innerHTML='<div class="in"><\/div>';document.body.appendChild(box);var inn=box.firstChild,cfg={r:'all',n:10},list=[],k=0,ans={};
+  function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+  function pool(){var r=cfg.r;return D.filter(function(d){if(r==='all')return true;if(r==='wrong')return W[d.id]===false;if(r==='todo')return S[d.id]===undefined;return d.s===r})}
+  function rname(r){if(r==='all')return '本章全部';if(r==='wrong')return '答錯過的';if(r==='todo')return '還沒做過的';return r+' '+(SECN[r]||'')}
+  function top(t){return '<div class="top"><b>'+t+'<\/b><button data-x="close">✕ 關閉<\/button><\/div>'}
+  function setup(){var h=top('📝 '+CH_TITLE+' 測驗')+'<p class="lead2">一題一題作答，答錯會馬上看到說明；做完會記錄分數。<\/p><h4>範圍<\/h4><div class="pick" data-g="r">';
+    [['all','本章全部'],['wrong','只考答錯過的'],['todo','還沒做過的']].forEach(function(x){h+='<button data-v="'+x[0]+'"'+(cfg.r===x[0]?' class="on"':'')+'>'+x[1]+'<\/button>'});
+    h+='<\/div><div class="pick" data-g="r">';Object.keys(SECN).forEach(function(s){h+='<button data-v="'+s+'"'+(cfg.r===s?' class="on"':'')+'>'+s+' '+SECN[s]+'<\/button>'});
+    h+='<\/div><h4>題數<\/h4><div class="pick" data-g="n">';[10,20,0].forEach(function(n){h+='<button data-v="'+n+'"'+(cfg.n===n?' class="on"':'')+'>'+(n?n+' 題':'全部')+'<\/button>'});
+    var P=pool().length;h+='<\/div><p class="lead2">這個範圍有 <b>'+P+'<\/b> 題，順序會打亂。<\/p><button class="go" data-x="start"'+(P?'':' disabled')+'>開始測驗<\/button>';
+    if(H.length){h+='<h4>成績紀錄<\/h4><table class="hist">';H.slice(-20).reverse().forEach(function(x){h+='<tr><td>'+x.d+'<\/td><td>'+esc(x.r)+'<\/td><td><b>'+x.c+'／'+x.n+'<\/b>（'+Math.round(x.c/x.n*100)+' 分）<\/td><\/tr>'});h+='<\/table><p><button class="redo2" data-x="clrh">清除成績紀錄<\/button><\/p>'}
+    inn.innerHTML=h}
+  function show(){var d=list[k],p=ans[d.id];var h=top('第 '+(k+1)+'／'+list.length+' 題')+'<div class="tprog"><i style="width:'+(k/list.length*100)+'%"><\/i><\/div><div class="q" data-id="'+d.id+'">'+qHtml(d,p)+'<\/div>';
+    if(p!==undefined)h+='<button class="go" data-x="next">'+(k+1<list.length?'下一題 →':'看成績')+'<\/button>';inn.innerHTML=h;box.scrollTop=0}
+  function finish(){var c=0,wr=[];list.forEach(function(d){if(d.a.indexOf(ans[d.id])>=0)c++;else wr.push(d)});var t=new Date(),ds=(t.getMonth()+1)+'/'+t.getDate()+' '+('0'+t.getHours()).slice(-2)+':'+('0'+t.getMinutes()).slice(-2);
+    H.push({d:ds,r:rname(cfg.r),n:list.length,c:c});if(H.length>100)H=H.slice(-100);save();
+    var h=top('測驗結果')+'<div class="score">'+c+'／'+list.length+'<\/div><p style="text-align:center">'+Math.round(c/list.length*100)+' 分　'+esc(rname(cfg.r))+'<\/p>';
+    if(wr.length)h+='<h4>答錯的題目（點一下看說明）<\/h4><ol class="wl">'+wr.map(function(d){return '<li><a href="#" data-w="'+d.id+'">'+esc(d.l)+'：'+esc(d.t)+'<\/a><\/li>'}).join('')+'<\/ol><button class="go" data-x="retry">只重考這 '+wr.length+' 題<\/button>';
+    else h+='<p style="text-align:center">全部答對！<\/p>';h+='<button class="go gray" data-x="setup">回到測驗設定<\/button>';inn.innerHTML=h;box.scrollTop=0;list._wr=wr}
+  box.addEventListener('click',function(e){var b=e.target.closest('button,a,.o');if(!b||b.classList.contains('sp'))return;
+    var g=b.parentElement&&b.parentElement.dataset.g;if(g){cfg[g]=g==='n'?+b.dataset.v:b.dataset.v;setup();return}
+    var x=b.dataset.x;
+    if(x==='close'){box.classList.remove('show');document.body.style.overflow='';document.querySelectorAll('main .q').forEach(draw);secCount();return}
+    if(x==='start'){list=shuffle(pool().slice());if(cfg.n)list=list.slice(0,cfg.n);k=0;ans={};show();return}
+    if(x==='next'){k++;if(k<list.length)show();else finish();return}
+    if(x==='retry'){list=shuffle(list._wr.slice());k=0;ans={};show();return}
+    if(x==='setup'){setup();return}
+    if(x==='clrh'){if(confirm('清除這一章的測驗成績紀錄？')){H=[];save();setup()}return}
+    if(b.dataset.w){e.preventDefault();var d=M[b.dataset.w],div=b.parentElement.querySelector('.q');if(div){div.remove();return}div=document.createElement('div');div.className='q';div.innerHTML=qHtml(d,ans[d.id]);b.parentElement.appendChild(div);return}
+    if(b.classList.contains('o')){var d2=list[k];if(ans[d2.id]!==undefined)return;var p=L[+b.dataset.i];ans[d2.id]=p;W[d2.id]=d2.a.indexOf(p)>=0;if(S[d2.id]===undefined)S[d2.id]=p;save();show()}});
+  return {open:function(r){cfg.r=r||'all';box.classList.add('show');document.body.style.overflow='hidden';setup()}}})();
+
+/* 🎧 聽讀：參考《人體生理學導讀》的聽讀模式。整頁連續念；按 🎤 可以打斷說指令；國考題照原文念（英文用英文發音）。 */
+(function(){
+  var ss=window.speechSynthesis,SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+  var segs=[],cur=-1,state='off',rate=1,voice=null,voiceName='',cont=true,qmode='auto',micOn=true,rec=null,recTries=0,queue=[],afterSpeak=null,gapT=null,asked=false,wake=null,bar=null,waitQ=null;
+  try{rate=+localStorage.getItem('bioLisRate')||1;cont=localStorage.getItem('bioLisCont')!=='0';qmode=localStorage.getItem('bioLisQ')||'auto';voiceName=localStorage.getItem('bioLisVoice')||'';micOn=localStorage.getItem('bioLisMic')!=='0'}catch(_){}
+  function st(k,v){try{localStorage.setItem(k,v)}catch(_){}}
+
+  /* ---------- 文字轉成念的句子 ---------- */
+  var MAP=[[/NADH\s*[＋+]\s*H\+/g,'NADH 加氫離子'],[/NADP\+/g,'NADP'],[/NAD\+/g,'NAD'],[/Na\+/g,'鈉離子'],[/K\+/g,'鉀離子'],[/H\+/g,'氫離子'],[/NAD⁺/g,'NAD'],[/NADP⁺/g,'NADP'],[/Na⁺\/K⁺/g,'鈉鉀'],[/Na⁺/g,'鈉離子'],[/K⁺/g,'鉀離子'],[/Ca²⁺/g,'鈣離子'],[/Mg²⁺/g,'鎂離子'],[/Fe²⁺/g,'亞鐵離子'],[/Zn²⁺/g,'鋅離子'],[/Mn²⁺/g,'錳離子'],[/Cu²⁺/g,'銅離子'],[/Fe³⁺/g,'三價鐵離子'],[/Cl⁻/g,'氯離子'],[/H⁺/g,'氫離子'],[/HCO₃⁻/g,'碳酸氫根'],
+    [/CO₂/g,'二氧化碳'],[/H₂O₂/g,'過氧化氫'],[/H₂O/g,'水'],[/PO₂/g,'氧分壓'],[/O₂/g,'氧氣'],[/NH₃/g,'氨'],[/COO⁻/g,'羧酸根'],[/–COOH|-COOH/g,'羧基'],[/–OH|-OH/g,'羥基'],[/–SH|-SH/g,'硫醇基'],
+    [/M⁻¹s⁻¹/g,'每莫耳每秒'],[/s⁻¹|sec⁻¹/g,'每秒'],[/mol\/L/g,'莫耳每公升'],[/kJ\/mol/g,'千焦耳每莫耳'],[/mmHg/g,'毫米汞柱'],[/\bmL\b/g,'毫升'],[/°C/g,'度'],
+    [/⇌/g,'可逆變成'],[/→/g,'，變成'],[/←/g,'，來自'],[/↑/g,'增加'],[/↓/g,'減少'],[/≈|≒/g,'約'],[/＞|>/g,'大於'],[/＜|<\/g,'小於'],[/(\d)\s*[–\-～~]\s*(\d)/g,'$1到$2'],[/×/g,'乘以'],[/÷/g,'除以'],[/＋/g,'加'],[/＝|=/g,'等於'],[/／/g,'或'],[/\bvs\.?\b/gi,'相對於'],
+    [/α/g,'阿法'],[/β/g,'貝塔'],[/γ/g,'伽瑪'],[/δ/g,'德爾塔'],[/ω/g,'歐米伽'],[/Δ/g,'德爾塔'],[/′/g,'撇'],
+    [/[₀-₉]/g,function(c){return '0123456789'['₀₁₂₃₄₅₆₇₈₉'.indexOf(c)]}],[/[⁰¹²³⁴⁵⁶⁷⁸⁹]/g,function(c){return '0123456789'['⁰¹²³⁴⁵⁶⁷⁸⁹'.indexOf(c)]}],[/[⁺⁻]/g,''],
+    [/[✓]/g,'對，'],[/[✕]/g,'錯，'],[/💡|📌|⚠|🔊|•|·/g,''],[/[|｜]/g,'，']];
+  // 講義（非考題）：括號裡全是英文就略過，其他括號改成逗號
+  function sayNote(t){for(var g=0;g<3;g++)t=t.replace(/[（(]([^（）()]*)[）)]/g,function(m,x){x=x.trim();if(!/[一-鿿]/.test(x))return '';return '，'+x+'，'});
+    return fix(t)}
+  // 考題：照原文念，括號改成停頓
+  function sayExam(t){t=t.replace(/[（(]/g,'，').replace(/[）)]/g,'，');return fix(t)}
+  function fix(t){MAP.forEach(function(p){t=t.replace(p[0],p[1])});
+    t=t.replace(/[，、]\s*。/g,'。').replace(/([？！。；])\s*[。，]/g,'$1');return t.replace(/，\s*([。；：！？、」])/g,'$1').replace(/(，\s*){2,}/g,'，').replace(/^[，、\s]+/,'').replace(/\s+/g,' ').trim()}
+  function tidy(t){return t.replace(/[，、]\s*。/g,'。').replace(/([？！。；])\s*[。，]+/g,'$1').replace(/。{2,}/g,'。')}
+  function plain(el){var c=el.cloneNode(true);c.querySelectorAll('.sp,.en-term,.en,button,svg').forEach(function(x){x.remove()});c.querySelectorAll('br').forEach(function(x){x.replaceWith(plain.br||' ')});return c.textContent}
+
+  /* ---------- 把整頁切成一段一段（參考人體生理學導讀） ---------- */
+  var NUM='一二三四五六七八九十';
+  var SEL='h2,.lead>div,.lead,.oneline,.think,h3,p,li,.eg,.nut,.warn,tr,figcaption,.path .step,.path .arr,.q';
+  function rowText(tr){var cs=tr.cells;if(!cs.length||[].every.call(cs,function(c){return c.tagName==='TH'}))return '';var tb=tr.closest('table'),hd=tb.rows[0],lab=[].map.call(hd.cells,function(c){return sayNote(plain(c).replace(/[（(][^）)]*[）)]/g,''))});
+    var first=tr===tb.rows[1];return (first?'我們用表格整理一下。':'')+[].map.call(cs,function(c,i){var v=sayNote(plain(c)).replace(/[。，\s]+$/,'');if(!v||v==='—')return '';return i===0?v+'，':(lab[i]&&cs.length>2?lab[i]+'是':'')+v+'。'}).join('').replace(/。，/g,'，').replace(/。{2,}/g,'。')}
+  function collect(){var out=[],main=document.querySelector('main'),h3n=0,pn=0;
+    var all=[].slice.call(main.querySelectorAll(SEL)).filter(function(el){return !el.closest('nav.toc,.qhead,.sum ~ ul,#tm')&&!(el.closest('.q')&&!el.classList.contains('q'))&&!(el.tagName==='P'&&el.closest('li,td,.eg,.nut,.warn,.lead,.sum'))&&!(el.tagName==='LI'&&el.closest('.q'))});
+    all=all.filter(function(el){return !(el.matches('.lead')&&el.querySelector('div'))});var set=new Set(all);
+    all=all.filter(function(el){var inner=el.querySelectorAll(SEL);for(var i=0;i<inner.length;i++)if(set.has(inner[i])&&inner[i]!==el&&!el.classList.contains('q'))return false;return true});
+    all.forEach(function(el,idx){var t='',kind='n',tag=el.tagName;
+      if(tag==='H2'){var no=el.querySelector('.no');var c=el.cloneNode(true);var n0=c.querySelector('.no');if(n0)n0.remove();var ti=sayNote(plain(c));
+        if(/本章地圖/.test(ti))t='我們先看這一章的地圖。';else if(/重點整理/.test(ti))t='最後，我們把這一章的重點整理一下。';else t=no?'好，我們進入第 '+no.textContent.trim()+' 節，'+ti+'。':'我們來看，'+ti+'。'}
+      else if(el.matches('.lead>div')){var c2=el.cloneNode(true);c2.querySelectorAll('.lt').forEach(function(x){var q=x.textContent.trim();x.textContent=/^這節要說明什麼/.test(q)?'這一節要講什麼呢？':/^為什麼/.test(q)?q.replace(/？?$/,'？'):q+'，'});t=sayNote(c2.textContent)}
+      else if(el.matches('.lead'))t=sayNote(plain(el).replace(/^破題\s*/,''));
+      else if(el.matches('.oneline'))t='簡單講一句話，'+sayNote(plain(el));
+      else if(el.matches('.think'))t='先想一個問題喔，'+sayNote(plain(el));
+      else if(tag==='H3'){var ti3=sayNote(plain(el));t=['接下來看「'+ti3+'」。','再來講「'+ti3+'」。','下一個重點，「'+ti3+'」。','我們來看「'+ti3+'」。'][h3n++%4]}
+      else if(el.matches('p.core'))t='先講重點，'+sayNote(plain(el));
+      else if(tag==='P'){t=sayNote(plain(el));if(/^V₀|^1\/V₀|^E ＋/.test(plain(el).trim()))t='公式是，'+t}
+      else if(tag==='LI'){var list=el.parentElement,items=[].filter.call(list.children,function(x){return x.tagName==='LI'}),k=items.indexOf(el),n=items.length;
+        t=(n<2?'':k===0?(n>=3?'分幾點來說。首先，':''):k===n-1?'最後，':['再來，','另外，','還有，'][k%3])+sayNote(plain(el))}
+      else if(el.matches('.eg,.nut,.warn')){var bt=el.querySelector('b.t'),lb=bt?bt.textContent.trim():'',c3=el.cloneNode(true);var b3=c3.querySelector('b.t');if(b3)b3.remove();
+        t=(/易混淆/.test(lb)?'這裡很容易搞混喔，':/營養連結/.test(lb)?'跟營養學連起來看，':/算算看/.test(lb)?'我們來算算看，':/考試/.test(lb)?'考試怎麼考呢？':lb?lb+(/[？?]$/.test(lb)?'':'，'):'')+sayNote(plain(c3).replace(/^[：:]\s*/,''))}
+      else if(tag==='TR')t=rowText(el);
+      else if(tag==='FIGCAPTION')t='我們看一下圖，'+sayNote(plain(el));
+      else if(el.matches('.path .step')){plain.br='。';t=sayNote(plain(el).replace(/^(\d\.\d)/,'第 $1 節，'));plain.br=''}
+      else if(el.matches('.path .arr'))t='接著，'+sayNote(plain(el).replace(/^[\s↓]+/,''));
+      else if(el.classList.contains('q'))kind='q';
+      if(kind==='q'||t.replace(/[，。\s]/g,'').length>1)out.push({el:el,kind:kind,text:t,sig:el.dataset.id||(tag+'|'+plain(el).replace(/\s/g,'').slice(0,24))})});
+    return out}
+  function qIntro(d){var m=d.l.match(/^(\d+)-(\d)\s*(營養學)?\s*第\s*(\d+)\s*題/);return '我們來做國考題。'+(m?m[1]+' 年第'+NUM[+m[2]-1]+'次'+(m[3]?'營養學':'')+'，第 '+m[4]+' 題。':'')}
+  function qText(d){var t=sayExam(d.q)+'。';if(d.fig)t+='附圖說明，'+sayNote(d.fig)+'。';d.o.forEach(function(o,i){t+='選項 '+'ABCD'[i]+'，'+sayExam(o)+'。'});return tidy(t)}
+  function expText(d,p){var ok=p===undefined?null:d.a.indexOf(p)>=0;var t=(ok===null?'':(ok?'答對了！':'答錯了喔。'))+'正確答案是 '+d.a.split('').join('、')+'。'+sayNote(d.e)+'。';
+    d.x.forEach(function(x){var m=x.match(/^([ABCD])\s*([✓✕])\s*(.*)$/);if(m)t+='選項 '+m[1]+(m[2]==='✓'?'，對，':'，錯，')+sayNote(m[3])+'。'});
+    if(d.w)t+='特別注意，'+sayNote(d.w)+'。';return tidy(t)}
+
+  /* ---------- 說話（中文用中文聲音，英文優先用錄好的發音） ---------- */
+  function zhVoices(){var v=(ss&&ss.getVoices())||[];var tw=v.filter(function(x){return /zh[-_]TW|cmn[-_]Hant|zh[-_]Hant/i.test(x.lang)}),ot=v.filter(function(x){return /^(zh|cmn)/i.test(x.lang)&&tw.indexOf(x)<0});
+    var g=function(x){return /Natural|Neural|Online|Premium|Enhanced/i.test(x.name)?0:/Google/i.test(x.name)?1:2};return tw.sort(function(a,b){return g(a)-g(b)}).concat(ot.sort(function(a,b){return g(a)-g(b)}))}
+  function pickVoice(){var z=zhVoices();voice=(voiceName&&z.filter(function(x){return x.name===voiceName})[0])||z[0]||null}
+  var enV=null;function pickEn(){var v=(ss&&ss.getVoices())||[];enV=v.filter(function(x){return /^en[-_]US/i.test(x.lang)&&/Google|Samantha|Aria|Jenny/i.test(x.name)})[0]||v.filter(function(x){return /^en[-_]US/i.test(x.lang)})[0]||v.filter(function(x){return /^en/i.test(x.lang)})[0]||null}
+  if(ss){pickVoice();if(ss.addEventListener)ss.addEventListener('voiceschanged',pickVoice);else ss.onvoiceschanged=pickVoice}
+  var RUN=/[A-Za-zα-ωΔ][A-Za-z0-9α-ωΔ'’\-,:\/\.₀-₉⁰-⁹⁺⁻]*(?:\s[A-Za-z0-9α-ωΔ][A-Za-z0-9α-ωΔ'’\-,:\/\.₀-₉⁰-⁹⁺⁻]*)*/g;
+  function spell(w){return w.split(/\s+/).map(function(x){var up=(x.match(/[A-Z]/g)||[]).length;return (up>=2||(/\d/.test(x)&&up>=1))&&x.length<=8?x.replace(/-/g,'').split('').join(' '):x}).join(' ')}
+  function pieces(t){var out=[];t.split(/(?<=[。！？；])/).forEach(function(p){p=p.trim();if(!p)return;
+      while(p.length>110){var k=p.lastIndexOf('，',110);if(k<20)k=110;out.push(p.slice(0,k+1));p=p.slice(k+1)}if(p)out.push(p)});
+    var res=[];out.forEach(function(c){var last=0;c.replace(RUN,function(m,i){var w=m.replace(/^[\s,.:\/\-]+|[\s,.:\/\-]+$/g,'');if(w.replace(/[^A-Za-z]/g,'').length<2)return m;var j=i+m.indexOf(w);
+        if(j>last)res.push({t:c.slice(last,j)});res.push({t:w,en:true,k:IDX[w.toLowerCase()]});last=j+w.length;return m});if(last<c.length)res.push({t:c.slice(last)})});
+    return res.filter(function(x){return x.en||/[一-鿿0-9]/.test(x.t)})}
+  function speak(text,done){stopRec();ss.cancel();try{curA&&curA.pause()}catch(_){}queue=pieces(text);afterSpeak=done;next()}
+  function busy(){return state==='speaking'||state==='card'}
+  function next(){if(!busy())return;if(!queue.length){var d=afterSpeak;afterSpeak=null;d&&d();return}
+    var it=queue.shift();
+    if(it.en&&it.k&&window.BIO_AUD&&BIO_AUD[CH_NO]&&BIO_AUD[CH_NO][it.k]){playKey(it.k,null,function(){setTimeout(function(){if(busy())next()},60)});return}
+    var u=new SpeechSynthesisUtterance(it.en?spell(it.t):it.t.replace(/、/g,'，'));
+    if(it.en){if(!enV)pickEn();if(enV){u.voice=enV;u.lang=enV.lang}u.rate=Math.max(.6,rate*.9)}else{if(voice){u.voice=voice;u.lang=voice.lang}else u.lang='zh-TW';u.rate=rate}
+    u.onend=function(){setTimeout(function(){if(busy())next()},80)};
+    u.onerror=function(e){if(e.error!=='interrupted'&&e.error!=='canceled'){ui('語音播放失敗（'+e.error+'），請改用 Chrome 開啟。');setTimeout(function(){if(busy())next()},300)}};
+    window._bioU=u;ss.speak(u)}
+
+  /* ---------- 流程 ---------- */
+  function mark(){document.querySelectorAll('.lisnow').forEach(function(x){x.classList.remove('lisnow')});var s=segs[cur];if(!s)return;
+    var det=s.el.closest('details');if(det)det.open=true;
+    s.el.classList.add('lisnow');var r=s.el.getBoundingClientRect();if(r.top<70||r.bottom>innerHeight-180)s.el.scrollIntoView({block:'center',behavior:'smooth'})}
+  function savePos(){var s=segs[cur];if(s)st('bioLisPos'+CH_NO,s.sig)}
+  function clearGap(){if(gapT){clearTimeout(gapT);gapT=null}}
+  function after(){if(cont){var nx=segs[cur+1];gapT=setTimeout(function(){gapT=null;if(state==='speaking')play(cur+1)},nx&&/^H[23]$/.test(nx.el.tagName)?1000:450)}else{state='wait';ui();listen()}}
+  function play(i){clearGap();asked=false;waitQ=null;if(i<0)i=0;
+    if(i>=segs.length){try{localStorage.removeItem('bioLisPos'+CH_NO)}catch(_){}state='card';ui();speak('這一章念完囉，辛苦了！',function(){stop()});return}
+    cur=i;mark();state='speaking';ui();savePos();var s=segs[cur];
+    if(s.kind!=='q')return speak(s.text,after);
+    var d=M[s.el.dataset.id],p=S[d.id];
+    speak(qIntro(d)+qText(d),function(){
+      if(p!==undefined)return speak('你之前選的是 '+p+'。'+expText(d,p),after);
+      if(qmode==='wait'){state='wait';waitQ=s.el;ui('請點選答案，或按 🎤 說「選 A」。');speak0('想好了就選答案。');listen();return}
+      state='card';ui('想一想答案…');gapT=setTimeout(function(){gapT=null;state='speaking';ui();speak(expText(d),after)},3500)})}
+  function speak0(t){var keep=state;state='card';speak(t,function(){state=keep;ui()})}
+  function answeredBy(el){if(state==='off')return;var s=segs[cur];if(!s||s.el!==el)return;var d=M[el.dataset.id];clearGap();waitQ=null;stopRec();state='speaking';ui();speak(expText(d,S[d.id]),after)}
+  function interrupt(){clearGap();ss.cancel();try{curA&&curA.pause()}catch(_){}queue=[];afterSpeak=null;state='wait';asked=true;ui();if(SR&&micOn)listen();else ui('沒有麥克風可用，按 ▶ 繼續。')}
+  function resume(){if(waitQ)return play(cur);play(asked?cur:cur+1)}
+  function nextSection(){for(var i=cur+1;i<segs.length;i++)if(/^H[23]$/.test(segs[i].el.tagName))return play(i);play(segs.length)}
+  function nextQ(){for(var i=cur+1;i<segs.length;i++)if(segs[i].kind==='q')return play(i)}
+  function setRate(r){rate=Math.round(r*100)/100;st('bioLisRate',rate)}
+  function command(raw){var t=raw.replace(/\s/g,'').toUpperCase();ui('聽到：「'+raw+'」');
+    var m=t.match(/(?:選|答案是?|我選)?([ABCD])$/)||t.match(/^(?:選|答案是?|我選)([ABCD]|[一二三四])/);
+    if(m&&waitQ){var i='ABCD'.indexOf(m[1]);if(i<0)i='一二三四'.indexOf(m[1]);var el=waitQ;waitQ=null;answer(el,i);return}
+    var mm=raw.replace(/\s/g,'').match(/(?:什麼是|甚麼是|小卡|解釋)(.+)/)||raw.replace(/\s/g,'').match(/(.+?)(?:是什麼|是甚麼|的意思)/);
+    if(mm){var id=findCard(mm[1]);if(id)return readCard(id);ui('找不到「'+mm[1]+'」的小卡。');return speak0('找不到這張小卡。')}
+    if(/停止|停|結束|關掉|不聽/.test(t))return stop();
+    if(/從頭|重頭|第一段/.test(t))return play(0);
+    if(/上一段|前一段|上一個|回去/.test(t))return play(cur-1);
+    if(/重複|再一次|再念|重念|沒聽清楚|再說一次/.test(t))return play(cur);
+    if(/下一題|跳到題目|做題/.test(t))return nextQ();
+    if(/下一節|下一個標題|跳過/.test(t))return nextSection();
+    if(/快一點|快點|加快/.test(t)){setRate(Math.min(1.6,rate+.15));return play(cur)}
+    if(/慢一點|慢點|放慢/.test(t)){setRate(Math.max(.6,rate-.15));return play(cur)}
+    if(/公布答案|看答案|答案/.test(t)&&waitQ){var s=segs[cur];waitQ=null;state='speaking';return speak(expText(M[s.el.dataset.id]),after)}
+    if(/繼續|下一段|下一個|好|可以|OK|往下|沒事/.test(t))return resume();
+    ui('沒聽懂「'+raw+'」。可以說：繼續、重複、上一段、下一節、下一題、選 A、什麼是○○、停');speak0('沒聽懂，請再說一次。');setTimeout(listen,1800)}
+
+  function findCard(q){var best=null,bl=0;for(var id in GL){var n=GL[id].t.split(/\s/)[0].replace(/[（(].*$/,'');if(n.length>=2&&(q.indexOf(n)>=0||n.indexOf(q)>=0)&&n.length>bl){bl=n.length;best=id}}return best}
+  function readCard(id){var g=GL[id];if(window.openGl)openGl(id);var t='小卡，'+sayNote(g.t.split(/\s/)[0])+'。'+sayNote(g.d)+'。'+(g.f?'它的作用是，'+sayNote(g.f)+'。':'')+(g.m?'記法，'+sayNote(g.m)+'。':'');
+    clearGap();state='card';ui('正在念小卡');speak(t,function(){try{closeGl()}catch(_){}if(cont&&segs.length){speak('好，我們接著剛剛的地方。',function(){state='speaking';play(cur)})}else{state='wait';ui();listen()}})}
+  /* ---------- 語音指令 ---------- */
+  function stopRec(){if(rec){rec.onend=null;try{rec.abort()}catch(_){}rec=null}}
+  function listen(){if(!SR||!micOn||state!=='wait')return ui();recTries=0;startRec()}
+  function startRec(){stopRec();if(state!=='wait')return;try{rec=new SR();rec.lang='zh-TW';rec.interimResults=false;rec.maxAlternatives=3;rec.continuous=false}catch(_){return}
+    var got=false;rec.onresult=function(e){got=true;var r=e.results[0],alts=[];for(var i=0;i<r.length;i++)alts.push(r[i].transcript);command(alts.filter(function(a){return /繼續|下一|重複|上一|停|選|答案|[ABCDabcd]|快|慢|從頭|什麼|小卡/.test(a)})[0]||alts[0])};
+    rec.onerror=function(e){if(e.error==='not-allowed'||e.error==='service-not-allowed'){micOn=false;ui('麥克風沒有開放，請用下面的按鈕操作。')}};
+    rec.onend=function(){rec=null;if(!got&&state==='wait'&&micOn){var lim=(cont&&asked&&!waitQ)?3:25;if(++recTries<lim)setTimeout(startRec,250);else if(cont&&asked&&!waitQ){ui('沒聽到指令，接著念。');resume()}else ui('等太久了，麥克風先關掉。按 ▶ 繼續。')}else ui()};
+    try{rec.start();ui()}catch(_){}}
+
+  /* ---------- 播放列 ---------- */
+  function ensureBar(){if(bar)return;bar=document.createElement('div');bar.id='lisbar';
+    bar.innerHTML='<div class="lisst"><\/div><div class="lisbtns"><button data-a="prev">⏮<span>上一段<\/span><\/button><button data-a="go" class="lisgo">⏸<span>暫停<\/span><\/button><button data-a="sec">⏭<span>下一節<\/span><\/button><button data-a="mic" class="lismic">🎤<span>發問<\/span><\/button><button data-a="set">⚙<span>設定<\/span><\/button><button data-a="stop">✕<span>結束<\/span><\/button><\/div>'
+      +'<div class="lisset" hidden><button data-a="cont" class="liscont"><\/button><button data-a="qm" class="lisq"><\/button><button data-a="rate" class="lisrate"><\/button><button data-a="voice" class="lisvoice"><\/button><\/div>';
+    document.body.appendChild(bar);document.body.classList.add('listening');
+    bar.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var a=b.dataset.a;
+      if(a==='go'){if(busy()){clearGap();ss.cancel();try{curA&&curA.pause()}catch(_){}queue=[];afterSpeak=null;state='wait';asked=true;stopRec();ui('已暫停。按 ▶ 從這段接著念。')}else resume()}
+      else if(a==='prev')play(cur-1);else if(a==='sec')nextSection();else if(a==='stop')stop();
+      else if(a==='mic'){if(busy()||(state==='wait'&&!rec))interrupt();else{stopRec();ui()}}
+      else if(a==='set'){var p=bar.querySelector('.lisset');p.hidden=!p.hidden;ui()}
+      else if(a==='cont'){cont=!cont;st('bioLisCont',cont?'1':'0');ui()}
+      else if(a==='qm'){qmode=qmode==='auto'?'wait':'auto';st('bioLisQ',qmode);ui()}
+      else if(a==='rate'){setRate(rate>=1.3?0.8:Math.round((rate+0.1)*10)/10);ui()}
+      else if(a==='voice'){var z=zhVoices();if(z.length<2){alert('這支手機只有一個中文聲音。可到手機「設定 → 文字轉語音」安裝其他中文（台灣）聲音。');return}
+        var i=0;z.forEach(function(x,j){if(voice&&x.name===voice.name)i=j});voice=z[(i+1)%z.length];voiceName=voice.name;st('bioLisVoice',voiceName);ui();speak0('你好，這是現在的聲音。')}})}
+  function ui(msg){if(!bar)return;var s=bar.querySelector('.lisst'),pos=segs.length?(cur+1)+'／'+segs.length:'';
+    bar.querySelector('.lisgo').innerHTML=busy()?'⏸<span>暫停<\/span>':'▶<span>繼續<\/span>';
+    var mic=bar.querySelector('.lismic');mic.classList.toggle('on',!!rec);mic.style.display=SR?'':'none';
+    bar.querySelector('.liscont').textContent=cont?'▶▶ 連續念':'⏯ 逐段停';
+    bar.querySelector('.lisq').textContent=qmode==='auto'?'題目：自動公布答案':'題目：等我作答';
+    bar.querySelector('.lisrate').textContent='速度 '+rate.toFixed(1)+'x';
+    bar.querySelector('.lisvoice').textContent='聲音：'+(voice?voice.name.replace(/Google|Microsoft|\(.*?\)|-.*$/g,'').trim().slice(0,10)||voice.name:'預設');
+    s.innerHTML=msg||(state==='speaking'?'🔊 '+pos+'　念讀中… 想說指令按 🎤':state==='card'?'🔊 '+pos:state==='wait'?(waitQ?'✋ 請點選答案，或按 🎤 說「選 A」「公布答案」':rec?'🎤 請說：繼續、重複、上一段、下一節、選 A…':'⏸ '+pos+'　已暫停'):'')}
+  function lockOn(){try{if(navigator.wakeLock&&!wake)navigator.wakeLock.request('screen').then(function(w){wake=w}).catch(function(){})}catch(_){}}
+  function stop(){lockOn=lockOn;try{wake&&wake.release()}catch(_){}wake=null;clearGap();state='off';stopRec();ss&&ss.cancel();try{curA&&curA.pause()}catch(_){}queue=[];waitQ=null;
+    document.querySelectorAll('.lisnow').forEach(function(x){x.classList.remove('lisnow')});if(bar){bar.remove();bar=null}document.body.classList.remove('listening')}
+  function start(){if(!ss||!window.SpeechSynthesisUtterance){alert('這個瀏覽器不支援朗讀。請點右上角「⋯」選「用預設瀏覽器開啟」，改用 Chrome 開啟。');return}
+    if(state!=='off'){stop();return}
+    pickVoice();pickEn();loadAud();segs=collect();
+    var i=-1;segs.some(function(s,j){if(s.el.getBoundingClientRect().top>=60&&s.el.offsetParent){i=j;return true}});if(i<0)i=0;
+    ensureBar();lockOn();var sv=null;try{sv=localStorage.getItem('bioLisPos'+CH_NO)}catch(_){}
+    var j=-1;if(sv)segs.some(function(s,k){if(s.sig===sv){j=k;return true}});
+    if(j>0&&window.scrollY<400){cur=j;state='card';ui('接著上次聽到的地方念。想從頭開始，按 🎤 說「從頭開始」。');speak('接著上次聽到的地方繼續。',function(){play(j)});return}
+    play(i)}
+  document.getElementById('lisBtn').addEventListener('click',start);
+  window.bioLis={start:start,stop:stop,on:function(){return state!=='off'},answered:answeredBy,speakExp:function(d,p){},_segs:function(){return segs},_cmd:command,_text:function(){return collect().map(function(s){return s.kind==='q'?qIntro(M[s.el.dataset.id])+qText(M[s.el.dataset.id])+' ‖ '+expText(M[s.el.dataset.id]):s.text})}};
+})();
+</script>
+</body></html>

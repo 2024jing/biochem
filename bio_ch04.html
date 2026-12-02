@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>生化導讀｜第 4 章　蛋白質與胺基酸</title><style>  :root{
+    --ink:#1f2937; --sub:#4b5563; --line:#e5e7eb; --bg:#fafaf9; --card:#ffffff;
+    --rose:#e11d48; --rose-bg:#fff1f2; --blue:#2563eb; --blue-bg:#eff6ff;
+    --amber:#b45309; --amber-bg:#fffbeb; --purple:#7c3aed; --purple-bg:#f5f3ff;
+    --teal:#0f766e; --teal-bg:#f0fdfa; --green:#15803d; --green-bg:#f0fdf4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+       color:var(--ink);background:var(--bg);line-height:1.85;font-size:17px}
+  header{background:linear-gradient(135deg,#be123c,#7c3aed);color:#fff;padding:28px 18px 22px}
+  header .book{font-size:14px;opacity:.9}
+  header h1{margin:6px 0 4px;font-size:26px;line-height:1.35}
+  header .en{font-size:15px;opacity:.9}
+  main{max-width:820px;margin:0 auto;padding:0 14px 60px}
+  .note{background:var(--amber-bg);border-left:4px solid var(--amber);padding:12px 14px;border-radius:8px;
+        font-size:15px;margin:18px 0;color:#78350f}
+  nav.toc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:18px 0}
+  nav.toc b{display:block;margin-bottom:6px}
+  nav.toc a{display:block;color:var(--blue);text-decoration:none;padding:3px 0}
+  nav.toc a.sub{padding-left:18px;font-size:15px;color:var(--sub)}
+  section.sec{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 16px;margin:26px 0}
+  h2{font-size:22px;margin:0 0 4px;color:#9f1239}
+  h2 .no{display:inline-block;background:#9f1239;color:#fff;border-radius:6px;padding:0 8px;margin-right:6px;font-size:17px}
+  h2 + .en{color:var(--sub);font-size:14px;margin-bottom:10px}
+  h3{font-size:19px;margin:26px 0 6px;color:#1e3a8a;border-bottom:2px solid var(--blue-bg);padding-bottom:3px}
+  h4{font-size:17px;margin:18px 0 4px;color:#374151}
+  .oneline{background:var(--rose-bg);border-radius:10px;padding:10px 14px;margin:10px 0 14px;font-weight:600;color:#881337}
+  .oneline::before{content:"一句話先懂　";color:var(--rose);font-weight:700}
+  .think{background:var(--purple-bg);border-radius:10px;padding:10px 14px;margin:12px 0;color:#4c1d95;font-size:16px}
+  .think::before{content:"讀前先想　";font-weight:700;color:var(--purple)}
+  .eg{background:var(--teal-bg);border-left:4px solid var(--teal);border-radius:8px;padding:10px 14px;margin:12px 0;font-size:16px}
+  .eg b.t{color:var(--teal)}
+  .nut{background:var(--green-bg);border-left:4px solid var(--green);border-radius:8px;padding:10px 14px;margin:12px 0;font-size:16px}
+  .nut b.t{color:var(--green)}
+  .warn{background:#fef2f2;border-left:4px solid #dc2626;border-radius:8px;padding:10px 14px;margin:12px 0;font-size:16px}
+  .warn b.t{color:#b91c1c}
+  .en-term{color:var(--sub);font-size:.88em;font-style:normal}
+  .key{background:linear-gradient(transparent 60%,#fde68a 60%)}
+  table{width:100%;border-collapse:collapse;margin:10px 0;font-size:15px;background:#fff}
+  th,td{border:1px solid var(--line);padding:7px 8px;vertical-align:top;text-align:left}
+  th{background:#f3f4f6}
+  .tblwrap{overflow-x:auto}
+  details.stop{border:1px dashed var(--purple);border-radius:10px;padding:8px 12px;margin:14px 0;background:#fff}
+  details.stop summary{cursor:pointer;color:var(--purple);font-weight:600}
+  details.stop summary::before{content:"停下來想一想："}
+  details.stop div{margin-top:8px;color:#374151}
+  .sum{background:#fef9c3;border-radius:10px;padding:10px 14px 4px;margin:18px 0 4px}
+  .sum b.t{color:#854d0e}
+  .sum ul{margin:6px 0 8px;padding-left:22px}
+  .terms{margin-top:14px}
+  .terms summary{cursor:pointer;font-weight:600;color:var(--blue)}
+  figure{margin:14px 0;text-align:center}
+  figure svg{max-width:100%;height:auto}
+  figcaption{font-size:14px;color:var(--sub);margin-top:4px}
+  ol.steps li, ul.dots li{margin:4px 0}
+  /* quiz */
+  .q{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:14px 0;background:#fff}
+  .q .qt{font-weight:600;margin-bottom:8px}
+  .q button{display:block;width:100%;text-align:left;margin:6px 0;padding:9px 12px;border:1px solid #d1d5db;
+            border-radius:9px;background:#f9fafb;font-size:16px;font-family:inherit;cursor:pointer;color:var(--ink)}
+  .q button.ok{background:#dcfce7;border-color:#16a34a}
+  .q button.ng{background:#fee2e2;border-color:#dc2626}
+  .q .exp{display:none;margin-top:8px;padding:10px 12px;border-radius:9px;background:var(--blue-bg);font-size:15px}
+  .score{font-weight:700;text-align:center;margin:10px 0;color:#9f1239}
+  footer{text-align:center;color:var(--sub);font-size:13px;padding:20px}
+  .top{position:fixed;right:14px;bottom:16px;background:#9f1239;color:#fff;border-radius:50%;width:44px;height:44px;
+       display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:20px;box-shadow:0 2px 6px #0003}
+  /* 精簡／完整模式 */
+  .modebar{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line);padding:8px 12px;
+           display:flex;gap:8px;justify-content:center;align-items:center;box-shadow:0 1px 4px #0001}
+  .modebar span{font-size:14px;color:var(--sub)}
+  .modebar button{border:1px solid #9f1239;background:#fff;color:#9f1239;border-radius:20px;padding:5px 14px;
+                  font-size:15px;font-family:inherit;cursor:pointer}
+  .modebar button.on{background:#9f1239;color:#fff}
+  .briefhint{display:none;background:var(--blue-bg);border-radius:8px;padding:8px 12px;font-size:14px;color:#1e3a8a;margin:14px 0}
+  body.brief .briefhint{display:block}
+  .core{display:none;background:#f8fafc;border-left:4px solid #94a3b8;border-radius:6px;padding:8px 12px;font-size:16px}
+  body.brief .core{display:block}
+  body.brief .sec.open .core{display:none}
+  body.brief .sec.det:not(.open) p:not(.core), body.brief .sec.det:not(.open) ul.dots, body.brief .sec.det:not(.open) ol.steps,
+  body.brief .sec.det:not(.open) .eg, body.brief .sec.det:not(.open) .nut, body.brief .sec.det:not(.open) .think,
+  body.brief .sec.det:not(.open) details.stop{display:none}
+  .secbtn{display:none;margin:4px 0 10px;border:1px dashed var(--blue);background:var(--blue-bg);color:var(--blue);
+          border-radius:8px;padding:6px 12px;font-size:14px;font-family:inherit;cursor:pointer}
+  body.brief .secbtn{display:inline-block}
+  figure.pic{background:#fff;border-radius:10px;cursor:zoom-in}
+  figure.pic svg{width:100%}
+  figure.pic figcaption{text-align:left;font-size:15px;color:#374151;padding:0 4px}
+  figure.zoom{overflow-x:auto;cursor:zoom-out}
+  figure.zoom svg{width:720px;max-width:none}
+  .pichint{font-size:13px;color:var(--sub);text-align:center;margin:-4px 0 8px}
+  @media (max-width:520px){ main{padding:0 6px 60px} section.sec{padding:14px 10px} }
+  [data-gl]{cursor:pointer}
+  .gl{border-bottom:2px dotted #2563eb;cursor:pointer}
+  .gl::after{content:"ⓘ";font-size:.7em;color:#2563eb;margin-left:2px;vertical-align:super;font-weight:normal}
+  #glsheet{position:fixed;inset:0;background:#0006;display:none;z-index:20;align-items:flex-end;justify-content:center}
+  #glsheet.show{display:flex}
+  .glbox{background:#fff;width:100%;max-width:640px;max-height:75vh;overflow-y:auto;border-radius:16px 16px 0 0;padding:18px 16px 24px;position:relative;font-size:16px;line-height:1.75}
+  .glx{position:absolute;right:10px;top:8px;border:none;background:#f3f4f6;border-radius:50%;width:34px;height:34px;font-size:16px;cursor:pointer}
+  .glt{font-weight:700;font-size:18px;color:#9f1239;margin:0 40px 10px 0}
+  .glrow{display:flex;gap:10px;margin:8px 0}
+  .gllab{flex:0 0 auto;font-size:13px;font-weight:700;border-radius:6px;padding:1px 7px;height:fit-content;margin-top:3px}
+  .l1{background:#eff6ff;color:#1d4ed8}.l2{background:#f0fdfa;color:#0f766e}.l3{background:#fffbeb;color:#b45309}
+  .l4{background:#fff1f2;color:#be123c}.l0{background:#fef3c7;color:#92400e}.l6{background:#ecfdf5;color:#047857}.l5{background:#f5f3ff;color:#6d28d9}
+  .lead{background:#fff7ed;border:2px solid #fb923c;border-radius:12px;padding:10px 14px;margin:10px 0 12px;font-size:16px;line-height:1.8}
+  .lead > div + div{margin-top:6px}
+  .lead .lt{display:inline-block;background:#ea580c;color:#fff;border-radius:6px;padding:0 8px;font-size:14px;font-weight:700;margin-right:6px}
+  .lead .lt2{background:#9a3412}
+  .path{margin:10px 0}
+  .path .step{display:flex;gap:10px;align-items:flex-start;background:#fff;border:1px solid #fdba74;border-radius:10px;padding:8px 12px}
+  .path .sn{flex:0 0 auto;background:#9f1239;color:#fff;border-radius:6px;padding:0 8px;font-weight:700;margin-top:3px}
+  .path .sq{font-size:15px;color:#4b5563}
+  .path .arr{color:#c2410c;font-size:14px;padding:4px 0 4px 18px}
+  .chnav{display:flex;justify-content:space-between;gap:8px;margin:24px 0;font-size:15px}
+  .chnav a{color:#9f1239;text-decoration:none;border:1px solid #fecdd3;border-radius:10px;padding:8px 10px;background:#fff}
+/* 章節選單 */
+.modebar .chbtn{background:#9f1239;color:#fff}
+.chfab{position:fixed;right:14px;bottom:70px;background:#fff;color:#9f1239;border:2px solid #9f1239;border-radius:50%;width:44px;height:44px;font-size:20px;box-shadow:0 2px 6px #0003;z-index:6}
+#chsheet{position:fixed;inset:0;background:#0006;display:none;z-index:30;align-items:flex-end;justify-content:center}
+#chsheet.show{display:flex}
+#chsheet .box{background:#fff;width:100%;max-width:640px;max-height:80vh;border-radius:16px 16px 0 0;display:flex;flex-direction:column}
+#chsheet .hd{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-bottom:1px solid #eee}
+#chsheet .x{border:0;background:none;font-size:20px;width:44px;height:44px}
+#chsheet .tabs{display:flex;gap:8px;padding:10px 16px}
+#chsheet .tabs button{flex:1;border:1px solid #9f1239;background:#fff;color:#9f1239;border-radius:20px;padding:8px;font-size:15px}
+#chsheet .tabs button.on{background:#9f1239;color:#fff}
+#chsheet .pane{overflow-y:auto;padding:4px 16px 20px}
+#chsheet .pane a,#chsheet .pane span{display:block;padding:11px 4px;border-bottom:1px solid #f1f1f1;color:#1d4ed8;text-decoration:none;font-size:16px;cursor:pointer}
+#chsheet .pane a.sub{padding-left:20px;font-size:15px;color:#4b5563}
+#chsheet .pane .cur{color:#9f1239;font-weight:bold}
+#chsheet .pane .no{color:#9ca3af}
+.modebar button{white-space:nowrap}
+@media(max-width:480px){.modebar span{display:none}.modebar{gap:6px;padding:8px 8px}.modebar button{padding:5px 10px;font-size:14px}}
+  .bio{background:var(--purple-bg);border:1px solid #c4b5fd;border-radius:10px;padding:10px 14px;margin:14px 0}
+  .bio .bh{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+  .bio .bt{color:var(--purple);font-weight:700;font-size:15px}
+  .lv{display:inline-block;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;font-weight:600;margin:0 2px}
+  .lv.l1{background:#ccfbf1;color:#115e59}.lv.l2{background:#fde68a;color:#78350f}.lv.l3{background:#ddd6fe;color:#4c1d95}
+  .lv.l4{background:#bfdbfe;color:#1e3a8a}.lv.l5{background:#fecdd3;color:#881337}
+  .bio .pg{margin-left:auto;font-size:12px;color:var(--sub)}
+  .bio .b1{margin:6px 0 2px}
+  .bio summary{cursor:pointer;color:var(--purple);font-size:14px;padding:4px 0}
+  .bio .eq{background:#fff;border:1px dashed #a78bfa;border-radius:8px;padding:8px 10px;margin:8px 0;text-align:center;font-size:15px}
+  .bio .eq small{color:var(--sub);font-size:13px}
+  .bt2{width:100%;border-collapse:collapse;font-size:15px;margin:8px 0;background:#fff}
+  .bt2 th{width:30%;text-align:left;vertical-align:top;background:#ede9fe;color:#4c1d95;padding:6px 8px;border:1px solid #ddd6fe;font-weight:600}
+  .bt2 td{padding:6px 8px;border:1px solid #ddd6fe;vertical-align:top}
+  .bex{background:var(--rose-bg);border-radius:8px;padding:6px 10px;font-size:14px;margin-top:6px}
+  .lvkey{font-size:14px}.bnote{font-size:13px;color:var(--sub)}
+  td.nw{white-space:nowrap;font-size:13px}
+  .lv{white-space:nowrap} #biosum td .lv{display:block;width:max-content;margin:2px 0}
+.modebar .srbtn{padding:5px 10px}
+.srfab{bottom:124px}
+.srbar{display:block;width:100%;margin:16px 0 4px;padding:12px 14px;border:2px solid #9f1239;border-radius:12px;background:#fff;color:#9f1239;font-size:16px;text-align:left}
+#srsheet{position:fixed;inset:0;background:#0006;display:none;z-index:30;align-items:flex-end;justify-content:center}
+#srsheet.show{display:flex}
+#srsheet .box{background:#fff;width:100%;max-width:640px;height:85vh;border-radius:16px 16px 0 0;display:flex;flex-direction:column}
+#srsheet .hd{display:flex;gap:6px;align-items:center;padding:10px 12px;border-bottom:1px solid #eee}
+#srsheet input{flex:1;font-size:17px;padding:9px 12px;border:2px solid #9f1239;border-radius:10px;min-width:0}
+#srsheet .x{border:0;background:none;font-size:20px;width:44px;height:44px}
+#srsheet .flt{padding:8px 16px;font-size:14px;background:#fff7ed}
+#srsheet .flt button{border:1px solid #b45309;background:#fff;color:#b45309;border-radius:14px;padding:2px 10px;margin-left:6px}
+#srsheet .res{overflow-y:auto;padding:4px 14px 24px}
+#srsheet .tip{color:var(--sub);font-size:14px}
+#srsheet .grp{display:flex;justify-content:space-between;margin:14px 0 4px;font-weight:700;color:#9f1239;font-size:15px}
+#srsheet .grp span{font-weight:400;color:var(--sub);font-size:13px}
+#srsheet a{display:block;padding:9px 6px;border-bottom:1px solid #f1f1f1;color:var(--ink);text-decoration:none;font-size:15px;line-height:1.6;cursor:pointer}
+#srsheet a small{display:block;color:#2563eb;font-size:12px}
+#srsheet a.more{display:none}
+#srsheet a.glr{color:#1d4ed8}
+#srsheet mark{background:#fde68a;padding:0 1px}
+#srsheet .mr{margin:6px 0;border:1px dashed #9ca3af;background:#fff;border-radius:10px;padding:6px 12px;font-size:14px;color:var(--sub)}
+mark.hit{background:#fde047;padding:0 2px;border-radius:3px}
+.hitblk{outline:3px solid #facc15;outline-offset:3px;border-radius:4px;transition:outline-color 1s}
+.backpill{position:fixed;left:12px;bottom:16px;z-index:25;display:none;align-items:center;background:#1d4ed8;border-radius:24px;box-shadow:0 2px 8px #0004}
+.backpill.show{display:flex}
+.backpill button{border:0;background:none;color:#fff;font-size:15px;padding:10px 6px 10px 14px}
+.backpill .bx{padding:10px 12px 10px 6px;opacity:.8}
+.glsr{display:block;width:100%;margin-top:10px;padding:10px;border:1px solid #2563eb;border-radius:10px;background:#eff6ff;color:#1d4ed8;font-size:15px}
+a.glch{color:#1d4ed8;text-decoration:underline;cursor:pointer}
+.n1{background:#dcfce7;color:#166534}.n2{background:#e0e7ff;color:#3730a3}.n3{background:#ede9fe;color:#5b21b6}
+.n4{background:#fae8ff;color:#86198f}.n5{background:#e0f2fe;color:#075985}.n6{background:#ffe4e6;color:#9f1239}
+.gltag{display:inline-block;font-size:12px;background:#166534;color:#fff;border-radius:999px;padding:0 8px;margin-right:6px;vertical-align:middle}
+.n7{background:#fef9c3;color:#854d0e}
+/* 國考英文＋發音 */
+.gllab.n8{background:#e8eefc;color:#2b4a9a}
+.saybar{display:flex;flex-wrap:wrap;gap:6px}
+.say{display:inline-flex;align-items:baseline;gap:4px;border:1px solid #c9d6f5;background:#f5f8ff;color:#1d2f5e;border-radius:14px;padding:4px 10px;font:inherit;font-size:.92em;cursor:pointer;text-align:left}
+.say:active{background:#dde7ff}
+.say small{color:#5a6a8a;font-weight:400}
+.say .sayzh{color:#777}
+.sayi{font-size:.9em}
+@media (prefers-color-scheme:dark){.say{background:#1f2738;border-color:#34405a;color:#dbe5ff}.say small{color:#9fb0d0}.gllab.n8{background:#25314d;color:#bcd0ff}}
+#foxtip{position:fixed;left:12px;right:12px;bottom:18px;z-index:9999;background:#222;color:#fff;border-radius:12px;padding:12px 14px;font-size:.95em;line-height:1.6;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+/* 手機閱讀改善（2026-11-25） */
+.tblwrap{-webkit-overflow-scrolling:touch;position:relative}
+.tblwrap th,.tblwrap td{min-width:4.2em}
+.tblwrap th:first-child,.tblwrap td:first-child{min-width:7.5em}
+.tblhint{display:none;font-size:13px;color:var(--sub);text-align:right;margin:-6px 0 8px}
+.tblwrap.scroll + .tblhint{display:block}
+h3 .h3en{display:block;font-size:.66em;font-weight:500;color:var(--sub);margin-top:2px;line-height:1.35}
+.modebar .fzbtn{border-color:#64748b;color:#334155;padding-left:10px;padding-right:10px}
+body.fz-s main{zoom:.88} body.fz-l main{zoom:1.12}
+@media(max-width:600px){
+  .chfab{display:none}              /* 章節與搜尋都在上方工具列，手機不再浮在內文上 */
+  .top{width:38px;height:38px;right:10px;bottom:12px;opacity:.85}
+  .backpill{left:8px;bottom:12px;max-width:calc(100% - 70px)}
+  .backpill button{font-size:14px;padding:8px 4px 8px 12px}
+  .backpill .bx{padding:8px 10px 8px 4px}
+  .tblwrap table{font-size:14px}
+  .tblwrap th,.tblwrap td{padding:6px 6px}
+  h2{font-size:20px} h3{font-size:18px}
+  .modebar{overflow-x:auto;justify-content:flex-start;flex-wrap:nowrap}
+  .modebar button{flex:0 0 auto}
+}
+/* 手機字級統一與卡片式表格（2026-11-25 第二版） */
+@media(max-width:600px){
+  body{font-size:16px;line-height:1.75}
+  .core{font-size:15.5px}
+  table.tnum{font-size:13.5px}
+  table.tnum th,table.tnum td{min-width:3.2em}
+  table.tnum th:first-child,table.tnum td:first-child{min-width:6em}
+  .tblwrap.stackwrap{overflow:visible}
+  table.stack,table.stack tbody,table.stack thead,table.stack tr,table.stack td,table.stack th{display:block;width:auto;min-width:0!important}
+  table.stack{border:0;background:none;font-size:15px;margin:8px 0}
+  table.stack tr.thdr{display:none}
+  table.stack tr.tcap{background:none;border:0;padding:0;margin:4px 0 6px}
+  table.stack tr.tcap th{font-weight:700;color:#9f1239;padding:0}
+  table.stack tr:not(.thdr):not(.tcap){background:#fff;border:1px solid var(--line);border-left:4px solid #9f1239;border-radius:8px;margin:0 0 8px;padding:5px 10px;line-height:1.6}
+  table.stack td,table.stack th{border:0;padding:2px 0;text-align:left;background:none}
+  table.stack tr:not(.tcap)>:first-child{font-weight:700;color:#1e3a8a;font-size:15.5px;border-bottom:1px dashed var(--line);padding-bottom:3px;margin-bottom:2px}
+  table.stack td[data-label]:not(:first-child)::before{content:attr(data-label) "｜";font-size:13px;color:#9f1239;font-weight:700}
+  table.stack.two td[data-label]:not(:first-child)::before{display:none}
+}
+@media(max-width:600px){ table.stack td.sh,table.stack th.sh{display:inline-block;margin-right:16px} }
+/* 🎧 聽讀模式 */
+.modebar .lisbtn{border-color:#0f766e;color:#0f766e;font-weight:700}
+.lisnow{background:#fef9c3!important;outline:3px solid #facc15;outline-offset:3px;border-radius:6px;transition:background .2s}
+tr.lisnow td,tr.lisnow th{background:#fef9c3!important}
+#lisbar{position:fixed;left:0;right:0;bottom:0;z-index:9000;background:#0f172a;color:#fff;padding:8px 10px calc(8px + env(safe-area-inset-bottom));box-shadow:0 -4px 16px rgba(0,0,0,.25)}
+#lisbar .lisst{font-size:14px;line-height:1.5;min-height:21px;margin-bottom:6px;color:#e2e8f0}
+#lisbar .lisst b{color:#fde047}
+#lisbar .lisbtns{display:flex;gap:6px;justify-content:space-between}
+#lisbar button{flex:1 1 0;min-width:0;background:#1e293b;color:#fff;border:1px solid #334155;border-radius:10px;padding:6px 2px;font-size:18px;line-height:1.1;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px}
+#lisbar button span{font-size:11.5px;color:#cbd5e1}
+#lisbar .lisgo{background:#0f766e;border-color:#14b8a6;flex:1.4 1 0}
+#lisbar .lismic.on{background:#b91c1c;border-color:#f87171;animation:lispulse 1.2s infinite}
+#lisbar .lismic.off{opacity:.45}
+#lisbar .lisrate{font-size:13px}
+@keyframes lispulse{50%{box-shadow:0 0 0 4px rgba(248,113,113,.35)}}
+body.listening{padding-bottom:120px}
+body.listening .top,body.listening .backpill,body.listening .chfab{display:none!important}
+.glsay{display:block;width:100%;margin:8px 0 0;padding:9px;border:1px solid #14b8a6;background:#f0fdfa;color:#0f766e;border-radius:10px;font:inherit;font-size:15px;cursor:pointer}
+#lisbar .lisset{display:flex;gap:6px;margin-top:6px}
+#lisbar .lisset[hidden]{display:none}
+#lisbar .lisset button{font-size:13px;padding:8px 4px;flex-direction:row;justify-content:center}
+#lisbar .lisset2{display:flex;margin-top:6px}
+#lisbar .lisset2 button{font-size:14px;padding:9px 4px;flex-direction:row;justify-content:center;background:#334155}
+#lisbar .lisset[hidden]+.lisset2{display:none}
+
+/* 生化導讀追加 */
+.core{display:block!important}.modebar,.briefhint,.secbtn{display:none!important}
+header .tools{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+header .tools button,header .tools a{border:0;background:rgba(255,255,255,.2);color:inherit;border-radius:14px;padding:3px 12px;font-size:14px;text-decoration:none}
+.sp{display:inline-block;border:0;background:none;padding:0 2px;margin:0 1px;font-size:.8em;line-height:1;vertical-align:1px;cursor:pointer;opacity:.7}
+.sp.play,.say.play{opacity:1;filter:drop-shadow(0 0 2px #2563eb)}
+i.en-term{cursor:default}
+.quiz{border-top:3px solid #9f1239;margin-top:22px;padding-top:4px}
+.qhead{display:flex;flex-wrap:wrap;align-items:center;gap:8px;color:#9f1239}
+.qhead .cnt{font-size:13px;color:#6b7280;font-weight:400}
+.qhead button{font-size:13px;border:1px solid #9f1239;background:#fff;color:#9f1239;border-radius:12px;padding:1px 10px}
+.qhead button.t{background:#9f1239;color:#fff}
+main .q,#tm .q{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:10px 12px;margin:10px 0}
+.q .lb{font-size:13px;color:#9f1239;font-weight:700}.q .tp{font-size:13px;color:#6b7280}.q .st{margin:4px 0 8px}
+.q .o{display:block;text-align:left;background:#f8fafc;border:1px solid #e5e7eb;border-radius:9px;padding:7px 10px;margin:6px 0;font-size:16px;cursor:pointer}
+.q .o b{color:#9f1239;margin-right:6px}.q .o.ok{background:#dcfce7;border-color:#16a34a}.q .o.no{background:#fee2e2;border-color:#dc2626}
+.q.done .o{cursor:default}
+.q .exp{border-top:1px dashed #d1d5db;margin-top:8px;padding-top:6px;font-size:15.5px}
+.q .exp ul{list-style:none;padding-left:2px;margin:6px 0}.q .exp li{margin:3px 0}
+.v{font-weight:700}.v.ok{color:#16a34a}.v.no{color:#dc2626}
+.fig{background:#f3f4f6;border-radius:8px;padding:6px 10px;font-size:14.5px;color:#4b5563;margin:4px 0 6px}
+.glz{background:#eff6ff;border-radius:8px;padding:6px 10px;margin-top:6px;font-size:14.5px}.glz b{color:#1d4ed8}
+#tm{position:fixed;inset:0;background:#fafaf9;z-index:25;overflow:auto;display:none}#tm.show{display:block}
+#tm .in{max-width:760px;margin:0 auto;padding:12px 14px 120px}
+#tm .top{position:sticky;top:0;background:#9f1239;color:#fff;margin:-12px -14px 12px;padding:8px 14px;display:flex;align-items:center;gap:8px;z-index:2}
+#tm .top b{flex:1}#tm .top button{background:rgba(255,255,255,.2);color:#fff;border:0;border-radius:14px;padding:3px 12px;font-size:14px}
+.pick{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 12px}.pick button{border:1px solid #9f1239;background:#fff;color:#9f1239;border-radius:14px;padding:4px 12px;font-size:14.5px}
+.pick button.on{background:#9f1239;color:#fff}
+.go{display:block;width:100%;border:0;background:#9f1239;color:#fff;border-radius:12px;padding:10px;font-size:17px;margin:12px 0}.go.gray{background:#6b7280}
+.tprog{height:6px;background:#e5e7eb;border-radius:3px;margin:6px 0 10px;overflow:hidden}.tprog i{display:block;height:100%;background:#16a34a}
+.hist{width:100%;border-collapse:collapse;font-size:14px}.hist td{border-bottom:1px solid #e5e7eb;padding:4px 2px}
+.score{font-size:34px;font-weight:700;color:#9f1239;text-align:center;margin:10px 0 0}
+.redo2{font-size:13px;border:1px solid #6b7280;background:#fff;border-radius:12px;padding:2px 10px}
+.lead2{color:#4b5563}
+.chtest{display:block;width:100%;border:0;background:#9f1239;color:#fff;border-radius:12px;padding:10px;font-size:16px;margin:16px 0}
+.q button.sp,#tm .q button.sp{display:inline-block;width:auto;margin:0 1px;padding:0 2px;border:0;background:none;font-size:.8em;min-height:0}
+.lisfab{position:fixed;right:14px;bottom:18px;z-index:15;border:0;background:#9f1239;color:#fff;border-radius:24px;padding:10px 16px;font-size:16px;box-shadow:0 2px 10px rgba(0,0,0,.25)}
+body.listening .lisfab{display:none}
+.q .exp{display:block!important}
+</style></head>
+<body id="top" data-ch="4">
+<header>
+  <div class="book">營養師國考・生物化學導讀（依考選部命題大綱整理）</div>
+  <h1>第 4 章　蛋白質與胺基酸</h1>
+  <div class="en">Chapter 4 Proteins and Amino Acids</div>
+  <div class="tools"><button id="lisBtn">🎧 聽讀</button><button data-test="all">📝 本章測驗（41 題）</button><a href="index.html">全部章節</a><a href="#s0">本章目錄</a></div>
+</header>
+<main>
+<nav class="toc"><b>本章目錄</b><a href="#s0">本章地圖：從胺基酸到蛋白質，再拆回來</a><a href="#s1">4.1 胺基酸的構造與性質</a><a class="sub" href="#h11">共同結構與 L 型</a><a class="sub" href="#h12">側鏈分類</a><a class="sub" href="#h13">必需與條件式必需胺基酸</a><a href="#s2">4.2 蛋白質的結構、摺疊與變性</a><a class="sub" href="#h21">一～四級結構</a><a class="sub" href="#h22">摺疊與變性</a><a class="sub" href="#h23">纖維狀蛋白：膠原蛋白與角蛋白</a><a class="sub" href="#h24">胜肽怎麼定序：Edman 降解</a><a href="#s3">4.3 血紅素、肌紅蛋白與運氧</a><a class="sub" href="#h31">兩種攜氧蛋白</a><a class="sub" href="#h32">讓血紅素放氧的因素</a><a class="sub" href="#h33">血紅素疾病</a><a href="#s4">4.4 胺基酸的分解：轉胺、尿素循環與碳骨架</a><a class="sub" href="#h41">蛋白質的消化</a><a class="sub" href="#h42">轉胺作用與氧化去胺</a><a class="sub" href="#h43">尿素循環</a><a class="sub" href="#h44">碳骨架：生糖與生酮</a><a class="sub" href="#h45">先天代謝疾病與器官分工</a><a href="#s5">4.5 胺基酸做成的特殊物質</a><a class="sub" href="#h51">原料配對表</a><a class="sub" href="#h52">肌酸、穀胱甘肽與 SAM</a><a class="sub" href="#h53">激素的原料總整理</a><a href="#s6">本章重點整理</a><a class="sub" href="#h61">讀完請自我檢查：我能不能……</a></nav>
+<div class="note">怎麼讀：先看橘色框「這節要說明什麼」和粉紅色「一句話先懂」，再往下讀；<span class="gl" data-gl="condess">藍色虛線</span>的名詞點一下會跳出小卡；英文旁的 🔊 可以聽發音（第一次按會下載發音檔）；每節最後有近五年國考題，選完才會出現解析。</div>
+<section class="sec" id="s0">
+<h2>本章地圖：從胺基酸到蛋白質，再拆回來</h2>
+<div class="en">Big picture — 先懂這一章要說什麼</div>
+<div class="lead"><b>破題</b> 蛋白質是 20 種胺基酸串成的長鏈，<span class="key">摺成特定形狀才能工作</span>（酵素、血紅素、膠原蛋白、抗體）。吃進來的蛋白質被拆成胺基酸，一部分組回身體的蛋白質，多的就分解：<span class="key">氮變成尿素排掉，碳骨架拿去產能、做葡萄糖或做酮體</span>；還有一些胺基酸被改造成激素、神經傳導物質等特殊小分子。這一章就照「結構 → 功能 → 分解 → 特殊產物」的順序走。</div>
+<figure class="pic"><svg viewBox="0 0 480 280" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,sans-serif">
+<defs><marker id="m40" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 z" fill="#374151"/></marker></defs>
+<g font-size="14.5" text-anchor="middle">
+<rect x="10" y="10" width="140" height="40" rx="10" fill="#fde68a" stroke="#b45309"/><text x="80" y="35">食物蛋白質</text>
+<rect x="170" y="10" width="140" height="40" rx="10" fill="#bbf7d0" stroke="#15803d"/><text x="240" y="35" font-weight="700">胺基酸池</text>
+<rect x="330" y="10" width="140" height="40" rx="10" fill="#dbeafe" stroke="#2563eb"/><text x="400" y="30">身體蛋白質</text><text x="400" y="46" font-size="14">4.2、4.3</text>
+<rect x="10" y="130" width="140" height="48" rx="10" fill="#fee2e2" stroke="#dc2626"/><text x="80" y="150">胺基（氮）</text><text x="80" y="170" font-size="14">→ 尿素（4.4）</text>
+<rect x="170" y="130" width="140" height="48" rx="10" fill="#fef9c3" stroke="#a16207"/><text x="240" y="150">碳骨架</text><text x="240" y="170" font-size="14">→ 能量／糖／酮體</text>
+<rect x="330" y="130" width="140" height="48" rx="10" fill="#ede9fe" stroke="#7c3aed"/><text x="400" y="150">特殊產物</text><text x="400" y="170" font-size="14">激素、神經物質 4.5</text></g>
+<g stroke="#374151" stroke-width="2" fill="none"><path d="M152,30 L166,30" marker-end="url(#m40)"/><path d="M312,24 L326,24" marker-end="url(#m40)"/><path d="M326,40 L312,40" marker-end="url(#m40)"/>
+<path d="M220,52 L100,126" marker-end="url(#m40)"/><path d="M240,52 L240,126" marker-end="url(#m40)"/><path d="M260,52 L380,126" marker-end="url(#m40)"/></g>
+<text x="240" y="220" font-size="14" text-anchor="middle">轉胺作用（B6）把胺基交給 α-酮戊二酸 → 麩胺酸</text>
+<text x="240" y="244" font-size="14" text-anchor="middle">麩胺酸在肝臟放出 NH₃ → 尿素循環 → 腎臟排出</text>
+<text x="240" y="268" font-size="13.5" text-anchor="middle" fill="#6b7280">人體每天約有 300 公克蛋白質在「拆了又做」（周轉）</text>
+</svg><figcaption>胺基酸池是中心：從食物和身體蛋白分解進來，再出去做新的蛋白質、分解掉或做成特殊產物。胺基酸不能像脂肪那樣大量儲存。</figcaption></figure>
+<div class="path">
+<div class="step"><span class="sn">4.1</span><div><b>胺基酸的構造與性質</b><br><span class="sq">側鏈分類、帶電、必需與條件式必需胺基酸。</span></div></div>
+<div class="arr">↓ 胺基酸接起來、摺起來</div>
+<div class="step"><span class="sn">4.2</span><div><b>蛋白質的結構、摺疊與變性</b><br><span class="sq">一～四級結構、變性、膠原蛋白與角蛋白、胜肽定序。</span></div></div>
+<div class="arr">↓ 結構決定功能的最佳例子</div>
+<div class="step"><span class="sn">4.3</span><div><b>血紅素、肌紅蛋白與運氧</b><br><span class="sq">四聚體與單體、氧解離曲線、2,3-BPG、鐮刀型與地中海型貧血。</span></div></div>
+<div class="arr">↓ 多的胺基酸怎麼拆？</div>
+<div class="step"><span class="sn">4.4</span><div><b>胺基酸的分解：轉胺、尿素循環與碳骨架</b><br><span class="sq">消化酵素、轉胺、尿素在肝臟做、生糖與生酮、先天代謝疾病。</span></div></div>
+<div class="arr">↓ 有些胺基酸變成重要的小分子</div>
+<div class="step"><span class="sn">4.5</span><div><b>胺基酸做成的特殊物質</b><br><span class="sq">兒茶酚胺、血清素、GABA、NO、肌酸、穀胱甘肽、SAM 與轉甲基。</span></div></div>
+</div>
+<div class="nut"><b class="t">考試怎麼考</b>：111～115 年國考這一章共 <b>41 題</b>。最常考：胺基酸做成的特殊物質（13 題）、胺基酸分解（11 題）。可以搭配圖解頁 <a href="https://2024jing.github.io/dietetics-quiz/protein.html">蛋白質（圖解）</a>。</div>
+</section>
+
+<section class="sec" id="s1">
+<h2><span class="no">4.1</span>胺基酸的構造與性質</h2>
+<div class="en">Amino Acids: Structure and Properties</div>
+<div class="lead"><div><span class="lt">這節要說明什麼？</span>胺基酸的共同結構、<b>側鏈</b>怎麼分類、在 pH 7 時誰帶正電誰帶負電、哪些是<b>必需</b>和<b>條件式必需</b>胺基酸。</div><div><span class="lt lt2">為什麼放第一節？</span>蛋白質怎麼摺、酵素怎麼催化、胺基酸怎麼分解，全都看側鏈；先認得 20 個側鏈的「個性」。</div></div>
+<div class="oneline">每個胺基酸都有中心碳、胺基、羧基、氫，只差一個側鏈；側鏈決定它怕不怕水、帶不帶電，也決定它在蛋白質裡的位置和工作。</div>
+<div class="think">頭髮燙捲、雞蛋煮熟，背後都和胺基酸的側鏈有關。你能猜出各是哪一種側鏈在起作用嗎？</div>
+
+<h3 id="h11">共同結構與 L 型</h3>
+<p class="core">中心的 α 碳接上胺基（–NH₂）、羧基（–COOH）、氫和側鏈 R；人體蛋白質只用 L 型胺基酸；甘胺酸的側鏈是 H，沒有不對稱碳。</p>
+<ul class="dots">
+<li>在體內 pH 下，胺基帶正電（–NH₃⁺）、羧基帶負電（–COO⁻），叫<b>兩性離子</b>。</li>
+<li><b>等電點 pI</b>：胺基酸（或蛋白質）淨電荷為零的 pH。溶液 pH 低於 pI → 帶正電；高於 pI → 帶負電。</li>
+<li>人體合成蛋白質只用 <b>L 型</b>；D 型胺基酸出現在細菌細胞壁等。</li>
+</ul>
+
+<h3 id="h12">側鏈分類</h3>
+<p class="core">非極性（藏在裡面）、極性不帶電（含 –OH、–SH、醯胺）、酸性帶負電（Asp、Glu）、鹼性帶正電（Lys、Arg、His）。</p>
+<div class="tblwrap stackwrap"><table class="stack"><tr class="thdr"><th>類別</th><th>胺基酸</th><th>記重點</th></tr><tr><td data-label="類別">非極性</td><td data-label="胺基酸">甘、丙、纈、白、異白、甲硫、苯丙、色、脯</td><td data-label="記重點">疏水，多在蛋白質內部；脯胺酸的環會讓鏈轉彎</td></tr><tr><td data-label="類別">含羥基（–OH）</td><td data-label="胺基酸"><b>絲胺酸、蘇胺酸、酪胺酸</b></td><td data-label="記重點">可以被磷酸化（第 1 章 1.3）；酪胺酸的 –OH 接在苯環上</td></tr><tr><td data-label="類別">含硫</td><td data-label="胺基酸"><b>半胱胺酸</b>（–SH）、甲硫胺酸</td><td data-label="記重點">兩個半胱胺酸的 –SH 氧化成<b>雙硫鍵</b>（胱胺酸）</td></tr><tr><td data-label="類別">醯胺</td><td data-label="胺基酸">天門冬醯胺、麩醯胺酸</td><td data-label="記重點">麩醯胺酸是血中最多的胺基酸，搬運氮</td></tr><tr><td data-label="類別">酸性（帶負電）</td><td data-label="胺基酸"><b>天門冬胺酸、麩胺酸</b></td><td data-label="記重點">pH 7 時帶負電</td></tr><tr><td data-label="類別">鹼性（帶正電）</td><td data-label="胺基酸"><b>離胺酸、精胺酸</b>、組胺酸</td><td data-label="記重點">組胺酸 pKa 約 6，pH 7 時大多不帶電，常在活性部位做酸鹼催化</td></tr></table></div>
+
+<h3 id="h13">必需與條件式必需胺基酸</h3>
+<p class="core">必需胺基酸 9 種：組胺酸、異白胺酸、白胺酸、離胺酸、甲硫胺酸、苯丙胺酸、蘇胺酸、色胺酸、纈胺酸。平常夠、特殊情況不夠的叫條件式必需。</p>
+<ul class="dots">
+<li><b>支鏈胺基酸</b>：白胺酸、異白胺酸、纈胺酸，主要在<b>肌肉</b>分解。</li>
+<li><b class="gl" data-gl="condess">條件式必需胺基酸</b> <i class="en-term">conditionally essential amino acid</i>：精胺酸、麩醯胺酸、半胱胺酸、酪胺酸、甘胺酸、脯胺酸。例如早產兒、重大創傷、燒燙傷時需求大於合成。</li>
+<li><b>酪胺酸</b>由苯丙胺酸羥化而來；<b>PKU</b>（苯丙胺酸羥化酶缺乏）的病人做不出酪胺酸，酪胺酸就變成必需。</li>
+<li><b>半胱胺酸</b>由甲硫胺酸的硫做成（轉硫，需要 B6）。</li>
+</ul>
+<div class="quiz"><h3 class="qhead">本節國考題 <span class="cnt"></span><button class="t" data-test="4.1">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="114-2-3102-40"></div><div class="q" data-id="114-1-3102-38"></div><div class="q" data-id="112-2-3102-23"></div><div class="q" data-id="111-1-3102-30"></div></div></div>
+</section>
+
+<section class="sec" id="s2">
+<h2><span class="no">4.2</span>蛋白質的結構、摺疊與變性</h2>
+<div class="en">Protein Structure, Folding and Denaturation</div>
+<div class="lead"><div><span class="lt">這節要說明什麼？</span>蛋白質的<b>一～四級結構</b>各靠什麼力量維持；摺疊和<b>變性</b>；兩種纖維狀蛋白——<b>膠原蛋白</b>（需要維生素 C）和<b>角蛋白</b>；怎麼讀出胜肽的序列（Edman 降解）。</div><div><span class="lt lt2">為什麼接在 4.1 後面？</span>側鏈的個性決定蛋白質摺成什麼形狀，形狀決定功能。先懂結構，4.3 的血紅素才看得懂。</div></div>
+<div class="oneline">一級結構是胺基酸順序（胜肽鍵）；二級是螺旋和褶板（主鏈氫鍵）；三級是整條鏈的立體形狀（側鏈間作用、雙硫鍵）；四級是多條鏈組合。變性破壞二～四級，不斷胜肽鍵。</div>
+<div class="think">雞蛋煮熟以後就回不去了；但有些蛋白質（例如 RNase A）加熱後冷卻又能恢復活性。差別在哪裡？</div>
+
+<h3 id="h21">一～四級結構</h3>
+<p class="core">一級：胜肽鍵串起的順序。二級：α-螺旋、β-褶板（主鏈 C=O 和 N–H 的氫鍵）。三級：疏水作用、氫鍵、離子鍵（鹽橋）、雙硫鍵。四級：次單元組合。</p>
+<figure class="pic"><svg viewBox="0 0 480 200" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,sans-serif">
+<g font-size="14.5" text-anchor="middle" font-weight="700"><text x="60" y="22">一級</text><text x="180" y="22">二級</text><text x="300" y="22">三級</text><text x="420" y="22">四級</text></g>
+<g fill="#93c5fd" stroke="#1d4ed8"><circle cx="20" cy="70" r="9"/><circle cx="40" cy="70" r="9"/><circle cx="60" cy="70" r="9"/><circle cx="80" cy="70" r="9"/><circle cx="100" cy="70" r="9"/></g>
+<path d="M150,50 q15,10 0,20 q-15,10 0,20 q15,10 0,20 q-15,10 0,20" fill="none" stroke="#dc2626" stroke-width="4"/>
+<path d="M190,50 l20,0 l-20,14 l20,0 l-20,14 l20,0" fill="none" stroke="#16a34a" stroke-width="4"/>
+<path d="M270,60 C250,90 280,120 300,100 C330,70 340,120 310,140 C280,160 260,130 290,120" fill="none" stroke="#7c3aed" stroke-width="5"/>
+<g fill="#c4b5fd" stroke="#6d28d9"><circle cx="400" cy="70" r="22"/><circle cx="442" cy="70" r="22"/><circle cx="400" cy="112" r="22" fill="#fca5a5" stroke="#b91c1c"/><circle cx="442" cy="112" r="22" fill="#fca5a5" stroke="#b91c1c"/></g>
+<g font-size="13.5" text-anchor="middle"><text x="60" y="110">胺基酸順序</text><text x="60" y="128">胜肽鍵</text><text x="180" y="168">α-螺旋、β-褶板</text><text x="180" y="186">主鏈氫鍵</text><text x="300" y="168">整條鏈的形狀</text><text x="300" y="186">側鏈作用、雙硫鍵</text><text x="420" y="168">多條鏈組合</text><text x="420" y="186">例：血紅素 α2β2</text></g>
+</svg><figcaption>變性（加熱、強酸鹼、酒精、尿素）破壞的是二～四級結構；一級結構靠共價的胜肽鍵，不會被打斷。</figcaption></figure>
+<ul class="dots">
+<li><b>一級結構</b> <i class="en-term">primary structure</i>：胺基酸依序以<b>胜肽鍵</b>（共價鍵）結合成多胜肽鏈。順序由基因決定，也決定後面所有的形狀。</li>
+<li><b>二級結構</b>：靠<b>主鏈</b>之間的氫鍵；脯胺酸會打斷 α-螺旋。</li>
+<li><b>三級結構</b>：球狀蛋白把疏水側鏈藏在中間、親水側鏈朝外；<b>疏水作用</b>是摺疊最主要的驅動力；<b>雙硫鍵</b>（半胱胺酸）在細胞外的蛋白質特別多。</li>
+<li><b>四級結構</b>：多條鏈靠非共價力組合，例如血紅素（α2β2）。</li>
+</ul>
+
+<h3 id="h22">摺疊與變性</h3>
+<p class="core">正確摺疊需要分子伴護蛋白幫忙；變性讓蛋白質失去形狀和功能。強酸、強鹼改變側鏈電荷、破壞鹽橋；尿素、酒精破壞氫鍵與疏水作用；β-巰基乙醇打斷雙硫鍵。</p>
+<ul class="dots">
+<li>摺疊是讓自由能降低的過程（疏水基團藏起來、形成大量氫鍵）；<b>構形熵</b>其實是降低的，靠疏水作用等補回來。</li>
+<li><b>分子伴護蛋白</b> <i class="en-term">chaperone</i>（熱休克蛋白）：幫新合成的蛋白質正確摺疊，避免聚集。</li>
+<li><b>核糖核酸酶 A</b>（RNase A）：有 4 個雙硫鍵，非常耐熱，60°C 不失活；用尿素加 β-巰基乙醇完全變性後，移除變性劑還能自己摺回來——證明「一級結構決定立體結構」。</li>
+<li>摺錯的蛋白質會聚集成類澱粉，例如阿茲海默症、狂牛症（普利昂蛋白）。</li>
+</ul>
+
+<h3 id="h23">纖維狀蛋白：膠原蛋白與角蛋白</h3>
+<p class="core">膠原蛋白是三股螺旋，每三個胺基酸就有一個甘胺酸，脯胺酸、離胺酸要靠維生素 C 羥化；α-角蛋白是頭髮、指甲的主要蛋白質，雙硫鍵很多。</p>
+<ul class="dots">
+<li><b class="gl" data-gl="collagen">膠原蛋白</b> <i class="en-term">collagen</i>：人體含量最多的蛋白質（皮膚、骨骼、肌腱）。三條鏈纏成三股螺旋，序列重複 Gly-X-Y（X、Y 常是脯胺酸、羥脯胺酸）。</li>
+<li><b>羥化</b>：脯胺酸羥化酶、離胺酸羥化酶把脯胺酸「加上 –OH」成羥脯胺酸，需要 <b>Fe²⁺、維生素 C</b>、O₂、α-酮戊二酸。維生素 C 讓酵素的鐵保持還原態；缺乏 → 三股螺旋不穩 → <b>壞血病</b>（牙齦出血、傷口難癒合）。</li>
+<li><b>α-角蛋白</b> <i class="en-term">alpha-keratin</i>：頭髮、指甲、皮膚外層；α-螺旋為主，半胱胺酸多、雙硫鍵多所以堅硬。燙髮就是先打斷雙硫鍵、塑形後再重新接上。</li>
+</ul>
+
+<h3 id="h24">胜肽怎麼定序：Edman 降解</h3>
+<p class="core">Edman 降解每次從 N 端拿掉一個胺基酸並辨認，一個一個讀出順序。</p>
+<p>例如 Ser-Pro-Gly-Ala-Arg（N 端 → C 端）連續做兩次 Edman 反應，依序拿掉 Ser、Pro，剩下 <b>Gly-Ala-Arg</b>。從 C 端拿的則是羧肽酶。</p>
+<div class="quiz"><h3 class="qhead">本節國考題 <span class="cnt"></span><button class="t" data-test="4.2">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="115-2-3102-36"></div><div class="q" data-id="114-1-3102-36"></div><div class="q" data-id="113-1-3102-43"></div><div class="q" data-id="112-2-3102-24"></div><div class="q" data-id="112-1-3102-26"></div><div class="q" data-id="112-1-3102-33"></div><div class="q" data-id="111-1-3102-33"></div></div></div>
+</section>
+<section class="sec" id="s3">
+<h2><span class="no">4.3</span>血紅素、肌紅蛋白與運氧</h2>
+<div class="en">Hemoglobin, Myoglobin and Oxygen Transport</div>
+<div class="lead"><div><span class="lt">這節要說明什麼？</span><b>血紅素</b>和<b>肌紅蛋白</b>的結構差別、為什麼一個是 S 形曲線一個是雙曲線；什麼讓血紅素比較容易放氧（<b>2,3-BPG</b>、H⁺、CO₂）；<b>鐮刀型</b>和<b>地中海型</b>貧血是哪裡出錯。</div><div><span class="lt lt2">為什麼接在 4.2 後面？</span>這是「結構決定功能」最經典的例子：四級結構讓血紅素能在肺抓氧、在組織放氧；一個胺基酸換掉就生病。</div></div>
+<div class="oneline">肌紅蛋白一條鏈、抓氧很緊，負責在肌肉存氧；血紅素四條鏈（α2β2），一個氧結合後其他的更容易結合（協同性），所以在肺抓得住、在組織放得掉。</div>
+<div class="think">為什麼到高山住幾天後，比較不會喘？身體在血液裡做了什麼調整？</div>
+
+<h3 id="h31">兩種攜氧蛋白</h3>
+<p class="core">血紅素：α2β2 四聚體，4 個血基質（Fe²⁺），一個分子帶 4 個 O₂，S 形曲線。肌紅蛋白：單一條鏈、1 個血基質，親和力更高，雙曲線。</p>
+<figure class="pic"><svg viewBox="0 0 480 260" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,sans-serif">
+<line x1="50" y1="220" x2="460" y2="220" stroke="#374151" stroke-width="2"/><line x1="50" y1="220" x2="50" y2="20" stroke="#374151" stroke-width="2"/>
+<text x="455" y="244" font-size="14" text-anchor="end">氧分壓 PO₂ →</text><text x="30" y="120" font-size="14" transform="rotate(-90 30 120)" text-anchor="middle">氧飽和度</text>
+<path d="M50,220 C70,90 110,50 455,40" fill="none" stroke="#7c3aed" stroke-width="4"/>
+<path d="M50,220 C140,215 160,110 230,70 C300,40 380,38 455,36" fill="none" stroke="#dc2626" stroke-width="4"/>
+<path d="M50,220 C170,215 200,130 270,85 C330,55 400,46 455,42" fill="none" stroke="#dc2626" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="120" y="70" font-size="14" fill="#6d28d9">肌紅蛋白</text>
+<text x="300" y="100" font-size="14" fill="#b91c1c">血紅素（S 形）</text>
+<text x="300" y="150" font-size="13.5" fill="#b91c1c">右移：2,3-BPG↑、H⁺↑、</text><text x="300" y="168" font-size="13.5" fill="#b91c1c">CO₂↑、溫度↑ → 易放氧</text>
+<line x1="120" y1="220" x2="120" y2="228" stroke="#374151"/><text x="120" y="244" font-size="14" text-anchor="middle">組織</text>
+<line x1="400" y1="220" x2="400" y2="228" stroke="#374151"/><text x="400" y="244" font-size="14" text-anchor="middle">肺</text>
+</svg><figcaption>在組織的低氧分壓下，肌紅蛋白仍然抓著氧（存氧），血紅素卻已放掉不少（送氧）；曲線右移時放得更多。</figcaption></figure>
+<ul class="dots">
+<li><b>血紅素</b> <i class="en-term">hemoglobin</i>：成人主要是 α2β2；胎兒血紅素 α2γ2 對氧親和力較高。每個次單元一個<b>血基質</b>，鐵必須是 <b>Fe²⁺</b> 才能結合氧。</li>
+<li><b>協同性</b>：一個次單元抓到氧後，形狀改變，其他次單元更容易抓氧 → S 形曲線。</li>
+<li><b>肌紅蛋白</b> <i class="en-term">myoglobin</i>：骨骼肌、心肌，單一條鏈，抓氧比血紅素更緊；肌肉受傷時漏到血中。</li>
+<li>細菌等原核生物一般沒有血紅素；神經球蛋白在神經、細胞球蛋白在多種細胞。</li>
+</ul>
+
+<h3 id="h32">讓血紅素放氧的因素</h3>
+<p class="core">2,3-BPG、H⁺（pH 下降）、CO₂、溫度上升都讓曲線右移，血紅素比較容易把氧交給組織。</p>
+<ul class="dots">
+<li><b class="gl" data-gl="bpg">2,3-BPG</b>：紅血球糖解支路產物（第 2 章 2.2），結合在去氧血紅素中間，<b>降低對氧的親和力</b>。到<b>高山</b>、慢性缺氧、貧血時增加，是重要的<b>異位調節劑</b>。</li>
+<li><b>波耳效應</b>：組織代謝旺盛 → CO₂、H⁺ 多 → 血紅素放氧。</li>
+<li>一氧化碳和血紅素的親和力是氧的 200 倍以上，佔住位置讓氧上不去。</li>
+</ul>
+
+<h3 id="h33">血紅素疾病</h3>
+<p class="core">鐮刀型貧血：β 鏈第 6 個胺基酸麩胺酸換成纈胺酸（點突變、置換）。地中海型貧血：α 或 β 鏈「做得太少」。</p>
+<div class="tblwrap stackwrap"><table class="stack"><tr class="thdr"><th></th><th>鐮刀型貧血</th><th>地中海型貧血</th></tr><tr><td data-label="">問題</td><td data-label="鐮刀型貧血"><b>β 鏈</b>的胺基酸<b>被換掉</b>（Glu → Val）</td><td data-label="地中海型貧血">α 或 β 鏈<b>合成不足</b></td></tr><tr><td data-label="">原因</td><td data-label="鐮刀型貧血">單一鹼基置換（不是刪除）</td><td data-label="地中海型貧血">α 型多是基因刪除；β 型多是點突變</td></tr><tr><td data-label="">結果</td><td data-label="鐮刀型貧血">去氧時血紅素黏成長條，紅血球變成鐮刀狀、易破、堵血管</td><td data-label="地中海型貧血">小球性貧血；台灣、東南亞、地中海常見</td></tr><tr><td data-label="">其他</td><td data-label="鐮刀型貧血">帶原者對瘧疾有抵抗力</td><td data-label="地中海型貧血">和缺鐵性貧血都是小球性，但<b>不要隨便補鐵</b>（可能鐵過量）</td></tr></table></div>
+<div class="nut"><b class="t">圖解頁</b>：<a href="https://2024jing.github.io/dietetics-quiz/protein.html">蛋白質（圖解）</a>有血紅素與肌紅蛋白的圖卡。</div>
+<div class="quiz"><h3 class="qhead">本節國考題 <span class="cnt"></span><button class="t" data-test="4.3">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="115-2-3102-44"></div><div class="q" data-id="113-2-3102-10"></div><div class="q" data-id="113-2-3102-41"></div><div class="q" data-id="112-1-3102-35"></div><div class="q" data-id="111-2-3102-34"></div><div class="q" data-id="111-1-3102-31"></div></div></div>
+</section>
+
+<section class="sec" id="s4">
+<h2><span class="no">4.4</span>胺基酸的分解：轉胺、尿素循環與碳骨架</h2>
+<div class="en">Amino Acid Catabolism: Transamination, Urea Cycle and Carbon Skeletons</div>
+<div class="lead"><div><span class="lt">這節要說明什麼？</span>蛋白質怎麼被<b>消化酵素</b>切開；胺基酸的胺基怎麼經<b>轉胺作用</b>集中到麩胺酸、在肝臟變成<b>尿素</b>；碳骨架怎麼分成<b>生糖</b>和<b>生酮</b>；常考的<b>先天代謝疾病</b>；腎臟和肌肉在胺基酸代謝中的角色。</div><div><span class="lt lt2">為什麼接在這裡？</span>前三節講蛋白質「做什麼」，這節講多出來的胺基酸「怎麼處理」。它連到第 2 章的糖質新生、第 3 章的酮體。</div></div>
+<div class="oneline">胺基酸先把胺基交給 α-酮戊二酸（轉胺，需要 B6），麩胺酸在肝臟放出 NH₃，進入尿素循環做成尿素；剩下的碳骨架變成丙酮酸或檸檬酸循環中間物（生糖）、或乙醯輔酶 A／乙醯乙酸（生酮）。</div>
+<div class="think">肝硬化病人為什麼會神智不清（肝昏迷）？腎衰竭病人抽血時哪個數值會升高？</div>
+
+<h3 id="h41">蛋白質的消化</h3>
+<p class="core">胃：胃蛋白酶（胃酸活化）。小腸：胰蛋白酶、胰凝乳蛋白酶、彈性蛋白酶、羧肽酶（都是酶原，由腸激酶啟動），再由刷狀緣胜肽酶切成胺基酸、雙胜肽、三胜肽吸收。</p>
+<ul class="dots">
+<li><b>胰蛋白酶</b> <i class="en-term">trypsin</i>：把多胜肽切成短胜肽；它也負責活化其他胰臟酶原（第 1 章 1.3）。</li>
+<li>新生兒小腸可用胞飲作用吸收完整抗體（母乳 IgA、IgG）。</li>
+</ul>
+
+<h3 id="h42">轉胺作用與氧化去胺</h3>
+<p class="core">轉胺酶（PLP）：胺基酸＋α-酮戊二酸 ⇌ α-酮酸＋麩胺酸；可逆、不產生游離氨。麩胺酸去氫酶在肝臟粒線體把麩胺酸的胺基放成 NH₃。</p>
+<figure class="pic"><svg viewBox="0 0 480 210" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,sans-serif">
+<defs><marker id="m44" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 z" fill="#374151"/></marker></defs>
+<g font-size="14.5" text-anchor="middle">
+<rect x="8" y="16" width="130" height="36" rx="9" fill="#fde68a" stroke="#b45309"/><text x="73" y="39">胺基酸</text>
+<rect x="8" y="96" width="130" height="36" rx="9" fill="#fef9c3" stroke="#a16207"/><text x="73" y="119">α-酮酸（碳骨架）</text>
+<rect x="190" y="16" width="130" height="36" rx="9" fill="#bbf7d0" stroke="#15803d"/><text x="255" y="39">α-酮戊二酸</text>
+<rect x="190" y="96" width="130" height="36" rx="9" fill="#bbf7d0" stroke="#15803d"/><text x="255" y="119" font-weight="700">麩胺酸</text>
+<rect x="352" y="96" width="120" height="36" rx="9" fill="#fee2e2" stroke="#dc2626"/><text x="412" y="119">NH₃</text>
+<rect x="352" y="160" width="120" height="40" rx="9" fill="#dbeafe" stroke="#2563eb"/><text x="412" y="185" font-weight="700">尿素</text></g>
+<g stroke="#374151" stroke-width="2"><path d="M73,54 L73,92" marker-end="url(#m44)"/><path d="M255,54 L255,92" marker-end="url(#m44)"/><path d="M322,114 L348,114" marker-end="url(#m44)"/><path d="M412,134 L412,156" marker-end="url(#m44)"/><path d="M140,34 L186,34" stroke-dasharray="4 3" marker-end="url(#m44)"/></g>
+<g font-size="13.5"><text x="164" y="80" text-anchor="middle" fill="#7c3aed">轉胺酶</text><text x="164" y="98" text-anchor="middle" fill="#7c3aed">（PLP）</text><text x="335" y="90" text-anchor="middle" fill="#6b7280">去氫酶</text><text x="300" y="184" fill="#1d4ed8">肝臟</text><text x="300" y="202" fill="#1d4ed8">尿素循環</text></g>
+</svg><figcaption>胺基被「集中」到麩胺酸，再在肝臟一次放出來做尿素。麩胺酸交出胺基後變回 α-酮戊二酸（不是 β-酮戊二酸）。</figcaption></figure>
+<ul class="dots">
+<li><b class="gl" data-gl="transam">轉胺酶</b> <i class="en-term">aminotransferase</i>：輔酶 <b>PLP（B6）</b>。ALT（GPT）：丙胺酸 ⇌ 丙酮酸；AST（GOT）：天門冬胺酸 ⇌ 草醯乙酸。肝細胞受損時漏到血中。</li>
+<li>轉胺作用可逆，也可以用來<b>合成</b>非必需胺基酸。</li>
+<li>肌肉的胺基用<b>丙胺酸</b>（葡萄糖-丙胺酸循環）和<b>麩醯胺酸</b>送到肝臟、腎臟。</li>
+</ul>
+
+<h3 id="h43">尿素循環</h3>
+<p class="core">在肝臟，一半在粒線體、一半在細胞質；NH₃＋CO₂ → 胺甲醯磷酸 → 與鳥胺酸成瓜胺酸 →（加入天門冬胺酸的氮）→ 精胺酸 → 切出尿素、回到鳥胺酸。</p>
+<ul class="dots">
+<li>每個尿素帶 2 個氮：一個來自 NH₃，一個來自<b>天門冬胺酸</b>；耗 3 ATP（4 個高能鍵）。</li>
+<li>限速酶：胺甲醯磷酸合成酶 I（需 N-乙醯麩胺酸活化）。</li>
+<li>尿素主要來自<b>胺基酸</b>；核酸的嘌呤變成尿酸（第 5 章），脂肪不含氮。</li>
+<li>肝衰竭 → 尿素做不出來 → <b>血氨升高</b> → 肝昏迷；腎衰竭 → 尿素排不掉 → <b>BUN 升高</b>（尿毒）。</li>
+</ul>
+
+<h3 id="h44">碳骨架：生糖與生酮</h3>
+<p class="core">變成丙酮酸、α-酮戊二酸、琥珀醯輔酶 A、延胡索酸、草醯乙酸的叫生糖；變成乙醯輔酶 A 或乙醯乙酸的叫生酮。白胺酸、離胺酸是「純生酮」。</p>
+<div class="tblwrap stackwrap"><table class="stack"><tr class="thdr"><th>類別</th><th>胺基酸</th></tr><tr><td data-label="類別">純生酮</td><td data-label="胺基酸"><b>白胺酸、離胺酸</b></td></tr><tr><td data-label="類別">生糖兼生酮</td><td data-label="胺基酸">異白胺酸、苯丙胺酸、酪胺酸、色胺酸、蘇胺酸</td></tr><tr><td data-label="類別">純生糖</td><td data-label="胺基酸">其餘，例如丙胺酸、絲胺酸、麩胺酸、天門冬胺酸、組胺酸、甲硫胺酸、纈胺酸</td></tr></table></div>
+<ul class="dots">
+<li><b>白胺酸</b>分解 → HMG-CoA → 乙醯乙酸＋乙醯輔酶 A，不會產生丙酮酸、草醯乙酸等生糖產物。HMG-CoA 裂解酶在<b>粒線體</b>。</li>
+<li><b>絲胺酸</b> → 絲胺酸去水酶 → <b>丙酮酸</b>；<b>蘇胺酸</b> → 蘇胺酸去水酶 → α-酮丁酸；<b>麩胺酸</b>、組胺酸 → α-酮戊二酸；<b>甲硫胺酸</b>、異白胺酸、纈胺酸 → 丙醯輔酶 A → 琥珀醯輔酶 A（需 B12）。</li>
+</ul>
+
+<h3 id="h45">先天代謝疾病與器官分工</h3>
+<p class="core">PKU：苯丙胺酸羥化酶。楓糖尿症：支鏈 α-酮酸去氫酶。黑尿症：尿黑酸氧化酶。都是先天酵素缺乏，不是吃太多造成。</p>
+<div class="tblwrap stackwrap"><table class="stack"><tr class="thdr"><th>疾病</th><th>缺什麼</th><th>結果與飲食</th></tr><tr><td data-label="疾病"><b>苯酮尿症 PKU</b></td><td data-label="缺什麼">苯丙胺酸羥化酶（或輔因子四氫生物喋呤）</td><td data-label="結果與飲食">苯丙胺酸堆積傷腦；限制苯丙胺酸、補充酪胺酸；新生兒篩檢</td></tr><tr><td data-label="疾病"><b>楓糖尿症</b> <i class="en-term">maple syrup urine disease</i></td><td data-label="缺什麼"><b>支鏈 α-酮酸去氫酶</b></td><td data-label="結果與飲食">白胺酸、異白胺酸、纈胺酸及其酮酸堆積，尿有楓糖味；限制支鏈胺基酸</td></tr><tr><td data-label="疾病"><b>黑尿症</b> <i class="en-term">alkaptonuria</i></td><td data-label="缺什麼">尿黑酸氧化酶（苯丙胺酸／酪胺酸分解路線）</td><td data-label="結果與飲食">尿液放久變黑、關節病變</td></tr><tr><td data-label="疾病">同半胱胺酸尿症</td><td data-label="缺什麼">胱硫醚合成酶（需 B6）等</td><td data-label="結果與飲食">同半胱胺酸堆積</td></tr></table></div>
+<ul class="dots">
+<li><b>腎臟</b>：用麩醯胺酸產生 NH₃ 排酸、調節酸鹼；長期飢餓時做糖質新生；把甘胺酸、精胺酸做成胍基乙酸（肌酸的前驅物）；也<b>分解、回收</b>穀胱甘肽（穀胱甘肽主要在<b>肝臟</b>合成）。</li>
+<li><b>肌肉</b>：分解支鏈胺基酸，把氮以丙胺酸、麩醯胺酸送出。</li>
+</ul>
+<div class="quiz"><h3 class="qhead">本節國考題 <span class="cnt"></span><button class="t" data-test="4.4">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="115-2-3102-38"></div><div class="q" data-id="114-2-3102-36"></div><div class="q" data-id="114-2-3102-38"></div><div class="q" data-id="114-1-3102-39"></div><div class="q" data-id="113-2-3102-30"></div><div class="q" data-id="113-1-3102-13"></div><div class="q" data-id="113-1-3102-28"></div><div class="q" data-id="112-2-3102-36"></div><div class="q" data-id="112-1-3102-34"></div><div class="q" data-id="111-2-3102-35"></div><div class="q" data-id="111-1-3102-32"></div></div></div>
+</section>
+
+<section class="sec" id="s5">
+<h2><span class="no">4.5</span>胺基酸做成的特殊物質</h2>
+<div class="en">Specialized Products of Amino Acids</div>
+<div class="lead"><div><span class="lt">這節要說明什麼？</span>哪個胺基酸做成哪個<b>激素</b>和<b>神經傳導物質</b>（兒茶酚胺、血清素、GABA、組織胺、NO）；<b>去羧作用</b>做生物胺；<b>肌酸、穀胱甘肽、SAM</b>；以及蛋白質的其他功能（抗體）。</div><div><span class="lt lt2">為什麼放最後？</span>這是近五年考最多的一節（13 題），題型幾乎都是「配對」：看到產物要能說出原料。前面認識了胺基酸，這裡把配對背起來。</div></div>
+<div class="oneline">酪胺酸 → 多巴胺、正腎上腺素、腎上腺素、黑色素、甲狀腺素；色胺酸 → 血清素 → 褪黑激素（也可做菸鹼酸）；麩胺酸 → GABA；組胺酸 → 組織胺；精胺酸 → NO、肌酸；甘胺酸＋半胱胺酸＋麩胺酸 → 穀胱甘肽。</div>
+<div class="think">吃火雞肉、香蕉會不會比較好睡？這個說法跟哪個胺基酸有關？</div>
+
+<h3 id="h51">原料配對表</h3>
+<p class="core">先背胺基酸 → 產物；去羧作用（PLP）做出生物胺。</p>
+<figure class="pic"><svg viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,sans-serif">
+<defs><marker id="m45" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 z" fill="#374151"/></marker></defs>
+<g font-size="14.5">
+<rect x="8" y="10" width="100" height="34" rx="9" fill="#fde68a" stroke="#b45309"/><text x="58" y="32" text-anchor="middle">酪胺酸</text>
+<text x="124" y="32">多巴 → 多巴胺 → 正腎上腺素 → 腎上腺素</text><text x="124" y="54" fill="#6b7280" font-size="13.5">也做：黑色素、甲狀腺素</text>
+<rect x="8" y="74" width="100" height="34" rx="9" fill="#fde68a" stroke="#b45309"/><text x="58" y="96" text-anchor="middle">色胺酸</text>
+<text x="124" y="96">血清素 → 褪黑激素</text><text x="124" y="118" fill="#6b7280" font-size="13.5">也做：菸鹼酸（60 mg 約 1 mg）</text>
+<rect x="8" y="138" width="100" height="34" rx="9" fill="#fde68a" stroke="#b45309"/><text x="58" y="160" text-anchor="middle">麩胺酸</text><text x="124" y="160">去羧 → GABA（抑制性神經物質）</text>
+<rect x="8" y="186" width="100" height="34" rx="9" fill="#fde68a" stroke="#b45309"/><text x="58" y="208" text-anchor="middle">組胺酸</text><text x="124" y="208">去羧 → 組織胺（過敏、胃酸）</text>
+<rect x="8" y="234" width="100" height="34" rx="9" fill="#fde68a" stroke="#b45309"/><text x="58" y="256" text-anchor="middle">精胺酸</text><text x="124" y="256">一氧化氮 NO；肌酸（＋甘胺酸＋SAM）</text>
+<text x="124" y="286" fill="#6b7280" font-size="13.5">鳥胺酸 → 精胺、精脒（多胺）</text></g>
+</svg><figcaption>苯丙胺酸要先變成酪胺酸才走上面那條路；甘胺酸、麩胺酸本身也是神經傳導物質。</figcaption></figure>
+<ul class="dots">
+<li><b>兒茶酚胺</b> <i class="en-term">catecholamine</i>：多巴胺、正腎上腺素、腎上腺素，來自<b>酪胺酸</b>（第一步酪胺酸羥化酶是限速）。</li>
+<li><b>血清素</b> <i class="en-term">serotonin</i>：<b>色胺酸</b> → 5-羥色胺酸 → 去羧。<b>褪黑激素</b>再由血清素做成。</li>
+<li><b>GABA</b> <i class="en-term">γ-aminobutyrate</i>：<b>麩胺酸</b>去羧（麩胺酸去羧酶，需 PLP）。</li>
+<li><b>生物胺</b>都經<b>去羧作用</b>（多半需要 PLP）產生，例如組織胺、血清素、多巴胺、精胺（由鳥胺酸）。</li>
+<li><b>一氧化氮</b>：精胺酸 → NO＋瓜胺酸，由一氧化氮合成酶（NOS）催化，不需要 PLP；產物是 NO，不是二氧化氮。</li>
+<li>不是神經傳導物質前驅物的例子：<b>離胺酸</b>、胱胺酸。</li>
+</ul>
+
+<h3 id="h52">肌酸、穀胱甘肽與 SAM</h3>
+<p class="core">肌酸＝精胺酸＋甘胺酸＋SAM 的甲基（腎臟、肝臟做），存在肌肉；穀胱甘肽＝麩胺酸＋半胱胺酸＋甘胺酸三胜肽（肝臟做），細胞內主要抗氧化劑；SAM 是體內主要的甲基提供者。</p>
+<ul class="dots">
+<li><b class="gl" data-gl="creatine">肌酸</b> <i class="en-term">creatine</i>：腎臟把精胺酸的脒基交給甘胺酸（胍基乙酸），肝臟用 <b>SAM</b> 加甲基 → 肌酸，送到<b>骨骼肌</b>（約 95%）變成磷酸肌酸。每天約 2% 自然轉成<b>肌酸酐</b>由尿排出，量和肌肉量成正比，可用來評估腎功能。</li>
+<li><b class="gl" data-gl="gsh">穀胱甘肽</b> <i class="en-term">glutathione</i>：γ-麩胺醯-半胱胺醯-甘胺酸（<b>三胜肽</b>）；細胞內多為<b>還原型 GSH</b>，清除自由基、過氧化物後變成氧化型 GSSG，再由穀胱甘肽還原酶（NADPH、FAD）還原。蛋白質營養不良時會減少。</li>
+<li><b>SAM</b>（S-腺苷甲硫胺酸）：由甲硫胺酸＋ATP 做成，是<b>轉甲基作用</b>的甲基來源：做<b>肌酸</b>、把磷脂醯乙醇胺變成<b>磷脂醯膽鹼</b>、DNA 甲基化、腎上腺素（由正腎上腺素加甲基）。給出甲基後變成同半胱胺酸，再經 B12＋葉酸變回甲硫胺酸（第 1 章 1.4）。</li>
+</ul>
+
+<h3 id="h53">激素的原料總整理</h3>
+<p class="core">胺基酸衍生：兒茶酚胺、甲狀腺素（酪胺酸）、褪黑激素（色胺酸）；胜肽、蛋白質激素：胰島素、升糖素、生長激素；固醇類：來自膽固醇（第 3 章）。</p>
+<div class="tblwrap stackwrap"><table class="stack"><tr class="thdr"><th>激素</th><th>原料</th></tr><tr><td data-label="激素">腎上腺素、正腎上腺素、甲狀腺素</td><td data-label="原料">酪胺酸</td></tr><tr><td data-label="激素">褪黑激素</td><td data-label="原料">色胺酸（經血清素）</td></tr><tr><td data-label="激素">皮質醇、醛固酮、性激素、維生素 D</td><td data-label="原料">膽固醇</td></tr><tr><td data-label="激素">胰島素、升糖素、生長激素、ACTH</td><td data-label="原料">胺基酸組成的胜肽／蛋白質（基因表現）</td></tr></table></div>
+<p>蛋白質還有許多功能：酵素、運輸（血紅素、白蛋白、運鐵蛋白）、結構（膠原蛋白、角蛋白）、收縮（肌動蛋白、肌凝蛋白）、<b>防禦</b>（<b>抗體</b>辨認並中和細菌）、激素與受體。</p>
+<div class="quiz"><h3 class="qhead">本節國考題 <span class="cnt"></span><button class="t" data-test="4.5">📝 測驗本節</button><button class="redo">重做</button></h3><div class="qs"><div class="q" data-id="115-2-3102-37"></div><div class="q" data-id="115-1-3102-37"></div><div class="q" data-id="115-1-3102-38"></div><div class="q" data-id="114-2-4102-7"></div><div class="q" data-id="114-1-3102-37"></div><div class="q" data-id="114-1-3102-40"></div><div class="q" data-id="114-1-3102-46"></div><div class="q" data-id="113-2-4102-12"></div><div class="q" data-id="113-2-3102-29"></div><div class="q" data-id="113-2-3102-42"></div><div class="q" data-id="113-1-3102-42"></div><div class="q" data-id="113-1-3102-45"></div><div class="q" data-id="111-2-3102-36"></div></div></div>
+</section>
+
+<section class="sec" id="s6">
+<h2>本章重點整理</h2>
+<div class="sum"><b class="t">必背</b><ul>
+<li>pH 7：天門冬胺酸、麩胺酸帶負電；離胺酸、精胺酸帶正電。含 –OH：絲、蘇、酪；含 –SH：半胱胺酸（雙硫鍵）。</li>
+<li>必需 9 種；條件式必需：精胺酸、麩醯胺酸、半胱胺酸、酪胺酸等。</li>
+<li>一級＝胜肽鍵順序；二級＝主鏈氫鍵；三級＝側鏈作用＋雙硫鍵；四級＝次單元；變性不斷胜肽鍵。</li>
+<li>膠原蛋白羥化需維生素 C；α-角蛋白是頭髮、指甲；Edman 從 N 端一次拿一個。</li>
+<li>血紅素 α2β2、4 O₂、S 形；肌紅蛋白單鏈、親和力高；2,3-BPG 降低親和力、高山增加；鐮刀型＝β 鏈 Glu→Val。</li>
+<li>轉胺需 PLP；尿素在肝臟做、氮來自 NH₃ 和天門冬胺酸；純生酮：白胺酸、離胺酸。</li>
+<li>PKU：苯丙胺酸羥化酶；楓糖尿症：支鏈 α-酮酸去氫酶；黑尿症：尿黑酸氧化酶。</li>
+<li>酪胺酸 → 兒茶酚胺、黑色素、甲狀腺素；色胺酸 → 血清素、褪黑激素；麩胺酸 → GABA；精胺酸 → NO、肌酸；SAM 做肌酸和磷脂醯膽鹼。</li>
+</ul></div>
+<h3 id="h61">讀完請自我檢查：我能不能……</h3>
+<ul class="dots">
+<li>說出一～四級結構各靠什麼力量，變性破壞哪幾級？</li>
+<li>畫出血紅素和肌紅蛋白的氧解離曲線，標出右移的原因？</li>
+<li>從胺基酸的胺基一路說到尿素，標出需要 B6 的步驟？</li>
+<li>看到多巴胺、血清素、GABA、組織胺、NO、肌酸，馬上說出原料？</li>
+</ul>
+</section>
+
+<button class="chtest" data-test="all">📝 做本章測驗（41 題，可選範圍、記錄成績）</button>
+<footer>內容依考選部營養師「生理學與生物化學」命題大綱與一般生化教科書整理，用詞以國考題為準；國考題與答案來自考選部試題及標準答案（含更正答案）。標「註」的題目請與老師確認。</footer>
+</main>
+<button class="lisfab" onclick="document.getElementById('lisBtn').click()" aria-label="從這裡開始聽讀">🎧 從這裡聽</button>
+<script>var CH_NO="04",CH_TITLE="第 4 章",D=[{"id": "114-2-3102-40", "s": "4.1", "l": "114-2 第 40 題", "t": "胺基酸在中性下的電荷", "q": "在pH 7.0溶液中，下列何種胺基酸帶負電荷？", "o": ["離胺酸（lysine）", "組胺酸（histidine）", "精胺酸（arginine）", "天門冬胺酸（aspartate）"], "a": "D", "e": "天門冬胺酸側鏈羧基 pKa 約 3.9，在 pH 7 時解離成 COO⁻，帶負電。離胺酸、精胺酸側鏈帶正電；組胺酸 pKa 約 6，pH 7 時大多不帶電。", "x": ["A ✕ 帶正電", "B ✕ 大多不帶電", "C ✕ 帶正電", "D ✓ 帶負電"], "w": "", "g": []}, {"id": "114-1-3102-38", "s": "4.1", "l": "114-1 第 38 題", "t": "含羥基的胺基酸", "q": "下列那一個胺基酸含有氫氧基（hydroxyl group）？", "o": ["tyrosine", "arginine", "leucine", "aspartate"], "a": "A", "e": "酪胺酸的苯環上有 –OH。", "x": ["A ✓ 酪胺酸", "B ✕ 精胺酸有胍基", "C ✕ 白胺酸是非極性", "D ✕ 天門冬胺酸有 –COOH"], "w": "", "g": [["tyrosine", "酪胺酸"], ["arginine", "精胺酸"], ["leucine", "白胺酸"], ["aspartate", "天門冬胺酸"]]}, {"id": "112-2-3102-23", "s": "4.1", "l": "112-2 第 23 題", "t": "雙硫鍵", "q": "下列何種胺基酸具有硫醇基團（thiol group），可以提供雙硫鍵（disulfide bond）鍵結以維持蛋白質結構的穩定？", "o": ["絲胺酸（serine）", "半胱胺酸（cysteine）", "酪胺酸（tyrosine）", "蘇胺酸（threonine）"], "a": "B", "e": "半胱胺酸有 –SH，兩個 –SH 接起來成雙硫鍵。", "x": ["A ✕ 絲胺酸有 –OH", "B ✓ 半胱胺酸", "C ✕ 酪胺酸有 –OH", "D ✕ 蘇胺酸有 –OH"], "w": "", "g": []}, {"id": "111-1-3102-30", "s": "4.1", "l": "111-1 第 30 題", "t": "條件式必需胺基酸", "q": "下列那一個是條件式必需胺基酸（conditionally essential amino acid）？", "o": ["methionine", "tyrosine", "phenylalanine", "isoleucine"], "a": "B", "e": "酪胺酸平常由苯丙胺酸做；苯丙胺酸不夠或 PKU 時才變必需。", "x": ["A ✕ 甲硫胺酸一直都是必需", "B ✓ 酪胺酸", "C ✕ 苯丙胺酸一直都是必需", "D ✕ 異白胺酸一直都是必需"], "w": "", "g": [["methionine", "甲硫胺酸"], ["tyrosine", "酪胺酸"], ["phenylalanine", "苯丙胺酸"], ["isoleucine", "異白胺酸"]]}, {"id": "115-2-3102-36", "s": "4.2", "l": "115-2 第 36 題", "t": "蛋白質變性", "q": "有關蛋白質折疊（protein folding）的敘述，下列何者錯誤？", "o": ["酒精（alcohol）可使蛋白質的 3D 結構解開", "尿素（urea）可使蛋白質的 3D 結構解開", "RNase A 於攝氏 60 度失去活性", "β-mercaptoethanol 會使蛋白質內的雙硫鍵結構瓦解"], "a": "C", "e": "核糖核酸酶 A（RNase A）有 4 個雙硫鍵，非常耐熱，60°C 不會失去活性（還常被加熱來去除其他蛋白質）。", "x": ["A ✕ 正確：酒精會使蛋白質變性", "B ✕ 正確：尿素會使蛋白質變性", "C ✓ 錯誤：RNase A 很耐熱", "D ✕ 正確：β-巰基乙醇打斷雙硫鍵"], "w": "", "g": [["RNase A", "核糖核酸酶 A"], ["β-mercaptoethanol", "β-巰基乙醇"]]}, {"id": "114-1-3102-36", "s": "4.2", "l": "114-1 第 36 題", "t": "蛋白質摺疊", "q": "有關球蛋白（globular protein）正確折疊對生理功能影響的敘述，下列何者正確？", "o": ["依據conformational entropy的理論，蛋白質處於entropy較低狀態時，較能進行正確的摺疊", "強酸或強鹼會破壞蛋白質分子間的鹽橋（salt bridges），導致蛋白質變性", "球蛋白的初級結構主要靠分子間的氫鍵和凡德瓦力（van der Waals interactions）維持", "含有leucine、isoleucine及phenylalanine側鏈，在水溶液中形成hydrophobic effect，以穩定蛋白質的初級結構"], "a": "B", "e": "強酸、強鹼改變胺基酸的帶電，破壞鹽橋 → 蛋白質變性。", "x": ["A ✕ 摺疊是構形熵降低的過程，靠疏水作用等驅動", "B ✓", "C ✕ 一級結構靠胜肽鍵（共價鍵）", "D ✕ 疏水作用穩定的是三級結構"], "w": "", "g": [["conformational entropy", "構形熵"], ["entropy", "熵"], ["leucine", "白胺酸"], ["isoleucine", "異白胺酸"], ["phenylalanine", "苯丙胺酸"], ["hydrophobic effect", "疏水作用"]]}, {"id": "113-1-3102-43", "s": "4.2", "l": "113-1 第 43 題", "t": "一級結構", "q": "胺基酸依序結合成一條多胜肽鏈的結構為下列何者？", "o": ["初級結構（primary structure）", "次級結構（secondary structure）", "三級結構（tertiary structure）", "四級結構（quaternary structure）"], "a": "A", "e": "胺基酸的排列順序就是一級結構。", "x": ["A ✓", "B ✕", "C ✕", "D ✕"], "w": "", "g": []}, {"id": "112-2-3102-24", "s": "4.2", "l": "112-2 第 24 題", "t": "Edman 降解", "q": "一個多肽自 N 端往 C 端排列，其序列為 Ser-Pro-Gly-Ala-Arg，當此多肽連續進行兩次 Edman 反應之後，則其主要的剩餘產物為下列何者？", "o": ["Pro-Gly-Ala", "Ser-Pro-Gly", "Gly-Ala-Arg", "Pro-Gly-Ala-Arg"], "a": "C", "e": "Edman 反應每次從 N 端拿掉一個胺基酸。拿掉 Ser、Pro 兩個後，剩 Gly-Ala-Arg。", "x": ["A ✕", "B ✕ 這是從 C 端拿", "C ✓ Gly-Ala-Arg", "D ✕ 只做了一次"], "w": "", "g": [["Edman", "艾德曼降解"]]}, {"id": "112-1-3102-26", "s": "4.2", "l": "112-1 第 26 題", "t": "羥脯胺酸與維生素 C", "q": "在 collagen 中，形成 4-hydroxyproline 時，需要下列何者之參與？", "o": ["tetrahydrofolate", "tetrahydrobiopterin", "ascorbic acid", "pyridoxal phosphate"], "a": "C", "e": "脯胺酸羥化酶要維生素 C（抗壞血酸）才能把脯胺酸變成羥脯胺酸，缺乏會壞血病。", "x": ["A ✕ 四氫葉酸搬單碳", "B ✕ 四氫生物蝶呤給苯丙胺酸羥化酶", "C ✓ 維生素 C", "D ✕ PLP（B6）用在轉胺"], "w": "", "g": [["collagen", "膠原蛋白"], ["hydroxyproline", "羥脯胺酸"], ["tetrahydrofolate", "四氫葉酸"], ["tetrahydrobiopterin", "四氫生物喋呤"], ["ascorbic acid", "抗壞血酸（維生素 C）"], ["pyridoxal phosphate", "磷酸吡哆醛（PLP）"]]}, {"id": "112-1-3102-33", "s": "4.2", "l": "112-1 第 33 題", "t": "角蛋白", "q": "關於角質蛋白（keratin）的敘述，下列何者正確？", "o": ["皮膚表皮含有最多角質蛋白的成分", "是頭髮及指甲中主要的蛋白質", "天生有自然捲髮者，頭髮內的 alpha-keratin 相較於直髮者有較少的雙硫鍵", "alpha-keratin 是屬於蛋白質的三級結構"], "a": "B", "e": "α-角蛋白是頭髮、指甲的主要蛋白質。", "x": ["A ✕ 考選部不採", "B ✓ 頭髮、指甲", "C ✕ 捲髮的雙硫鍵比較多", "D ✕ α-螺旋是二級結構"], "w": "", "g": [["alpha-keratin", "α-角蛋白"]]}, {"id": "111-1-3102-33", "s": "4.2", "l": "111-1 第 33 題", "t": "膠原蛋白與維生素 C", "q": "下列關於膠原蛋白（collagen）的敘述，何者錯誤？", "o": ["膠原蛋白是脊椎動物體內含量豐富的蛋白質之一", "組合成膠原蛋白的重要胺基酸，包含甘胺酸（glycine）、脯胺酸（proline）以及離胺酸（lysine）等", "維生素 C 可協助將脯胺酸（proline）從膠原蛋白的殘基中解離", "原膠原蛋白（tropocollagen）由三條多胜肽（polypeptide）纏繞而成，是膠原蛋白的基本構造單位"], "a": "C", "e": "維生素 C 是脯胺酸羥化酶的輔因子，把脯胺酸「加上 –OH」變成羥脯胺酸，讓膠原蛋白穩定；不是把脯胺酸解離。", "x": ["A ✕ 正確：體內最多的蛋白質之一", "B ✕ 正確：甘胺酸、脯胺酸、離胺酸很多", "C ✓ 錯誤：是羥化，不是解離", "D ✕ 正確：三股螺旋"], "w": "", "g": []}, {"id": "115-2-3102-44", "s": "4.3", "l": "115-2 第 44 題", "t": "2,3-BPG 與高山", "q": "到空氣稀薄的高山時，人體紅血球會增加那一種異位活化子（allosteric effector）的濃度，以促進血紅素結合氧的能力？", "o": ["2,3-bisphosphoglycerate", "cytoglobin", "neuroglobin", "α-thalassemias"], "a": "A", "e": "到高山後紅血球的 2,3-BPG 增加，讓血紅素比較容易「放出」氧給組織（曲線右移）。", "x": ["A ✓ 2,3-BPG", "B ✕ 細胞球蛋白不在紅血球", "C ✕ 神經球蛋白在神經", "D ✕ 地中海貧血是疾病"], "w": "2,3-BPG 其實是「降低」血紅素和氧的親和力、幫助放氧；題目說「促進結合氧」不精確，依考選部答案 A。", "g": [["2,3-bisphosphoglycerate", "2,3-雙磷酸甘油酸"], ["cytoglobin", "細胞球蛋白"], ["neuroglobin", "神經球蛋白"], ["α-thalassemias", "α-地中海型貧血"]]}, {"id": "113-2-3102-10", "s": "4.3", "l": "113-2 第 10 題", "t": "鐮刀型貧血的成因", "q": "關於鐮狀細胞特徵（sickle-cell trait）疾病的敘述，下列何者正確？", "o": ["導致疾病發生是因血紅素之α次單位產生基因突變", "導致疾病發生是因血紅素之β次單位產生基因突變", "由於血紅素α次單位的多個纈胺酸（valine）被剔除所導致", "由於血紅素β次單位的多個纈胺酸（valine）被剔除所導致"], "a": "B", "e": "鐮刀型貧血是血紅素 β 鏈第 6 個胺基酸由麩胺酸被「置換」為纈胺酸（單一點突變），去氧時血紅素聚集，紅血球變成鐮刀狀。不是 α 鏈，也不是纈胺酸被刪除。", "x": ["A ✕ 是 β 鏈", "B ✓", "C ✕ 是置換，不是刪除", "D ✕ 是置換，不是刪除"], "w": "", "g": []}, {"id": "113-2-3102-41", "s": "4.3", "l": "113-2 第 41 題", "t": "血紅素的構造", "q": "關於血紅素（hemoglobin）的敘述，下列何者正確？", "o": ["運送氧氣的重要蛋白質分子，不論原核或是真核生物體內都存在", "高等脊椎動物體內的血紅素，由四個次單元（tetrameric α2β2）組合而成", "血紅素分子表面有兩個可以結合氧氣分子的位置", "紅血球中含有2,3-bisphosphoglycerate（2,3-BPG）參與血紅素與氧分子結合的親和性，登山時體內的2,3-BPG會降低，以提高氧分子的使用效率"], "a": "B", "e": "成人血紅素由兩條 α 鏈與兩條 β 鏈組成四聚體（α2β2），每個次單元有一個血基質，可結合 4 個氧分子。登山時 2,3-BPG 增加，使氧更容易釋放到組織。原核生物一般沒有血紅素蛋白。", "x": ["A ✕ 原核生物一般沒有", "B ✓ α2β2", "C ✕ 可結合 4 個", "D ✕ 登山時增加"], "w": "", "g": [["2,3-bisphosphoglycerate", "2,3-雙磷酸甘油酸"], ["2,3-BPG", "2,3-雙磷酸甘油酸"]]}, {"id": "112-1-3102-35", "s": "4.3", "l": "112-1 第 35 題", "t": "地中海型貧血", "q": "關於地中海型貧血（Thalassemia）的敘述，下列何者錯誤？", "o": ["主要致病原因為血紅素基因變異所導致", "血紅素基因變異可能導致血紅素製造量不足", "地中海型貧血的紅血球變為較長、較薄且呈現鐮刀型", "可區分為 α 型-地中海型貧血與 β 型-地中海型貧血"], "a": "C", "e": "地中海型貧血是血紅素做太少，紅血球小而淡；鐮刀形是鐮刀型貧血。", "x": ["A ✕ 正確", "B ✕ 正確", "C ✓ 錯誤：鐮刀形是鐮刀型貧血", "D ✕ 正確"], "w": "", "g": []}, {"id": "111-2-3102-34", "s": "4.3", "l": "111-2 第 34 題", "t": "肌紅蛋白", "q": "關於肌紅蛋白（myoglobin）攜帶氧氣的敘述，下列何者正確？", "o": ["肌紅蛋白可攜帶氧氣，提供肌肉細胞粒線體氧化磷酸化的作用", "除了肌紅蛋白之外，含鈷離子的血藍蛋白（hemocyanin）也可以攜帶氧氣", "相較於血紅蛋白（hemoglobin），肌紅蛋白不能和一氧化碳或是氮氣結合", "每個肌紅蛋白可以攜帶 8 個氧氣分子"], "a": "A", "e": "肌紅蛋白在肌肉裡存氧，交給粒線體做氧化磷酸化。", "x": ["A ✓ 肌肉的儲氧罐", "B ✕ 血藍蛋白含銅，不是鈷", "C ✕ 肌紅蛋白也會和一氧化碳結合", "D ✕ 只有 1 個血基質 → 1 個 O₂"], "w": "", "g": []}, {"id": "111-1-3102-31", "s": "4.3", "l": "111-1 第 31 題", "t": "鐮刀型貧血", "q": "鐮刀型貧血（sickle-cell anemia）是一種遺傳基因缺陷的疾病，主要是因為那一種蛋白質異常所導致？", "o": ["白蛋白（albumin）", "血紅素（hemoglobin）", "內在因子（intrinsic factor）", "C-反應型蛋白（C-reactive protein）"], "a": "B", "e": "血紅素 β 鏈第 6 個胺基酸由麩胺酸換成纈胺酸，紅血球變鐮刀形。", "x": ["A ✕ 白蛋白維持滲透壓", "B ✓ 血紅素", "C ✕ 內在因子和 B12 吸收有關", "D ✕ CRP 是發炎指標"], "w": "", "g": []}, {"id": "115-2-3102-38", "s": "4.4", "l": "115-2 第 38 題", "t": "生糖胺基酸的去路", "q": "關於人體生糖胺基酸代謝途徑之敘述，下列何者正確？", "o": ["arginine、histidine 與 proline 等胺基酸透過 glutamine 生成α-酮基戊二酸（α-ketoglutarate）", "threonine 經 threonine dehydratase 催化生成丙酮酸，提供糖質新生反應所需之前趨物", "serine 經 serine dehydratase 催化生成丙酮酸，提供糖質新生反應所需之前趨物", "methionine 生成α-酮基戊二酸（α-ketoglutarate）進入生糖反應，需要維生素 B12 參與"], "a": "C", "e": "絲胺酸經絲胺酸去水酶變成丙酮酸，可以做糖質新生。", "x": ["A ✕ 是經「麩胺酸」，不是麩醯胺酸", "B ✕ 蘇胺酸去水酶產生的是 α-酮丁酸", "C ✓", "D ✕ 甲硫胺酸變成琥珀醯輔酶 A（需要 B12），不是 α-酮戊二酸"], "w": "", "g": [["arginine", "精胺酸"], ["histidine", "組胺酸"], ["proline", "脯胺酸"], ["glutamine", "麩醯胺酸"], ["α-ketoglutarate", "α-酮戊二酸"], ["threonine", "蘇胺酸"], ["threonine dehydratase", "蘇胺酸去水酶"], ["serine", "絲胺酸"], ["serine dehydratase", "絲胺酸去水酶"], ["methionine", "甲硫胺酸"]]}, {"id": "114-2-3102-36", "s": "4.4", "l": "114-2 第 36 題", "t": "胺基酸代謝與楓糖尿症", "q": "有關胺基酸代謝的敘述，下列何者錯誤？", "o": ["arginine代謝為glutamate的過程中會解離出urea", "glutamine和histidine皆可代謝為α-ketoglutamate", "Maple syrup urine disease是因為攝入太多支鏈胺基酸所致", "acetoacetate是tryptophan的代謝終產物之一"], "a": "C", "e": "楓糖尿症是先天缺乏支鏈 α-酮酸去氫酶，支鏈胺基酸（白胺酸、異白胺酸、纈胺酸）與其酮酸無法分解而堆積，不是攝取太多所致。", "x": ["A ✕ 正確", "B ✕ 正確", "C ✓ 錯誤：是先天酵素缺乏", "D ✕ 正確"], "w": "", "g": [["arginine", "精胺酸"], ["glutamate", "麩胺酸"], ["urea", "尿素"], ["glutamine", "麩醯胺酸"], ["histidine", "組胺酸"], ["α-ketoglutamate", "α-酮戊二酸"], ["Maple syrup urine disease", "楓糖尿症"], ["acetoacetate", "乙醯乙酸"], ["tryptophan", "色胺酸"]]}, {"id": "114-2-3102-38", "s": "4.4", "l": "114-2 第 38 題", "t": "HMG-CoA 的去向", "q": "有關3-hydroxy-3-methylglutaryl-CoA（HMG-CoA）及HMG-CoA lyase的敘述，下列何者錯誤？", "o": ["leucine降解生成的中間產物被HMG-CoA lyase作用後可產生酮體", "HMG-CoA參與膽固醇的生合成", "HMG-CoA參與輔酶Q10的生合成", "HMG-CoA lyase在細胞質內進行支鏈胺基酸的降解作用"], "a": "D", "e": "HMG-CoA 在細胞質中經 HMG-CoA 還原酶走向膽固醇與輔酶 Q 等類異戊二烯合成；在粒線體中經 HMG-CoA 裂解酶產生乙醯醋酸（酮體）。白胺酸分解也會產生 HMG-CoA。HMG-CoA 裂解酶位於粒線體，不是細胞質。", "x": ["A ✕ 正確", "B ✕ 正確", "C ✕ 正確", "D ✓ 錯誤：裂解酶在粒線體"], "w": "", "g": [["3-hydroxy-3-methylglutaryl-CoA", "3-羥-3-甲基戊二醯輔酶 A"], ["HMG-CoA", "3-羥-3-甲基戊二醯輔酶 A"], ["HMG-CoA lyase", "HMG-CoA 裂解酶"], ["leucine", "白胺酸"]]}, {"id": "114-1-3102-39", "s": "4.4", "l": "114-1 第 39 題", "t": "生酮胺基酸", "q": "下列何種胺基酸是屬於生酮作用之胺基酸？", "o": ["glutamate", "histidine", "valine", "leucine"], "a": "D", "e": "白胺酸、離胺酸是純生酮胺基酸。", "x": ["A ✕ 生糖", "B ✕ 生糖", "C ✕ 生糖", "D ✓ 白胺酸"], "w": "", "g": [["glutamate", "麩胺酸"], ["histidine", "組胺酸"], ["valine", "纈胺酸"], ["leucine", "白胺酸"]]}, {"id": "113-2-3102-30", "s": "4.4", "l": "113-2 第 30 題", "t": "黑尿症", "q": "代謝疾病alkaptonuria可能起因於無法降解下列何種胺基酸？", "o": ["valine", "asparagine", "methionine", "phenylalanine"], "a": "D", "e": "黑尿症是缺乏尿黑酸氧化酶，苯丙胺酸與酪胺酸分解途徑中的尿黑酸無法分解，由尿排出後氧化變黑。", "x": ["A ✕ 纈胺酸：楓糖尿症", "B ✕", "C ✕", "D ✓ 苯丙胺酸／酪胺酸路線"], "w": "", "g": [["alkaptonuria", "黑尿症"], ["valine", "纈胺酸"], ["asparagine", "天門冬醯胺"], ["methionine", "甲硫胺酸"], ["phenylalanine", "苯丙胺酸"]]}, {"id": "113-1-3102-13", "s": "4.4", "l": "113-1 第 13 題", "t": "尿素的來源", "q": "尿液中所排泄出來的尿素（urea），主要為下列何種物質之代謝產物？", "o": ["核酸", "去氧核醣核酸", "脂肪", "胺基酸"], "a": "D", "e": "胺基酸的胺基在肝臟的尿素循環變成尿素排出。", "x": ["A ✕ 核酸的嘌呤變成尿酸", "B ✕ 同上", "C ✕ 脂肪不含氮", "D ✓ 胺基酸"], "w": "", "g": []}, {"id": "113-1-3102-28", "s": "4.4", "l": "113-1 第 28 題", "t": "生酮胺基酸", "q": "下列何種胺基酸可在肝臟中分解為乙醯輔酶A（acetyl-CoA），進而轉變成酮體？", "o": ["麩胺酸（glutamate）", "白胺酸（leucine）", "丙胺酸（alanine）", "組胺酸（histidine）"], "a": "B", "e": "白胺酸只會分解成乙醯輔酶 A、乙醯乙酸，是純生酮胺基酸。", "x": ["A ✕ 麩胺酸 → α-酮戊二酸（生糖）", "B ✓ 白胺酸", "C ✕ 丙胺酸 → 丙酮酸（生糖）", "D ✕ 組胺酸 → 麩胺酸（生糖）"], "w": "", "g": []}, {"id": "112-2-3102-36", "s": "4.4", "l": "112-2 第 36 題", "t": "分解蛋白質的酵素", "q": "下列那一種酵素可以作用於多胜肽鏈，並且將之分解為短的胜肽片段或是胺基酸？", "o": ["trypsin", "lipase", "amylase", "lactase"], "a": "A", "e": "胰蛋白酶（trypsin）把多胜肽切成短胜肽。", "x": ["A ✓ 胰蛋白酶", "B ✕ 脂解酶分解脂肪", "C ✕ 澱粉酶分解澱粉", "D ✕ 乳糖酶分解乳糖"], "w": "", "g": [["trypsin", "胰蛋白酶"], ["lipase", "脂解酶"], ["amylase", "澱粉酶"], ["lactase", "乳糖酶"]]}, {"id": "112-1-3102-34", "s": "4.4", "l": "112-1 第 34 題", "t": "白胺酸是純生酮胺基酸", "q": "白胺酸（leucine）在體內代謝後，不會產生下列那一種代謝產物？", "o": ["尿素（urea）", "酮體（ketone bodies）", "脂肪酸（fatty acids）", "葡萄糖（glucose）"], "a": "D", "e": "白胺酸只會分解成乙醯輔酶 A 和乙醯乙酸，不能變成葡萄糖。", "x": ["A ✕ 胺基會變成尿素", "B ✕ 會產生酮體", "C ✕ 乙醯輔酶 A 可以做脂肪酸", "D ✓ 不能做成葡萄糖"], "w": "", "g": []}, {"id": "111-2-3102-35", "s": "4.4", "l": "111-2 第 35 題", "t": "轉胺作用", "q": "關於轉胺作用（tansamination）的敘述，下列何者錯誤？", "o": ["轉胺作用需要 transaminase 及 aminotransferase 酵素的參與", "轉胺作用需要維生素 B6 作為輔酶來催化反應", "臨床上常利用檢測血清中 GOT（glutamate-oxaloacetate transaminase）及 GPT（glutamate-pyruvate transaminase）酵素含量作為肝功能指標", "麩胺酸（glutamate）若進行轉胺作用後，會產生一個 β-ketoglutarate 的中間產物"], "a": "D", "e": "麩胺酸把胺基交出去後變成 α-酮戊二酸（不是 β）。", "x": ["A ✕ 正確：轉胺酶（aminotransferase）就是 transaminase", "B ✕ 正確：需要 B6（PLP）", "C ✕ 正確：GOT、GPT 是肝功能指標", "D ✓ 錯誤：應為 α-ketoglutarate"], "w": "", "g": [["transaminase", "轉胺酶"], ["aminotransferase", "轉胺酶"], ["GOT", "麩胺酸草醯乙酸轉胺酶（AST）"], ["glutamate-oxaloacetate transaminase", "麩胺酸草醯乙酸轉胺酶"], ["GPT", "麩胺酸丙酮酸轉胺酶（ALT）"], ["glutamate-pyruvate transaminase", "麩胺酸丙酮酸轉胺酶"], ["α-ketoglutarate", "α-酮戊二酸"]]}, {"id": "111-1-3102-32", "s": "4.4", "l": "111-1 第 32 題", "t": "腎臟的胺基酸代謝", "q": "下列關於各類胺基酸在腎臟代謝的敘述，何者錯誤？", "o": ["麩醯胺酸（glutamine）在腎臟代謝後，可參與酸鹼平衡的作用", "精胺酸（arginine）和甘胺酸（glycine）在腎臟中可以生成胍基乙酸酯（guanidinoacetate），進一步於其他組織參與肌酸（creatine）的生合成", "多數胺基酸，例如精胺酸（arginine）、組胺酸（histidine）和絲胺酸（serine）等，可在腎臟中生成", "穀胱甘肽（glutathione）主要是在腎臟中形成"], "a": "D", "e": "穀胱甘肽主要在肝臟合成；腎臟反而是分解、回收它的地方。", "x": ["A ✕ 正確：麩醯胺酸在腎臟放出 NH₃ 中和酸", "B ✕ 正確：腎臟做胍基乙酸，再到肝臟做肌酸", "C ✕ 考選部視為正確：腎臟會製造精胺酸、絲胺酸等", "D ✓ 錯誤：穀胱甘肽主要在肝臟合成"], "w": " 選項裡的組胺酸是必需胺基酸，敘述本身有疑義；依考選部答案選 D。", "g": []}, {"id": "115-2-3102-37", "s": "4.5", "l": "115-2 第 37 題", "t": "精胺酸的產物", "q": "有關 arginine 代謝合成體內具生物活性物質之敘述，下列何者正確？", "o": ["在體內藉由 NOS（nitric oxide synthase) 作用生成 nitrogen dioxide", "arginine 和 glycine 藉由轉甲基作用（transmethylation）生成肌酸（creatine）", "arginine 和 tyrosine 藉由氫氧化作用（hydroxylation）生成褪黑激素（melatonine）", "L-form 和 D-form 的 arginine 皆可被人體吸收利用"], "a": "B", "e": "肌酸由精胺酸＋甘胺酸做成，最後一步由 SAM 給甲基。", "x": ["A ✕ NOS 產生的是一氧化氮（NO），不是二氧化氮", "B ✓", "C ✕ 褪黑激素來自色胺酸", "D ✕ 人體只用 L 型胺基酸"], "w": "嚴格說第一步是轉脒基作用，最後一步才是甲基化；依考選部答案 B。", "g": [["arginine", "精胺酸"], ["NOS", "一氧化氮合成酶"], ["nitric oxide synthase", "一氧化氮合成酶"], ["nitrogen dioxide", "二氧化氮"], ["glycine", "甘胺酸"], ["tyrosine", "酪胺酸"], ["L-form", "L 型"], ["D-form", "D 型"]]}, {"id": "115-1-3102-37", "s": "4.5", "l": "115-1 第 37 題", "t": "神經傳導物質的胺基酸前驅物", "q": "下列何種胺基酸不是體內神經傳導物質的前驅物 ？", "o": ["tryptophan", "glutamate", "lysine", "tyrosine"], "a": "C", "e": "色胺酸是血清素的前驅物；麩胺酸本身是興奮性神經傳導物質，也是 GABA 的前驅物；酪胺酸是多巴胺、正腎上腺素和腎上腺素的前驅物。離胺酸不是神經傳導物質的前驅物。", "x": ["A ✕ 色胺酸 → 血清素", "B ✕ 麩胺酸 → GABA", "C ✓ 離胺酸不是", "D ✕ 酪胺酸 → 多巴胺"], "w": "", "g": [["tryptophan", "色胺酸"], ["glutamate", "麩胺酸"], ["lysine", "離胺酸"], ["tyrosine", "酪胺酸"]]}, {"id": "115-1-3102-38", "s": "4.5", "l": "115-1 第 38 題", "t": "轉甲基作用", "q": "有關轉甲基作用（transmethylation）在體內胺基酸代謝過程的敘述，下列何者正確？", "o": ["tyrosine代謝為fumarate和acetoacetate的過程需要轉甲基作用", "苯酮尿症（phenylketonuria）是因為phenylalanine hydroxylase的缺陷，使體內的轉甲基作用無法順利運作", "體內合成phosphatidylcholine和creatine的過程，皆與轉甲基作用有關", "人體內生成（de novo synthesis）methionine的過程無需轉甲基作用"], "a": "C", "e": "S-腺核苷甲硫胺酸是體內主要的甲基提供者，磷脂醯乙醇胺轉成磷脂醯膽鹼、以及肌酸的合成都要靠它。酪胺酸的分解和苯酮尿症都與轉甲基無關；甲硫胺酸是必需胺基酸，體內只能由同半胱胺酸接受甲基再生，這個反應本身就是轉甲基作用。", "x": ["A ✕ 酪胺酸分解不需要甲基", "B ✕ PKU 和轉甲基無關", "C ✓ PC 和肌酸都要 SAM 給甲基", "D ✕ 甲硫胺酸由同半胱胺酸接甲基而來"], "w": "", "g": [["tyrosine", "酪胺酸"], ["fumarate", "延胡索酸"], ["acetoacetate", "乙醯乙酸"], ["phenylalanine hydroxylase", "苯丙胺酸羥化酶"], ["phosphatidylcholine", "磷脂醯膽鹼"], ["creatine", "肌酸"], ["methionine", "甲硫胺酸"]]}, {"id": "114-2-4102-7", "s": "4.5", "l": "114-2 營養學 第 7 題", "t": "血清素的前驅物", "q": "神經傳導物質血清素是由何種胺基酸合成而來？", "o": ["色胺酸（tryptophan）", "組胺酸（histamine）", "精胺酸（arginine）", "離胺酸（lysine）"], "a": "A", "e": "色胺酸經羥化與脫羧形成血清素（5-羥色胺），血清素在松果體可再轉成褪黑激素；色胺酸也可轉成菸鹼酸。", "x": ["A ✓ 色胺酸", "B ✕ 組織胺來自組胺酸", "C ✕ 精胺酸 → 一氧化氮", "D ✕"], "w": "", "g": []}, {"id": "114-1-3102-37", "s": "4.5", "l": "114-1 第 37 題", "t": "神經傳導物質的原料", "q": "﻿下列何者不是常用來合成腦部神經傳導物質的胺基酸？", "o": ["甘胺酸（glycine）", "牛磺酸（taurine）", "胱胺酸（cystine）", "麩胺酸（glutamate）"], "a": "C", "e": "甘胺酸、麩胺酸本身就是神經傳導物質；牛磺酸也有神經調節作用；胱胺酸不是。", "x": ["A ✕", "B ✕", "C ✓ 胱胺酸", "D ✕"], "w": "", "g": []}, {"id": "114-1-3102-40", "s": "4.5", "l": "114-1 第 40 題", "t": "抗菌的蛋白質", "q": "下列那一種蛋白質的功能和對抗細菌感染最有關？", "o": ["阻抗素（resistin）", "抗體（antibodies）", "抗生素（antibiotics）", "血紅素（hemoglobin）"], "a": "B", "e": "抗體（免疫球蛋白）辨認、中和細菌。", "x": ["A ✕ 阻抗素和胰島素阻抗有關", "B ✓ 抗體", "C ✕ 抗生素多半不是人體蛋白質", "D ✕ 血紅素運氧"], "w": "", "g": []}, {"id": "114-1-3102-46", "s": "4.5", "l": "114-1 第 46 題", "t": "兒茶酚胺的原料", "q": "兒茶酚胺（catecholamine）是何種胺基酸的衍生物？", "o": ["histidine", "tyrosine", "tryptophan", "phenylalanine"], "a": "B", "e": "酪胺酸 → 多巴 → 多巴胺 → 正腎上腺素 → 腎上腺素。", "x": ["A ✕ 組胺酸 → 組織胺", "B ✓ 酪胺酸", "C ✕ 色胺酸 → 血清素", "D ✕ 苯丙胺酸要先變成酪胺酸（考選部答 B）"], "w": "", "g": [["histidine", "組胺酸"], ["tyrosine", "酪胺酸"], ["tryptophan", "色胺酸"], ["phenylalanine", "苯丙胺酸"]]}, {"id": "113-2-4102-12", "s": "4.5", "l": "113-2 營養學 第 12 題", "t": "黑色素的前驅物", "q": "下列何種胺基酸在體內會合成黑色素（melanin）？", "o": ["色胺酸（tryptophan）", "麩胺酸（glutamate）", "脯胺酸（proline）", "酪胺酸（tyrosine）"], "a": "D", "e": "酪胺酸經酪胺酸酶氧化成多巴，再形成黑色素；酪胺酸也是多巴胺、正腎上腺素、腎上腺素與甲狀腺素的前驅物。", "x": ["A ✕ 色胺酸 → 血清素", "B ✕", "C ✕", "D ✓ 酪胺酸"], "w": "", "g": []}, {"id": "113-2-3102-29", "s": "4.5", "l": "113-2 第 29 題", "t": "生物胺的生成", "q": "胺基酸必經由何種作用來產生具有生物功能的胺類（amines），例如精胺（spermine）、組織胺（histamine）與多巴胺（dopamine）等物質？", "o": ["氧化作用（oxidation）", "羥化作用（hydroxylation）", "脫羧作用（decarboxylation）", "甲基化作用（methylation）"], "a": "C", "e": "胺基酸經脫羧酶（多需要 PLP）去除羧基形成生物胺：組胺酸 → 組織胺、多巴 → 多巴胺、鳥胺酸 → 腐胺 → 精胺。", "x": ["A ✕", "B ✕", "C ✓ 脫羧", "D ✕"], "w": "", "g": []}, {"id": "113-2-3102-42", "s": "4.5", "l": "113-2 第 42 題", "t": "肌酸", "q": "關於肌酸（creatine）的敘述，下列何者正確？", "o": ["來自於肉類及魚類食物，是身體可以自行合成的一種蛋白質，主要功能為參與能量代謝", "大約95%的肌酸儲存在肝臟中", "心臟受傷時可促使心肌細胞釋放肌酸激酶（creatine kinase），以增加肌酸的生成，有助於心臟的自我修護", "肌酸被作為運動員的運動增補劑，被認為可促進肌肉能量代謝"], "a": "D", "e": "肌酸由精胺酸、甘胺酸與甲硫胺酸合成，是含氮化合物而不是蛋白質；約 95% 儲存在骨骼肌中。補充肌酸可增加肌肉中的磷酸肌酸，作為運動增補劑。心肌受損時肌酸激酶會漏到血中，是診斷指標，不是修護機制。", "x": ["A ✕ 不是蛋白質", "B ✕ 在骨骼肌", "C ✕ 漏出是受傷指標", "D ✓"], "w": "", "g": []}, {"id": "113-1-3102-42", "s": "4.5", "l": "113-1 第 42 題", "t": "穀胱甘肽", "q": "關於穀胱甘肽（glutathione）的敘述，下列何者正確？", "o": ["是屬於三胜肽（tripeptide）的結構", "由glycine、isoleucine及glutamate三種胺基酸組合而成", "其結構含有硫氫鍵（-SH）結構，在細胞內通常以還原態的GSSG形式存在", "蛋白質營養狀況差時，體內合成穀胱甘肽的濃度會增加"], "a": "A", "e": "穀胱甘肽是三胜肽（麩胺酸－半胱胺酸－甘胺酸）。", "x": ["A ✓ 三胜肽", "B ✕ 是半胱胺酸，不是異白胺酸", "C ✕ 細胞內多是還原態 GSH；GSSG 是氧化態", "D ✕ 蛋白質營養差時會減少"], "w": "", "g": [["glycine", "甘胺酸"], ["isoleucine", "異白胺酸"], ["glutamate", "麩胺酸"], ["GSSG", "氧化型穀胱甘肽"]]}, {"id": "113-1-3102-45", "s": "4.5", "l": "113-1 第 45 題", "t": "激素的原料", "q": "關於荷爾蒙與其合成所需前驅物質（precursor）之對應，下列何者錯誤？", "o": ["皮質醇（cortisol）與膽固醇（cholesterol）", "雌激素（estrogen）與膽固醇（cholesterol）", "正腎上腺素（norepinephrine）與色胺酸（tryptophan）", "甲狀腺素（thyroxine）與碘（iodine）"], "a": "C", "e": "正腎上腺素來自酪胺酸；色胺酸做的是血清素。", "x": ["A ✕ 正確", "B ✕ 正確", "C ✓ 錯誤：應為酪胺酸", "D ✕ 正確"], "w": "", "g": []}, {"id": "111-2-3102-36", "s": "4.5", "l": "111-2 第 36 題", "t": "GABA 的來源", "q": "腦部神經傳遞物質 gamma-aminobutyrate，係由下列何種胺基酸經脫羧反應後產生？", "o": ["threonine", "aspartate", "glutamate", "methionine"], "a": "C", "e": "麩胺酸經脫羧（需要 B6）變成 GABA。", "x": ["A ✕ 蘇胺酸不是", "B ✕ 天門冬胺酸不是", "C ✓ 麩胺酸", "D ✕ 甲硫胺酸不是"], "w": "", "g": [["gamma-aminobutyrate", "γ-胺基丁酸"], ["threonine", "蘇胺酸"], ["aspartate", "天門冬胺酸"], ["glutamate", "麩胺酸"], ["methionine", "甲硫胺酸"]]}],GL={"condess": {"t": "條件式必需胺基酸", "d": "平常身體做得夠，但在特殊狀況下做不夠、需要從食物補充的胺基酸。", "f": "嚴重壓力、創傷、燒燙傷、早產或某些疾病時，需求超過合成能力。", "e": "重症病人補充麩醯胺酸、精胺酸；PKU 病人要補充酪胺酸。", "m": "精、麩醯、半胱、酪、甘、脯。", "en": "conditionally essential amino acid|條件式必需胺基酸;essential amino acid|必需胺基酸;glutamine|麩醯胺酸;arginine|精胺酸"}, "collagen": {"t": "膠原蛋白 collagen", "d": "人體含量最多的蛋白質，像鋼筋一樣撐住皮膚、骨骼和肌腱。", "w": "皮膚、骨骼、軟骨、肌腱、血管壁。", "f": "三股螺旋結構提供張力；序列每三個就有一個甘胺酸。", "e": "缺維生素 C → 羥脯胺酸做不出來 → 壞血病（牙齦出血、傷口難癒合）。", "m": "Gly-X-Y；羥化要維生素 C 和 Fe²⁺。", "en": "collagen|膠原蛋白;hydroxyproline|羥脯胺酸;prolyl hydroxylase|脯胺酸羥化酶;scurvy|壞血病"}, "bpg": {"t": "2,3-BPG（2,3-雙磷酸甘油酸）", "d": "紅血球裡讓血紅素比較容易放出氧氣的小分子。", "w": "紅血球糖解的支路產物。", "f": "結合在去氧血紅素中央，降低它對氧的親和力，讓氧解離曲線右移。", "e": "到高山、貧血、慢性肺病時增加，幫組織拿到更多氧。", "m": "2,3-BPG 多 → 放氧多 → 曲線右移。", "en": "2,3-bisphosphoglycerate|2,3-雙磷酸甘油酸;allosteric effector|異位調節劑;oxygen dissociation curve|氧解離曲線"}, "transam": {"t": "轉胺作用 transamination", "d": "把胺基酸的胺基「搬」到 α-酮酸上的反應。", "w": "肝臟、肌肉等多數組織。", "f": "把各胺基酸的氮集中到麩胺酸，再送去做尿素；也可用來合成非必需胺基酸。可逆。", "e": "抽血的 ALT（GPT）、AST（GOT）就是轉胺酶，肝細胞受損時升高。", "m": "轉胺需 PLP（B6）；麩胺酸 ⇌ α-酮戊二酸。", "en": "transamination|轉胺作用;aminotransferase|轉胺酶;pyridoxal phosphate|磷酸吡哆醛;urea cycle|尿素循環"}, "creatine": {"t": "肌酸 creatine", "d": "肌肉的「快速充電寶」原料。", "w": "腎臟、肝臟合成，95% 存在骨骼肌。", "f": "在肌肉變成磷酸肌酸，運動前幾秒把 ADP 迅速補回 ATP。", "e": "每天約 2% 轉成肌酸酐從尿排出，用來評估腎功能和肌肉量。", "m": "精胺酸＋甘胺酸＋SAM 的甲基。", "en": "creatine|肌酸;creatine phosphate|磷酸肌酸;creatinine|肌酸酐;S-adenosylmethionine|S-腺苷甲硫胺酸"}, "gsh": {"t": "穀胱甘肽 glutathione", "d": "細胞裡最主要的抗氧化小分子，由三個胺基酸組成。", "w": "幾乎所有細胞，肝臟合成最多；紅血球特別需要。", "f": "清除過氧化物與自由基；本身被氧化後，由穀胱甘肽還原酶用 NADPH 還原回來。", "e": "G6PD 缺乏 → NADPH 不夠 → 穀胱甘肽不能還原 → 紅血球溶血。", "m": "麩胺酸－半胱胺酸－甘胺酸；細胞內多是還原型 GSH。", "en": "glutathione|穀胱甘肽;glutathione reductase|穀胱甘肽還原酶;glutathione peroxidase|穀胱甘肽過氧化酶"}},IDX={"2,3-bisphosphoglycerate": "162e250db1", "adp": "6f09695604", "alt": "31d030c616", "ast": "fe31a111ee", "atp": "0fbae538fe", "bpg": "0a92d91af4", "c-reactive protein": "c9cd2593ef", "crp": "dae1b41bbb", "d-form": "0ea4d4731b", "edman": "89045621dd", "fe": "d684f8322b", "gaba": "2e5945c2dd", "got": "d6d1695755", "gpt": "8323f2e9e9", "gsh": "467ab936cf", "gssg": "beaa1ec2f1", "gly-ala-arg": "4722dec312", "gly-x-y": "4ea9ae17bc", "hmg-coa": "05f5f34d61", "hmg-coa lyase": "6591852115", "l-form": "41d4d657e6", "maple syrup urine disease": "475c218126", "nadph": "a3df9b09ef", "no": "4c99fea0f4", "nos": "563a033e0c", "pc": "591adf04ff", "pku": "c6e4d6ac43", "plp": "1fe124993c", "pro": "abd900517e", "pro-gly-ala": "3d8def5944", "pro-gly-ala-arg": "0c2aac7431", "rnase a": "1e826adc7e", "s-adenosylmethionine": "62ea991814", "sam": "a23717867e", "ser": "5333119305", "ser-pro-gly": "a63af3b045", "ser-pro-gly-ala-arg": "cb3a186ca3", "thalassemia": "35185f75da", "acetoacetate": "ea1fe40fc2", "acetyl-coa": "19f164fcf7", "alanine": "7d0832b9f5", "albumin": "dff6986f8f", "alcohol": "babf88f32d", "alkaptonuria": "b64eac3d87", "allosteric effector": "f0750c9f1f", "alpha-keratin": "21386c428a", "amines": "e6caf172a9", "aminotransferase": "a932cbe088", "amylase": "cb2090545c", "antibiotics": "a2ffe15f27", "antibodies": "419f68fd64", "arginine": "9a1407676e", "ascorbic acid": "487822f066", "asparagine": "6d1d64af1a", "aspartate": "1aa8cabca0", "bisphosphoglycerate": "19a75d34a7", "catecholamine": "14bf4dddea", "chaperone": "5002468b9f", "cholesterol": "6b2aa5ed34", "collagen": "667d93c259", "conditionally essential amino acid": "bbe4878af6", "conformational entropy": "7c6bf1a960", "cortisol": "f375dc4039", "creatine": "1e10945119", "creatine kinase": "e8e0f502f5", "creatine phosphate": "02bce3bc22", "creatinine": "956bcec9b7", "cysteine": "3ec90ee7bd", "cystine": "5a71bf8d6d", "cytoglobin": "8bbce7c6a6", "de novo synthesis": "3c6bbd6ba7", "decarboxylation": "9de15bf930", "disulfide bond": "5269819a66", "dopamine": "cd931c1ad8", "entropy": "37a184204b", "essential amino acid": "ff64cfddeb", "estrogen": "36b63c4f01", "fatty acids": "ab6f6f57c8", "fumarate": "9461f0e24b", "gamma-aminobutyrate": "f854c2d299", "globular protein": "dd40634dac", "glucose": "28c2106b9e", "glutamate": "12ea2245c0", "glutamate-oxaloacetate transaminase": "bd3585f18e", "glutamate-pyruvate transaminase": "db3a5b4c8d", "glutamine": "f91e23557b", "glutathione": "b745d21b8f", "glutathione peroxidase": "cbca1c87f7", "glutathione reductase": "7198cf8bf7", "glycine": "3a778f248f", "guanidinoacetate": "1917f54371", "hemocyanin": "e54d9c9053", "hemoglobin": "7047cbcce0", "histamine": "7035582d11", "histidine": "77d85f9928", "hydrophobic effect": "877b9730e7", "hydroxy-3-methylglutaryl-coa": "25cd490fc9", "hydroxyl group": "7372ad4644", "hydroxylation": "3df568cb48", "hydroxyproline": "2f9f66966e", "intrinsic factor": "af0e34e4ce", "iodine": "178a0768b3", "isoleucine": "f49712f65c", "keratin": "f47e58a06f", "ketone bodies": "688f4b8c60", "lactase": "e8a3c35f8b", "leucine": "8fc32025ca", "lipase": "907db76836", "lysine": "183c564fc4", "melanin": "334e1ae749", "melatonine": "4431d6af38", "methionine": "3d2f71c3aa", "methylation": "258ee486b7", "myoglobin": "6bc20eb57c", "neuroglobin": "ddb13057d8", "nitric oxide synthase": "dbc31d80d9", "nitrogen dioxide": "2cf71b5168", "norepinephrine": "b768ea135d", "oxidation": "413f3a95ae", "oxygen dissociation curve": "71a1db8deb", "ph 7": "f858939a7d", "ph 7.0": "6a66ed8280", "pka": "fabb3a8026", "phenylalanine": "a74b51b040", "phenylalanine hydroxylase": "b54de0a3b8", "phenylketonuria": "5b0c2feaea", "phosphatidylcholine": "0543604f71", "polypeptide": "56063e08aa", "precursor": "492f26f3a5", "primary structure": "39a13608f3", "proline": "468e37d1eb", "prolyl hydroxylase": "acc821c399", "protein folding": "b5acf002de", "pyridoxal phosphate": "df6cb350d0", "quaternary structure": "c6002aeb24", "resistin": "d008a48166", "salt bridges": "b1ab4d36b9", "scurvy": "1d67865487", "secondary structure": "a4afe362fc", "serine": "a693d51661", "serine dehydratase": "7d03ba09e0", "serotonin": "00835b7765", "sickle-cell anemia": "93d35ec812", "sickle-cell trait": "6bbd51f04e", "spermine": "2a22bf6a25", "tansamination": "819425035c", "taurine": "a5bfaf045f", "tertiary structure": "87fad7849e", "tetrahydrobiopterin": "91aed9a129", "tetrahydrofolate": "e770fcbc4c", "tetrameric α2β2": "e0711b271c", "thiol group": "2759ed3208", "threonine": "a2a6737c33", "threonine dehydratase": "4b829da18e", "thyroxine": "5f428ddef2", "transaminase": "523354f562", "transamination": "c71052cdb4", "transmethylation": "d3cda90bac", "tripeptide": "da51dc8093", "tropocollagen": "bd40503214", "trypsin": "0753b8fc9a", "tryptophan": "ebd78192c9", "tyrosine": "1b54c05c5f", "urea": "62bace45ee", "urea cycle": "0043d39dec", "valine": "e1028fdd97", "van der waals interactions": "a498e04bae", "α-ketoglutamate": "3c46ccdefe", "α-ketoglutarate": "9cf3624fa7", "α-thalassemias": "bf6220cf1a", "β-ketoglutarate": "b3e77935c9", "β-mercaptoethanol": "539946ba44", "γ-aminobutyrate": "f854c2d299"},SECN={"4.1": "胺基酸的構造與性質", "4.2": "蛋白質的結構與變性", "4.3": "血紅素與運氧", "4.4": "胺基酸的分解", "4.5": "胺基酸做成的特殊物質"};
+/* 生化導讀共用：名詞小卡、英文發音、每節國考題（作答＋紀錄）、本章測驗 */
+var L='ABCD',M={};D.forEach(function(d){M[d.id]=d});
+var KEY='bio-'+CH_NO,S={},W={},H=[];
+try{S=JSON.parse(localStorage.getItem(KEY)||'{}');W=JSON.parse(localStorage.getItem(KEY+'-last')||'{}');H=JSON.parse(localStorage.getItem(KEY+'-tests')||'[]')}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S));localStorage.setItem(KEY+'-last',JSON.stringify(W));localStorage.setItem(KEY+'-tests',JSON.stringify(H))}catch(e){}}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+
+/* ---------- 英文發音（預錄音檔，第一次用時才下載） ---------- */
+var RUN=/[A-Za-zα-ωΔ][A-Za-z0-9α-ωΔ'’\-,:\/\.₀-₉⁰-⁹⁺⁻]*(?:\s[A-Za-z0-9α-ωΔ][A-Za-z0-9α-ωΔ'’\-,:\/\.₀-₉⁰-⁹⁺⁻]*)*/g;
+function trimRun(w){return w.replace(/^[\s,.:\/\-]+|[\s,.:\/\-]+$/g,'')}
+function enw(s){s=String(s);var out='',last=0;s.replace(RUN,function(m,i){var w=trimRun(m),j=i+m.indexOf(w),k=IDX[w.toLowerCase()];
+  if(!k||!w)return m;out+=esc(s.slice(last,j+w.length))+'<button class="sp" data-k="'+k+'" aria-label="發音">🔊<\/button>';last=j+w.length;return m});return out+esc(s.slice(last))}
+var audState=0,audWait=[],curA=null;
+function loadAud(cb){if(window.BIO_AUD&&BIO_AUD[CH_NO])return cb&&cb();if(cb)audWait.push(cb);if(audState)return;audState=1;var sc=document.createElement('script');sc.src='bio_aud_'+CH_NO+'.js';
+  sc.onload=function(){var w=audWait;audWait=[];w.forEach(function(f){f()})};sc.onerror=function(){audState=0;var w=audWait;audWait=[];w.forEach(function(f){f(true)})};document.head.appendChild(sc)}
+function playKey(k,btn,done){loadAud(function(){var A=window.BIO_AUD&&BIO_AUD[CH_NO],b=A&&A[k];
+  if(!b){if(done)done();return}try{if(curA)curA.pause()}catch(e){}var a=new Audio('data:audio/mpeg;base64,'+b);curA=a;if(btn)btn.classList.add('play');
+  var fin=function(){if(btn)btn.classList.remove('play');if(done){var d=done;done=null;d()}};a.onended=a.onerror=fin;var p=a.play();if(p&&p.catch)p.catch(fin)})}
+/* 內文的 <i class="en-term"> 和 名詞小卡英文：加上 🔊 */
+function addSay(root){(root||document).querySelectorAll('i.en-term').forEach(function(el){if(el.dataset.done)return;el.dataset.done=1;el.innerHTML=enw(el.textContent)})}
+
+/* ---------- 名詞小卡 ---------- */
+var sheet=document.createElement('div');sheet.id='glsheet';sheet.innerHTML='<div class="glbox"><button class="glx" aria-label="關閉">✕<\/button><div class="glin"><\/div><\/div>';document.body.appendChild(sheet);
+var GLAB=[['d','白話','n1'],['w','在哪裡','n2'],['f','做什麼','n3'],['e','例子','n4'],['n','名稱由來','n5'],['m','記法','n7']];
+function openGl(id){var g=GL[id];if(!g)return;var h='<div class="glt">'+esc(g.t)+'<\/div>';
+  GLAB.forEach(function(x){if(g[x[0]])h+='<div class="glrow"><span class="gllab '+x[2]+'">'+x[1]+'<\/span><div>'+enw(g[x[0]])+'<\/div><\/div>'});
+  if(g.en){h+='<div class="glrow"><span class="gllab n8">國考英文<\/span><div class="saybar">'+g.en.split(';').map(function(p){var a=p.split('|'),k=IDX[a[0].toLowerCase()];
+    return '<button class="say"'+(k?' data-k="'+k+'"':'')+'>'+esc(a[0])+(k?' 🔊':'')+' <small class="sayzh">'+esc(a[1]||'')+'<\/small><\/button>'}).join('')+'<\/div><\/div>'}
+  sheet.querySelector('.glin').innerHTML=h;sheet.classList.add('show');sheet.dataset.id=id}
+function closeGl(){sheet.classList.remove('show')}
+
+/* ---------- 每節國考題 ---------- */
+function expHtml(d,p){var ok=d.a.indexOf(p)>=0;
+  return '<div class="exp"><div class="v '+(ok?'ok':'no')+'">'+(ok?'答對了':'答錯了，正確答案是 '+d.a.split('').join('、'))+'<\/div><p>'+enw(d.e)+'<\/p><ul>'+d.x.map(function(s){return '<li>'+enw(s)+'<\/li>'}).join('')+'<\/ul>'
+   +(d.g&&d.g.length?'<div class="glz"><b>英文中譯<\/b>：'+d.g.map(function(g){return enw(g[0])+' ＝ '+esc(g[1])}).join('；')+'<\/div>':'')
+   +(d.w?'<div class="warn">註：'+enw(d.w)+'<\/div>':'')+'<\/div>'}
+function qHtml(d,p){var h='<div class="lb">'+esc(d.l)+'<\/div><div class="tp">考點：'+esc(d.t)+'<\/div><div class="st">'+enw(d.q)+'<\/div>'+(d.fig?'<div class="fig">附圖說明（原卷是圖，改寫成文字）：'+enw(d.fig)+'<\/div>':'');
+  d.o.forEach(function(o,i){var c='';if(p!==undefined){if(d.a.indexOf(L[i])>=0)c=' ok';else if(L[i]===p)c=' no'}h+='<div class="o'+c+'" role="button" tabindex="0" data-i="'+i+'"><b>'+L[i]+'<\/b>'+enw(o)+'<\/div>'});
+  if(p!==undefined)h+=expHtml(d,p);return h}
+function draw(el){var d=M[el.dataset.id],p=S[d.id];el.innerHTML=qHtml(d,p);el.classList.toggle('done',p!==undefined);el.classList.toggle('wrong',W[d.id]===false)}
+function secCount(){document.querySelectorAll('.qs').forEach(function(box){var qs=box.querySelectorAll('.q'),n=0,c=0;qs.forEach(function(q){var p=S[q.dataset.id];if(p!==undefined){n++;if(M[q.dataset.id].a.indexOf(p)>=0)c++}});
+  var t=box.parentElement.querySelector('.qhead .cnt');if(t)t.textContent=n?'已做 '+n+'／'+qs.length+'，答對 '+c:'共 '+qs.length+' 題'})}
+function answer(el,i){var id=el.dataset.id;if(S[id]!==undefined)return;var d=M[id];S[id]=L[i];W[id]=d.a.indexOf(L[i])>=0;save();draw(el);secCount();if(window.bioLis)bioLis.answered(el)}
+document.querySelectorAll('main .q').forEach(draw);secCount();addSay();
+
+document.addEventListener('click',function(e){
+  var sp=e.target.closest('.sp,.say[data-k]');if(sp){e.preventDefault();e.stopPropagation();playKey(sp.dataset.k,sp);return}
+  var g=e.target.closest('[data-gl]');if(g&&!e.target.closest('#tm')){e.preventDefault();openGl(g.dataset.gl);return}
+  if(e.target.closest('.glx')||e.target===sheet){closeGl();return}
+  var o=e.target.closest('main .q .o');if(o){answer(o.closest('.q'),+o.dataset.i);return}
+  var r=e.target.closest('.redo');if(r){r.closest('.quiz').querySelectorAll('.q').forEach(function(el){delete S[el.dataset.id];draw(el)});save();secCount();return}
+  var tb=e.target.closest('[data-test]');if(tb){Test.open(tb.dataset.test);return}
+},true);
+
+/* ---------- 📝 本章測驗 ---------- */
+var Test=(function(){var box=document.createElement('div');box.id='tm';box.innerHTML='<div class="in"><\/div>';document.body.appendChild(box);var inn=box.firstChild,cfg={r:'all',n:10},list=[],k=0,ans={};
+  function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+  function pool(){var r=cfg.r;return D.filter(function(d){if(r==='all')return true;if(r==='wrong')return W[d.id]===false;if(r==='todo')return S[d.id]===undefined;return d.s===r})}
+  function rname(r){if(r==='all')return '本章全部';if(r==='wrong')return '答錯過的';if(r==='todo')return '還沒做過的';return r+' '+(SECN[r]||'')}
+  function top(t){return '<div class="top"><b>'+t+'<\/b><button data-x="close">✕ 關閉<\/button><\/div>'}
+  function setup(){var h=top('📝 '+CH_TITLE+' 測驗')+'<p class="lead2">一題一題作答，答錯會馬上看到說明；做完會記錄分數。<\/p><h4>範圍<\/h4><div class="pick" data-g="r">';
+    [['all','本章全部'],['wrong','只考答錯過的'],['todo','還沒做過的']].forEach(function(x){h+='<button data-v="'+x[0]+'"'+(cfg.r===x[0]?' class="on"':'')+'>'+x[1]+'<\/button>'});
+    h+='<\/div><div class="pick" data-g="r">';Object.keys(SECN).forEach(function(s){h+='<button data-v="'+s+'"'+(cfg.r===s?' class="on"':'')+'>'+s+' '+SECN[s]+'<\/button>'});
+    h+='<\/div><h4>題數<\/h4><div class="pick" data-g="n">';[10,20,0].forEach(function(n){h+='<button data-v="'+n+'"'+(cfg.n===n?' class="on"':'')+'>'+(n?n+' 題':'全部')+'<\/button>'});
+    var P=pool().length;h+='<\/div><p class="lead2">這個範圍有 <b>'+P+'<\/b> 題，順序會打亂。<\/p><button class="go" data-x="start"'+(P?'':' disabled')+'>開始測驗<\/button>';
+    if(H.length){h+='<h4>成績紀錄<\/h4><table class="hist">';H.slice(-20).reverse().forEach(function(x){h+='<tr><td>'+x.d+'<\/td><td>'+esc(x.r)+'<\/td><td><b>'+x.c+'／'+x.n+'<\/b>（'+Math.round(x.c/x.n*100)+' 分）<\/td><\/tr>'});h+='<\/table><p><button class="redo2" data-x="clrh">清除成績紀錄<\/button><\/p>'}
+    inn.innerHTML=h}
+  function show(){var d=list[k],p=ans[d.id];var h=top('第 '+(k+1)+'／'+list.length+' 題')+'<div class="tprog"><i style="width:'+(k/list.length*100)+'%"><\/i><\/div><div class="q" data-id="'+d.id+'">'+qHtml(d,p)+'<\/div>';
+    if(p!==undefined)h+='<button class="go" data-x="next">'+(k+1<list.length?'下一題 →':'看成績')+'<\/button>';inn.innerHTML=h;box.scrollTop=0}
+  function finish(){var c=0,wr=[];list.forEach(function(d){if(d.a.indexOf(ans[d.id])>=0)c++;else wr.push(d)});var t=new Date(),ds=(t.getMonth()+1)+'/'+t.getDate()+' '+('0'+t.getHours()).slice(-2)+':'+('0'+t.getMinutes()).slice(-2);
+    H.push({d:ds,r:rname(cfg.r),n:list.length,c:c});if(H.length>100)H=H.slice(-100);save();
+    var h=top('測驗結果')+'<div class="score">'+c+'／'+list.length+'<\/div><p style="text-align:center">'+Math.round(c/list.length*100)+' 分　'+esc(rname(cfg.r))+'<\/p>';
+    if(wr.length)h+='<h4>答錯的題目（點一下看說明）<\/h4><ol class="wl">'+wr.map(function(d){return '<li><a href="#" data-w="'+d.id+'">'+esc(d.l)+'：'+esc(d.t)+'<\/a><\/li>'}).join('')+'<\/ol><button class="go" data-x="retry">只重考這 '+wr.length+' 題<\/button>';
+    else h+='<p style="text-align:center">全部答對！<\/p>';h+='<button class="go gray" data-x="setup">回到測驗設定<\/button>';inn.innerHTML=h;box.scrollTop=0;list._wr=wr}
+  box.addEventListener('click',function(e){var b=e.target.closest('button,a,.o');if(!b||b.classList.contains('sp'))return;
+    var g=b.parentElement&&b.parentElement.dataset.g;if(g){cfg[g]=g==='n'?+b.dataset.v:b.dataset.v;setup();return}
+    var x=b.dataset.x;
+    if(x==='close'){box.classList.remove('show');document.body.style.overflow='';document.querySelectorAll('main .q').forEach(draw);secCount();return}
+    if(x==='start'){list=shuffle(pool().slice());if(cfg.n)list=list.slice(0,cfg.n);k=0;ans={};show();return}
+    if(x==='next'){k++;if(k<list.length)show();else finish();return}
+    if(x==='retry'){list=shuffle(list._wr.slice());k=0;ans={};show();return}
+    if(x==='setup'){setup();return}
+    if(x==='clrh'){if(confirm('清除這一章的測驗成績紀錄？')){H=[];save();setup()}return}
+    if(b.dataset.w){e.preventDefault();var d=M[b.dataset.w],div=b.parentElement.querySelector('.q');if(div){div.remove();return}div=document.createElement('div');div.className='q';div.innerHTML=qHtml(d,ans[d.id]);b.parentElement.appendChild(div);return}
+    if(b.classList.contains('o')){var d2=list[k];if(ans[d2.id]!==undefined)return;var p=L[+b.dataset.i];ans[d2.id]=p;W[d2.id]=d2.a.indexOf(p)>=0;if(S[d2.id]===undefined)S[d2.id]=p;save();show()}});
+  return {open:function(r){cfg.r=r||'all';box.classList.add('show');document.body.style.overflow='hidden';setup()}}})();
+
+/* 🎧 聽讀：參考《人體生理學導讀》的聽讀模式。整頁連續念；按 🎤 可以打斷說指令；國考題照原文念（英文用英文發音）。 */
+(function(){
+  var ss=window.speechSynthesis,SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+  var segs=[],cur=-1,state='off',rate=1,voice=null,voiceName='',cont=true,qmode='auto',micOn=true,rec=null,recTries=0,queue=[],afterSpeak=null,gapT=null,asked=false,wake=null,bar=null,waitQ=null;
+  try{rate=+localStorage.getItem('bioLisRate')||1;cont=localStorage.getItem('bioLisCont')!=='0';qmode=localStorage.getItem('bioLisQ')||'auto';voiceName=localStorage.getItem('bioLisVoice')||'';micOn=localStorage.getItem('bioLisMic')!=='0'}catch(_){}
+  function st(k,v){try{localStorage.setItem(k,v)}catch(_){}}
+
+  /* ---------- 文字轉成念的句子 ---------- */
+  var MAP=[[/NADH\s*[＋+]\s*H\+/g,'NADH 加氫離子'],[/NADP\+/g,'NADP'],[/NAD\+/g,'NAD'],[/Na\+/g,'鈉離子'],[/K\+/g,'鉀離子'],[/H\+/g,'氫離子'],[/NAD⁺/g,'NAD'],[/NADP⁺/g,'NADP'],[/Na⁺\/K⁺/g,'鈉鉀'],[/Na⁺/g,'鈉離子'],[/K⁺/g,'鉀離子'],[/Ca²⁺/g,'鈣離子'],[/Mg²⁺/g,'鎂離子'],[/Fe²⁺/g,'亞鐵離子'],[/Zn²⁺/g,'鋅離子'],[/Mn²⁺/g,'錳離子'],[/Cu²⁺/g,'銅離子'],[/Fe³⁺/g,'三價鐵離子'],[/Cl⁻/g,'氯離子'],[/H⁺/g,'氫離子'],[/HCO₃⁻/g,'碳酸氫根'],
+    [/CO₂/g,'二氧化碳'],[/H₂O₂/g,'過氧化氫'],[/H₂O/g,'水'],[/PO₂/g,'氧分壓'],[/O₂/g,'氧氣'],[/NH₃/g,'氨'],[/COO⁻/g,'羧酸根'],[/–COOH|-COOH/g,'羧基'],[/–OH|-OH/g,'羥基'],[/–SH|-SH/g,'硫醇基'],
+    [/M⁻¹s⁻¹/g,'每莫耳每秒'],[/s⁻¹|sec⁻¹/g,'每秒'],[/mol\/L/g,'莫耳每公升'],[/kJ\/mol/g,'千焦耳每莫耳'],[/mmHg/g,'毫米汞柱'],[/\bmL\b/g,'毫升'],[/°C/g,'度'],
+    [/⇌/g,'可逆變成'],[/→/g,'，變成'],[/←/g,'，來自'],[/↑/g,'增加'],[/↓/g,'減少'],[/≈|≒/g,'約'],[/＞|>/g,'大於'],[/＜|<\/g,'小於'],[/(\d)\s*[–\-～~]\s*(\d)/g,'$1到$2'],[/×/g,'乘以'],[/÷/g,'除以'],[/＋/g,'加'],[/＝|=/g,'等於'],[/／/g,'或'],[/\bvs\.?\b/gi,'相對於'],
+    [/α/g,'阿法'],[/β/g,'貝塔'],[/γ/g,'伽瑪'],[/δ/g,'德爾塔'],[/ω/g,'歐米伽'],[/Δ/g,'德爾塔'],[/′/g,'撇'],
+    [/[₀-₉]/g,function(c){return '0123456789'['₀₁₂₃₄₅₆₇₈₉'.indexOf(c)]}],[/[⁰¹²³⁴⁵⁶⁷⁸⁹]/g,function(c){return '0123456789'['⁰¹²³⁴⁵⁶⁷⁸⁹'.indexOf(c)]}],[/[⁺⁻]/g,''],
+    [/[✓]/g,'對，'],[/[✕]/g,'錯，'],[/💡|📌|⚠|🔊|•|·/g,''],[/[|｜]/g,'，']];
+  // 講義（非考題）：括號裡全是英文就略過，其他括號改成逗號
+  function sayNote(t){for(var g=0;g<3;g++)t=t.replace(/[（(]([^（）()]*)[）)]/g,function(m,x){x=x.trim();if(!/[一-鿿]/.test(x))return '';return '，'+x+'，'});
+    return fix(t)}
+  // 考題：照原文念，括號改成停頓
+  function sayExam(t){t=t.replace(/[（(]/g,'，').replace(/[）)]/g,'，');return fix(t)}
+  function fix(t){MAP.forEach(function(p){t=t.replace(p[0],p[1])});
+    t=t.replace(/[，、]\s*。/g,'。').replace(/([？！。；])\s*[。，]/g,'$1');return t.replace(/，\s*([。；：！？、」])/g,'$1').replace(/(，\s*){2,}/g,'，').replace(/^[，、\s]+/,'').replace(/\s+/g,' ').trim()}
+  function tidy(t){return t.replace(/[，、]\s*。/g,'。').replace(/([？！。；])\s*[。，]+/g,'$1').replace(/。{2,}/g,'。')}
+  function plain(el){var c=el.cloneNode(true);c.querySelectorAll('.sp,.en-term,.en,button,svg').forEach(function(x){x.remove()});c.querySelectorAll('br').forEach(function(x){x.replaceWith(plain.br||' ')});return c.textContent}
+
+  /* ---------- 把整頁切成一段一段（參考人體生理學導讀） ---------- */
+  var NUM='一二三四五六七八九十';
+  var SEL='h2,.lead>div,.lead,.oneline,.think,h3,p,li,.eg,.nut,.warn,tr,figcaption,.path .step,.path .arr,.q';
+  function rowText(tr){var cs=tr.cells;if(!cs.length||[].every.call(cs,function(c){return c.tagName==='TH'}))return '';var tb=tr.closest('table'),hd=tb.rows[0],lab=[].map.call(hd.cells,function(c){return sayNote(plain(c).replace(/[（(][^）)]*[）)]/g,''))});
+    var first=tr===tb.rows[1];return (first?'我們用表格整理一下。':'')+[].map.call(cs,function(c,i){var v=sayNote(plain(c)).replace(/[。，\s]+$/,'');if(!v||v==='—')return '';return i===0?v+'，':(lab[i]&&cs.length>2?lab[i]+'是':'')+v+'。'}).join('').replace(/。，/g,'，').replace(/。{2,}/g,'。')}
+  function collect(){var out=[],main=document.querySelector('main'),h3n=0,pn=0;
+    var all=[].slice.call(main.querySelectorAll(SEL)).filter(function(el){return !el.closest('nav.toc,.qhead,.sum ~ ul,#tm')&&!(el.closest('.q')&&!el.classList.contains('q'))&&!(el.tagName==='P'&&el.closest('li,td,.eg,.nut,.warn,.lead,.sum'))&&!(el.tagName==='LI'&&el.closest('.q'))});
+    all=all.filter(function(el){return !(el.matches('.lead')&&el.querySelector('div'))});var set=new Set(all);
+    all=all.filter(function(el){var inner=el.querySelectorAll(SEL);for(var i=0;i<inner.length;i++)if(set.has(inner[i])&&inner[i]!==el&&!el.classList.contains('q'))return false;return true});
+    all.forEach(function(el,idx){var t='',kind='n',tag=el.tagName;
+      if(tag==='H2'){var no=el.querySelector('.no');var c=el.cloneNode(true);var n0=c.querySelector('.no');if(n0)n0.remove();var ti=sayNote(plain(c));
+        if(/本章地圖/.test(ti))t='我們先看這一章的地圖。';else if(/重點整理/.test(ti))t='最後，我們把這一章的重點整理一下。';else t=no?'好，我們進入第 '+no.textContent.trim()+' 節，'+ti+'。':'我們來看，'+ti+'。'}
+      else if(el.matches('.lead>div')){var c2=el.cloneNode(true);c2.querySelectorAll('.lt').forEach(function(x){var q=x.textContent.trim();x.textContent=/^這節要說明什麼/.test(q)?'這一節要講什麼呢？':/^為什麼/.test(q)?q.replace(/？?$/,'？'):q+'，'});t=sayNote(c2.textContent)}
+      else if(el.matches('.lead'))t=sayNote(plain(el).replace(/^破題\s*/,''));
+      else if(el.matches('.oneline'))t='簡單講一句話，'+sayNote(plain(el));
+      else if(el.matches('.think'))t='先想一個問題喔，'+sayNote(plain(el));
+      else if(tag==='H3'){var ti3=sayNote(plain(el));t=['接下來看「'+ti3+'」。','再來講「'+ti3+'」。','下一個重點，「'+ti3+'」。','我們來看「'+ti3+'」。'][h3n++%4]}
+      else if(el.matches('p.core'))t='先講重點，'+sayNote(plain(el));
+      else if(tag==='P'){t=sayNote(plain(el));if(/^V₀|^1\/V₀|^E ＋/.test(plain(el).trim()))t='公式是，'+t}
+      else if(tag==='LI'){var list=el.parentElement,items=[].filter.call(list.children,function(x){return x.tagName==='LI'}),k=items.indexOf(el),n=items.length;
+        t=(n<2?'':k===0?(n>=3?'分幾點來說。首先，':''):k===n-1?'最後，':['再來，','另外，','還有，'][k%3])+sayNote(plain(el))}
+      else if(el.matches('.eg,.nut,.warn')){var bt=el.querySelector('b.t'),lb=bt?bt.textContent.trim():'',c3=el.cloneNode(true);var b3=c3.querySelector('b.t');if(b3)b3.remove();
+        t=(/易混淆/.test(lb)?'這裡很容易搞混喔，':/營養連結/.test(lb)?'跟營養學連起來看，':/算算看/.test(lb)?'我們來算算看，':/考試/.test(lb)?'考試怎麼考呢？':lb?lb+(/[？?]$/.test(lb)?'':'，'):'')+sayNote(plain(c3).replace(/^[：:]\s*/,''))}
+      else if(tag==='TR')t=rowText(el);
+      else if(tag==='FIGCAPTION')t='我們看一下圖，'+sayNote(plain(el));
+      else if(el.matches('.path .step')){plain.br='。';t=sayNote(plain(el).replace(/^(\d\.\d)/,'第 $1 節，'));plain.br=''}
+      else if(el.matches('.path .arr'))t='接著，'+sayNote(plain(el).replace(/^[\s↓]+/,''));
+      else if(el.classList.contains('q'))kind='q';
+      if(kind==='q'||t.replace(/[，。\s]/g,'').length>1)out.push({el:el,kind:kind,text:t,sig:el.dataset.id||(tag+'|'+plain(el).replace(/\s/g,'').slice(0,24))})});
+    return out}
+  function qIntro(d){var m=d.l.match(/^(\d+)-(\d)\s*(營養學)?\s*第\s*(\d+)\s*題/);return '我們來做國考題。'+(m?m[1]+' 年第'+NUM[+m[2]-1]+'次'+(m[3]?'營養學':'')+'，第 '+m[4]+' 題。':'')}
+  function qText(d){var t=sayExam(d.q)+'。';if(d.fig)t+='附圖說明，'+sayNote(d.fig)+'。';d.o.forEach(function(o,i){t+='選項 '+'ABCD'[i]+'，'+sayExam(o)+'。'});return tidy(t)}
+  function expText(d,p){var ok=p===undefined?null:d.a.indexOf(p)>=0;var t=(ok===null?'':(ok?'答對了！':'答錯了喔。'))+'正確答案是 '+d.a.split('').join('、')+'。'+sayNote(d.e)+'。';
+    d.x.forEach(function(x){var m=x.match(/^([ABCD])\s*([✓✕])\s*(.*)$/);if(m)t+='選項 '+m[1]+(m[2]==='✓'?'，對，':'，錯，')+sayNote(m[3])+'。'});
+    if(d.w)t+='特別注意，'+sayNote(d.w)+'。';return tidy(t)}
+
+  /* ---------- 說話（中文用中文聲音，英文優先用錄好的發音） ---------- */
+  function zhVoices(){var v=(ss&&ss.getVoices())||[];var tw=v.filter(function(x){return /zh[-_]TW|cmn[-_]Hant|zh[-_]Hant/i.test(x.lang)}),ot=v.filter(function(x){return /^(zh|cmn)/i.test(x.lang)&&tw.indexOf(x)<0});
+    var g=function(x){return /Natural|Neural|Online|Premium|Enhanced/i.test(x.name)?0:/Google/i.test(x.name)?1:2};return tw.sort(function(a,b){return g(a)-g(b)}).concat(ot.sort(function(a,b){return g(a)-g(b)}))}
+  function pickVoice(){var z=zhVoices();voice=(voiceName&&z.filter(function(x){return x.name===voiceName})[0])||z[0]||null}
+  var enV=null;function pickEn(){var v=(ss&&ss.getVoices())||[];enV=v.filter(function(x){return /^en[-_]US/i.test(x.lang)&&/Google|Samantha|Aria|Jenny/i.test(x.name)})[0]||v.filter(function(x){return /^en[-_]US/i.test(x.lang)})[0]||v.filter(function(x){return /^en/i.test(x.lang)})[0]||null}
+  if(ss){pickVoice();if(ss.addEventListener)ss.addEventListener('voiceschanged',pickVoice);else ss.onvoiceschanged=pickVoice}
+  var RUN=/[A-Za-zα-ωΔ][A-Za-z0-9α-ωΔ'’\-,:\/\.₀-₉⁰-⁹⁺⁻]*(?:\s[A-Za-z0-9α-ωΔ][A-Za-z0-9α-ωΔ'’\-,:\/\.₀-₉⁰-⁹⁺⁻]*)*/g;
+  function spell(w){return w.split(/\s+/).map(function(x){var up=(x.match(/[A-Z]/g)||[]).length;return (up>=2||(/\d/.test(x)&&up>=1))&&x.length<=8?x.replace(/-/g,'').split('').join(' '):x}).join(' ')}
+  function pieces(t){var out=[];t.split(/(?<=[。！？；])/).forEach(function(p){p=p.trim();if(!p)return;
+      while(p.length>110){var k=p.lastIndexOf('，',110);if(k<20)k=110;out.push(p.slice(0,k+1));p=p.slice(k+1)}if(p)out.push(p)});
+    var res=[];out.forEach(function(c){var last=0;c.replace(RUN,function(m,i){var w=m.replace(/^[\s,.:\/\-]+|[\s,.:\/\-]+$/g,'');if(w.replace(/[^A-Za-z]/g,'').length<2)return m;var j=i+m.indexOf(w);
+        if(j>last)res.push({t:c.slice(last,j)});res.push({t:w,en:true,k:IDX[w.toLowerCase()]});last=j+w.length;return m});if(last<c.length)res.push({t:c.slice(last)})});
+    return res.filter(function(x){return x.en||/[一-鿿0-9]/.test(x.t)})}
+  function speak(text,done){stopRec();ss.cancel();try{curA&&curA.pause()}catch(_){}queue=pieces(text);afterSpeak=done;next()}
+  function busy(){return state==='speaking'||state==='card'}
+  function next(){if(!busy())return;if(!queue.length){var d=afterSpeak;afterSpeak=null;d&&d();return}
+    var it=queue.shift();
+    if(it.en&&it.k&&window.BIO_AUD&&BIO_AUD[CH_NO]&&BIO_AUD[CH_NO][it.k]){playKey(it.k,null,function(){setTimeout(function(){if(busy())next()},60)});return}
+    var u=new SpeechSynthesisUtterance(it.en?spell(it.t):it.t.replace(/、/g,'，'));
+    if(it.en){if(!enV)pickEn();if(enV){u.voice=enV;u.lang=enV.lang}u.rate=Math.max(.6,rate*.9)}else{if(voice){u.voice=voice;u.lang=voice.lang}else u.lang='zh-TW';u.rate=rate}
+    u.onend=function(){setTimeout(function(){if(busy())next()},80)};
+    u.onerror=function(e){if(e.error!=='interrupted'&&e.error!=='canceled'){ui('語音播放失敗（'+e.error+'），請改用 Chrome 開啟。');setTimeout(function(){if(busy())next()},300)}};
+    window._bioU=u;ss.speak(u)}
+
+  /* ---------- 流程 ---------- */
+  function mark(){document.querySelectorAll('.lisnow').forEach(function(x){x.classList.remove('lisnow')});var s=segs[cur];if(!s)return;
+    var det=s.el.closest('details');if(det)det.open=true;
+    s.el.classList.add('lisnow');var r=s.el.getBoundingClientRect();if(r.top<70||r.bottom>innerHeight-180)s.el.scrollIntoView({block:'center',behavior:'smooth'})}
+  function savePos(){var s=segs[cur];if(s)st('bioLisPos'+CH_NO,s.sig)}
+  function clearGap(){if(gapT){clearTimeout(gapT);gapT=null}}
+  function after(){if(cont){var nx=segs[cur+1];gapT=setTimeout(function(){gapT=null;if(state==='speaking')play(cur+1)},nx&&/^H[23]$/.test(nx.el.tagName)?1000:450)}else{state='wait';ui();listen()}}
+  function play(i){clearGap();asked=false;waitQ=null;if(i<0)i=0;
+    if(i>=segs.length){try{localStorage.removeItem('bioLisPos'+CH_NO)}catch(_){}state='card';ui();speak('這一章念完囉，辛苦了！',function(){stop()});return}
+    cur=i;mark();state='speaking';ui();savePos();var s=segs[cur];
+    if(s.kind!=='q')return speak(s.text,after);
+    var d=M[s.el.dataset.id],p=S[d.id];
+    speak(qIntro(d)+qText(d),function(){
+      if(p!==undefined)return speak('你之前選的是 '+p+'。'+expText(d,p),after);
+      if(qmode==='wait'){state='wait';waitQ=s.el;ui('請點選答案，或按 🎤 說「選 A」。');speak0('想好了就選答案。');listen();return}
+      state='card';ui('想一想答案…');gapT=setTimeout(function(){gapT=null;state='speaking';ui();speak(expText(d),after)},3500)})}
+  function speak0(t){var keep=state;state='card';speak(t,function(){state=keep;ui()})}
+  function answeredBy(el){if(state==='off')return;var s=segs[cur];if(!s||s.el!==el)return;var d=M[el.dataset.id];clearGap();waitQ=null;stopRec();state='speaking';ui();speak(expText(d,S[d.id]),after)}
+  function interrupt(){clearGap();ss.cancel();try{curA&&curA.pause()}catch(_){}queue=[];afterSpeak=null;state='wait';asked=true;ui();if(SR&&micOn)listen();else ui('沒有麥克風可用，按 ▶ 繼續。')}
+  function resume(){if(waitQ)return play(cur);play(asked?cur:cur+1)}
+  function nextSection(){for(var i=cur+1;i<segs.length;i++)if(/^H[23]$/.test(segs[i].el.tagName))return play(i);play(segs.length)}
+  function nextQ(){for(var i=cur+1;i<segs.length;i++)if(segs[i].kind==='q')return play(i)}
+  function setRate(r){rate=Math.round(r*100)/100;st('bioLisRate',rate)}
+  function command(raw){var t=raw.replace(/\s/g,'').toUpperCase();ui('聽到：「'+raw+'」');
+    var m=t.match(/(?:選|答案是?|我選)?([ABCD])$/)||t.match(/^(?:選|答案是?|我選)([ABCD]|[一二三四])/);
+    if(m&&waitQ){var i='ABCD'.indexOf(m[1]);if(i<0)i='一二三四'.indexOf(m[1]);var el=waitQ;waitQ=null;answer(el,i);return}
+    var mm=raw.replace(/\s/g,'').match(/(?:什麼是|甚麼是|小卡|解釋)(.+)/)||raw.replace(/\s/g,'').match(/(.+?)(?:是什麼|是甚麼|的意思)/);
+    if(mm){var id=findCard(mm[1]);if(id)return readCard(id);ui('找不到「'+mm[1]+'」的小卡。');return speak0('找不到這張小卡。')}
+    if(/停止|停|結束|關掉|不聽/.test(t))return stop();
+    if(/從頭|重頭|第一段/.test(t))return play(0);
+    if(/上一段|前一段|上一個|回去/.test(t))return play(cur-1);
+    if(/重複|再一次|再念|重念|沒聽清楚|再說一次/.test(t))return play(cur);
+    if(/下一題|跳到題目|做題/.test(t))return nextQ();
+    if(/下一節|下一個標題|跳過/.test(t))return nextSection();
+    if(/快一點|快點|加快/.test(t)){setRate(Math.min(1.6,rate+.15));return play(cur)}
+    if(/慢一點|慢點|放慢/.test(t)){setRate(Math.max(.6,rate-.15));return play(cur)}
+    if(/公布答案|看答案|答案/.test(t)&&waitQ){var s=segs[cur];waitQ=null;state='speaking';return speak(expText(M[s.el.dataset.id]),after)}
+    if(/繼續|下一段|下一個|好|可以|OK|往下|沒事/.test(t))return resume();
+    ui('沒聽懂「'+raw+'」。可以說：繼續、重複、上一段、下一節、下一題、選 A、什麼是○○、停');speak0('沒聽懂，請再說一次。');setTimeout(listen,1800)}
+
+  function findCard(q){var best=null,bl=0;for(var id in GL){var n=GL[id].t.split(/\s/)[0].replace(/[（(].*$/,'');if(n.length>=2&&(q.indexOf(n)>=0||n.indexOf(q)>=0)&&n.length>bl){bl=n.length;best=id}}return best}
+  function readCard(id){var g=GL[id];if(window.openGl)openGl(id);var t='小卡，'+sayNote(g.t.split(/\s/)[0])+'。'+sayNote(g.d)+'。'+(g.f?'它的作用是，'+sayNote(g.f)+'。':'')+(g.m?'記法，'+sayNote(g.m)+'。':'');
+    clearGap();state='card';ui('正在念小卡');speak(t,function(){try{closeGl()}catch(_){}if(cont&&segs.length){speak('好，我們接著剛剛的地方。',function(){state='speaking';play(cur)})}else{state='wait';ui();listen()}})}
+  /* ---------- 語音指令 ---------- */
+  function stopRec(){if(rec){rec.onend=null;try{rec.abort()}catch(_){}rec=null}}
+  function listen(){if(!SR||!micOn||state!=='wait')return ui();recTries=0;startRec()}
+  function startRec(){stopRec();if(state!=='wait')return;try{rec=new SR();rec.lang='zh-TW';rec.interimResults=false;rec.maxAlternatives=3;rec.continuous=false}catch(_){return}
+    var got=false;rec.onresult=function(e){got=true;var r=e.results[0],alts=[];for(var i=0;i<r.length;i++)alts.push(r[i].transcript);command(alts.filter(function(a){return /繼續|下一|重複|上一|停|選|答案|[ABCDabcd]|快|慢|從頭|什麼|小卡/.test(a)})[0]||alts[0])};
+    rec.onerror=function(e){if(e.error==='not-allowed'||e.error==='service-not-allowed'){micOn=false;ui('麥克風沒有開放，請用下面的按鈕操作。')}};
+    rec.onend=function(){rec=null;if(!got&&state==='wait'&&micOn){var lim=(cont&&asked&&!waitQ)?3:25;if(++recTries<lim)setTimeout(startRec,250);else if(cont&&asked&&!waitQ){ui('沒聽到指令，接著念。');resume()}else ui('等太久了，麥克風先關掉。按 ▶ 繼續。')}else ui()};
+    try{rec.start();ui()}catch(_){}}
+
+  /* ---------- 播放列 ---------- */
+  function ensureBar(){if(bar)return;bar=document.createElement('div');bar.id='lisbar';
+    bar.innerHTML='<div class="lisst"><\/div><div class="lisbtns"><button data-a="prev">⏮<span>上一段<\/span><\/button><button data-a="go" class="lisgo">⏸<span>暫停<\/span><\/button><button data-a="sec">⏭<span>下一節<\/span><\/button><button data-a="mic" class="lismic">🎤<span>發問<\/span><\/button><button data-a="set">⚙<span>設定<\/span><\/button><button data-a="stop">✕<span>結束<\/span><\/button><\/div>'
+      +'<div class="lisset" hidden><button data-a="cont" class="liscont"><\/button><button data-a="qm" class="lisq"><\/button><button data-a="rate" class="lisrate"><\/button><button data-a="voice" class="lisvoice"><\/button><\/div>';
+    document.body.appendChild(bar);document.body.classList.add('listening');
+    bar.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var a=b.dataset.a;
+      if(a==='go'){if(busy()){clearGap();ss.cancel();try{curA&&curA.pause()}catch(_){}queue=[];afterSpeak=null;state='wait';asked=true;stopRec();ui('已暫停。按 ▶ 從這段接著念。')}else resume()}
+      else if(a==='prev')play(cur-1);else if(a==='sec')nextSection();else if(a==='stop')stop();
+      else if(a==='mic'){if(busy()||(state==='wait'&&!rec))interrupt();else{stopRec();ui()}}
+      else if(a==='set'){var p=bar.querySelector('.lisset');p.hidden=!p.hidden;ui()}
+      else if(a==='cont'){cont=!cont;st('bioLisCont',cont?'1':'0');ui()}
+      else if(a==='qm'){qmode=qmode==='auto'?'wait':'auto';st('bioLisQ',qmode);ui()}
+      else if(a==='rate'){setRate(rate>=1.3?0.8:Math.round((rate+0.1)*10)/10);ui()}
+      else if(a==='voice'){var z=zhVoices();if(z.length<2){alert('這支手機只有一個中文聲音。可到手機「設定 → 文字轉語音」安裝其他中文（台灣）聲音。');return}
+        var i=0;z.forEach(function(x,j){if(voice&&x.name===voice.name)i=j});voice=z[(i+1)%z.length];voiceName=voice.name;st('bioLisVoice',voiceName);ui();speak0('你好，這是現在的聲音。')}})}
+  function ui(msg){if(!bar)return;var s=bar.querySelector('.lisst'),pos=segs.length?(cur+1)+'／'+segs.length:'';
+    bar.querySelector('.lisgo').innerHTML=busy()?'⏸<span>暫停<\/span>':'▶<span>繼續<\/span>';
+    var mic=bar.querySelector('.lismic');mic.classList.toggle('on',!!rec);mic.style.display=SR?'':'none';
+    bar.querySelector('.liscont').textContent=cont?'▶▶ 連續念':'⏯ 逐段停';
+    bar.querySelector('.lisq').textContent=qmode==='auto'?'題目：自動公布答案':'題目：等我作答';
+    bar.querySelector('.lisrate').textContent='速度 '+rate.toFixed(1)+'x';
+    bar.querySelector('.lisvoice').textContent='聲音：'+(voice?voice.name.replace(/Google|Microsoft|\(.*?\)|-.*$/g,'').trim().slice(0,10)||voice.name:'預設');
+    s.innerHTML=msg||(state==='speaking'?'🔊 '+pos+'　念讀中… 想說指令按 🎤':state==='card'?'🔊 '+pos:state==='wait'?(waitQ?'✋ 請點選答案，或按 🎤 說「選 A」「公布答案」':rec?'🎤 請說：繼續、重複、上一段、下一節、選 A…':'⏸ '+pos+'　已暫停'):'')}
+  function lockOn(){try{if(navigator.wakeLock&&!wake)navigator.wakeLock.request('screen').then(function(w){wake=w}).catch(function(){})}catch(_){}}
+  function stop(){lockOn=lockOn;try{wake&&wake.release()}catch(_){}wake=null;clearGap();state='off';stopRec();ss&&ss.cancel();try{curA&&curA.pause()}catch(_){}queue=[];waitQ=null;
+    document.querySelectorAll('.lisnow').forEach(function(x){x.classList.remove('lisnow')});if(bar){bar.remove();bar=null}document.body.classList.remove('listening')}
+  function start(){if(!ss||!window.SpeechSynthesisUtterance){alert('這個瀏覽器不支援朗讀。請點右上角「⋯」選「用預設瀏覽器開啟」，改用 Chrome 開啟。');return}
+    if(state!=='off'){stop();return}
+    pickVoice();pickEn();loadAud();segs=collect();
+    var i=-1;segs.some(function(s,j){if(s.el.getBoundingClientRect().top>=60&&s.el.offsetParent){i=j;return true}});if(i<0)i=0;
+    ensureBar();lockOn();var sv=null;try{sv=localStorage.getItem('bioLisPos'+CH_NO)}catch(_){}
+    var j=-1;if(sv)segs.some(function(s,k){if(s.sig===sv){j=k;return true}});
+    if(j>0&&window.scrollY<400){cur=j;state='card';ui('接著上次聽到的地方念。想從頭開始，按 🎤 說「從頭開始」。');speak('接著上次聽到的地方繼續。',function(){play(j)});return}
+    play(i)}
+  document.getElementById('lisBtn').addEventListener('click',start);
+  window.bioLis={start:start,stop:stop,on:function(){return state!=='off'},answered:answeredBy,speakExp:function(d,p){},_segs:function(){return segs},_cmd:command,_text:function(){return collect().map(function(s){return s.kind==='q'?qIntro(M[s.el.dataset.id])+qText(M[s.el.dataset.id])+' ‖ '+expText(M[s.el.dataset.id]):s.text})}};
+})();
+</script>
+</body></html>
