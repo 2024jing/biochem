@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>生化｜第 5 章 核酸與基因表現｜記憶卡</title>
+<meta name="claude:search" content="生化｜第 5 章 核酸與基因表現 記憶卡：重點卡、口訣、易混淆對照、英文單字、題目練習">
+<style>
+:root{
+  --bg:#f3f6f4; --surface:#ffffff; --ink:#17231f; --muted:#5b6b65; --line:#d6e0db; --edge:#8a9a94;
+  --accent:#1f6fd1; --accent-soft:#e1ecfa; --warm:#e0672c; --tint:#e7ece9;
+  --yolk:#f2b632; --yolk-soft:#fdf1d4; --good:#1d8a4c; --good-soft:#e2f4e8; --bad:#c2402e; --bad-soft:#fbe6e2;
+  --f-body:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){:root{
+  --bg:#0f1715; --surface:#17221f; --ink:#e7efeb; --muted:#9fb1aa; --line:#2a3a35; --edge:#7d8f88;
+  --accent:#6ea8ff; --accent-soft:#1a2a40; --warm:#ff9a66; --tint:#22302c;
+  --yolk:#f2c45a; --yolk-soft:#3a2f14; --good:#5bd38d; --good-soft:#163323; --bad:#ff8a77; --bad-soft:#3b1e19;
+  color-scheme:dark}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.65}
+.wrap{max-width:760px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 64px}
+header{position:sticky;top:0;z-index:5;background:var(--surface);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.head-in{max-width:760px;margin:0 auto;padding:10px max(16px,env(safe-area-inset-right,0px)) 10px max(16px,env(safe-area-inset-left,0px));display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.head-in h1{margin:0;font-size:18px;font-weight:900}
+.head-in nav{display:flex;gap:6px;flex-wrap:wrap}
+.head-in nav a{font-size:13px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:3px 10px;background:var(--bg)}
+.lead{margin:20px 0 0;color:var(--muted)}
+h2{font-size:21px;font-weight:900;margin:40px 0 6px;text-wrap:balance;scroll-margin-top:70px}
+h3{font-size:16px;font-weight:700;margin:22px 0 8px;scroll-margin-top:70px}
+.sub{color:var(--muted);font-size:14px;margin:0 0 8px}
+.fig{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px;overflow-x:auto;margin:12px 0}
+.fig svg{display:block;width:100%;height:auto}.fig .narrow{display:none}.chem svg{max-width:420px;margin:0 auto}
+.dual{margin:22px 0 0}
+.dhead{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;margin:0 0 8px}
+.dhead h3{margin:0}
+.seg{display:inline-flex;flex:none;border:1px solid var(--line);border-radius:99px;overflow:hidden;background:var(--surface)}
+.seg button{font:inherit;font-size:13px;padding:4px 12px;border:0;background:transparent;color:var(--muted);cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--accent);color:#fff;font-weight:700}
+.dual[data-view="text"] .ppic,.dual[data-view="pic"] .ptext{display:none}
+.ppic .fig{margin:0}
+.scene{margin:0 0 6px!important}.scene-cap{margin:0 0 8px;color:var(--muted);font-size:13px;text-align:center}
+.anim{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px;margin:0 0 12px;display:grid;gap:8px}
+.anim .fig{margin:0;border:0;padding:0}
+.anim svg g{transition:transform .9s ease,opacity .6s ease}
+.anim-cap{margin:0;min-height:3.2em;font-size:15px;font-weight:600;color:var(--ink)}
+.anim-ctl{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.anim-n{font-family:var(--f-mono);font-size:13px;color:var(--muted);margin-right:auto}
+.anim-mode{justify-self:start;display:inline-flex;border:1px solid var(--line);border-radius:99px;overflow:hidden}
+.aseg button{font:inherit;font-size:13px;padding:5px 12px;border:0;background:transparent;color:var(--muted);cursor:pointer}
+.aseg button[aria-pressed="true"]{background:var(--accent);color:#fff;font-weight:700}
+
+.mapmore{margin:0 0 12px}.mapmore summary{cursor:pointer;font-weight:700;color:var(--accent);padding:6px 0}
+
+@media (max-width:600px){.fig{padding:4px;overflow:visible}.fig .wide{display:none}.fig .narrow{display:block}}
+.card{width:100%;border-collapse:separate;border-spacing:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:15px}
+.card th,.card td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+.card tr:last-child th,.card tr:last-child td{border-bottom:0}
+.card th{width:34%;background:var(--tint);font-weight:700}
+@media (max-width:400px){.card{font-size:14.5px}.card th,.card td{padding:8px 9px}}
+.card .q{color:var(--muted);font-size:13px;white-space:nowrap}
+.tblwrap{overflow-x:auto}
+.grid4 th{width:auto;white-space:normal}
+.vocab{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.vocab>div{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);column-gap:12px;row-gap:2px;padding:9px 12px;border-bottom:1px solid var(--line)}
+.vocab>div:last-child{border-bottom:0}
+.vocab>div{cursor:pointer;-webkit-tap-highlight-color:transparent}
+.vocab .hint{grid-column:1/-1;margin:0;color:var(--accent);font-size:13px;display:none}
+.vocab>div:not(.show) .zh,.vocab>div:not(.show) .nt{display:none}
+.vocab>div:not(.show) .hint{display:block}
+.vocab>div:not(.show) dt{grid-column:1/-1}
+.tools{display:flex;justify-content:flex-end;margin:0 0 4px}
+.navbtn{font:inherit;font-size:13px;color:var(--accent);border:1px solid var(--accent);border-radius:99px;padding:3px 10px;background:var(--bg);cursor:pointer}
+.navbtn[aria-pressed="true"]{background:var(--accent);color:#fff}
+body.cover .card:not(.grid4) td{cursor:pointer}
+body.cover .card:not(.grid4) td:not(.show){color:transparent;background:repeating-linear-gradient(135deg,var(--tint) 0 8px,var(--surface) 8px 16px)}
+body.cover .card:not(.grid4) td:not(.show) *{visibility:hidden}
+
+.vocab dt{font-weight:700;overflow-wrap:anywhere}
+.vocab dd{margin:0}
+.vocab .zh{font-weight:700}
+.vocab .nt{grid-column:1/-1;color:var(--muted);font-size:14px}
+
+.intro .big{font-size:17px;margin:6px 0 10px}
+.intro .note{background:var(--accent-soft);border-radius:12px;padding:12px 14px;font-size:15px}
+.intro h3.gh{margin:20px 0 6px}
+.route{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.route li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.route .rt{font-size:15px}.route .rq{color:var(--muted);font-size:13px;margin-top:4px}
+.route .rc{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.go{font:inherit;font-size:13px;padding:3px 10px;border-radius:99px;border:1px solid var(--accent);background:var(--surface);color:var(--accent);cursor:pointer;margin:2px 4px 2px 0}
+.howto{margin:6px 0;padding-left:22px}.howto li{margin:3px 0}
+.kw th{width:52%!important;white-space:normal!important}
+h3.flash{animation:flash 1.6s ease}
+@keyframes flash{0%{background:var(--yolk-soft)}100%{background:transparent}}
+/* quiz */
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;display:grid;gap:14px}
+.qhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}
+.stats{font-family:var(--f-mono);font-size:13px;color:var(--muted)}
+.stats b{color:var(--ink)}
+.bar{height:6px;border-radius:99px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--accent);transition:width .3s}
+.btn{font:inherit;font-size:14px;font-weight:700;padding:8px 16px;border-radius:9px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.btn.small{font-size:13px;font-weight:500;padding:4px 10px}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn[disabled]{opacity:.4;cursor:default}
+.btn:focus-visible,.opt:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.qgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:6px}
+.qgrid button{font-family:var(--f-mono);font-size:13px;height:34px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.qgrid .ok{background:var(--good-soft);border-color:var(--good);color:var(--good)}
+.qgrid .no{background:var(--bad-soft);border-color:var(--bad);color:var(--bad)}
+.qgrid .cur{outline:2px solid var(--accent)}
+.pill{font-family:var(--f-mono);font-size:13px;background:var(--accent-soft);color:var(--accent);padding:2px 10px;border-radius:99px}
+.tag{font-size:12px;border:1px solid var(--yolk);background:var(--yolk-soft);padding:2px 8px;border-radius:6px}
+.stem{font-size:16.5px;font-weight:500;margin:0}
+.opts{display:grid;gap:9px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;font:inherit;font-size:15px;line-height:1.55;padding:11px 13px;border-radius:10px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;width:100%}
+.opt:hover:not([disabled]){border-color:var(--accent)}
+.opt .k{font-family:var(--f-mono);flex:0 0 26px;height:26px;border-radius:7px;display:grid;place-items:center;background:var(--tint);font-size:13px}
+.opt[disabled]{cursor:default}
+.opt.right{border-color:var(--good);background:var(--good-soft)}.opt.right .k{background:var(--good);color:#fff}
+.opt.wrong{border-color:var(--bad);background:var(--bad-soft)}.opt.wrong .k{background:var(--bad);color:#fff}
+.opt.dim{opacity:.55}
+.exp{border-top:1px dashed var(--line);padding-top:12px;display:grid;gap:9px}
+.exp p{margin:0}.exp ul{margin:0;padding-left:1.2em;color:var(--muted);font-size:14.5px}
+.verdict{font-weight:900}.verdict.ok{color:var(--good)}.verdict.no{color:var(--bad)}
+.ref,.warn{font-size:14px;padding:8px 12px;border-radius:0 8px 8px 0}
+.ref{background:var(--yolk-soft);border-left:3px solid var(--yolk)}
+.ref a{color:var(--ink);font-weight:700}
+.warn{background:var(--bad-soft);border-left:3px solid var(--bad)}
+.nav{display:flex;justify-content:space-between;gap:10px}
+.big{font-family:var(--f-mono);font-size:40px;color:var(--accent);line-height:1.1}
+.wl{display:flex;flex-wrap:wrap;gap:6px}
+.wl button{font-family:var(--f-mono);font-size:13px;border:1px solid var(--bad);background:var(--bad-soft);color:var(--bad);border-radius:8px;padding:4px 10px;cursor:pointer}
+.appx p{margin:8px 0}
+footer{color:var(--muted);font-size:13px;margin-top:40px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bar i{transition:none}h3.flash{animation:none}}
+
+:root{--r1:#d9480f;--r2:#2b8a3e;--r3:#1971c2;--r4:#7048e8;--r5:#c92a2a;--r6:#8d5a2b;--r7:#d6336c;--r8:#8a7400;--r9:#0c8599;--r10:#5c636a;--r0:inherit}
+@media (prefers-color-scheme: dark){:root{--r1:#ff922b;--r2:#69db7c;--r3:#74c0fc;--r4:#b197fc;--r5:#ff8787;--r6:#d4a373;--r7:#f783ac;--r8:#e0c341;--r9:#3bc9db;--r10:#ced4da}}
+.rt{font-weight:800;border-bottom:2px solid currentColor}
+.r1{color:var(--r1)}.r2{color:var(--r2)}.r3{color:var(--r3)}.r4{color:var(--r4)}.r5{color:var(--r5)}.r6{color:var(--r6)}.r7{color:var(--r7)}.r8{color:var(--r8)}.r9{color:var(--r9)}.r10{color:var(--r10)}
+.rt.r0{font-weight:700;border-bottom:2px dotted var(--muted)}
+.rootcard{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin:8px 0}
+.rootcard summary{cursor:pointer;font-weight:700;font-size:15px}
+.rchips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.rchip{font:inherit;font-size:14px;background:transparent;color:var(--ink,inherit);border:1px solid var(--line);border-radius:999px;padding:4px 10px;cursor:pointer}
+.rchip .rt{margin-right:4px}
+.rchip[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent)}
+.vtools{flex-wrap:wrap}
+.vstat{font-size:14px;color:var(--muted);margin:4px 0 0}
+.vnote{background:var(--accent-soft);border-radius:10px;padding:8px 12px;font-size:14px;margin:8px 0}
+.vnote a{font-weight:700}
+.vocab dt{display:flex;align-items:flex-start;gap:6px}
+.vocab .vw{flex:1;min-width:0;overflow-wrap:anywhere}
+.vocab .say{flex:none;font-size:16px;line-height:1;background:transparent;border:1px solid var(--line);border-radius:8px;padding:4px 6px;cursor:pointer}
+.vocab .br,.vocab .rate{grid-column:1/-1;font-size:14px}
+.vocab .why{grid-column:1/-1;font-size:14px}.vocab>div:not(.show) .why{display:none}.vocab .why summary{color:var(--accent);cursor:pointer}.vocab .why svg{display:block;width:100%;max-width:360px;height:auto;margin-top:6px}
+.vocab .br .pl{color:var(--muted);margin:0 4px}
+.vocab>div:not(.show) .br,.vocab>div:not(.show) .rate{display:none}
+.vocab .rate{display:flex;align-items:center;gap:6px;margin-top:4px}
+.vocab .rate span{color:var(--muted)}
+.vocab .rate button{font:inherit;font-size:14px;border:1px solid var(--line);background:transparent;color:inherit;border-radius:8px;padding:3px 10px;cursor:pointer}
+.vocab>div[data-r="2"]{box-shadow:inset 4px 0 0 #2f9e44}
+.vocab>div[data-r="1"]{box-shadow:inset 4px 0 0 #f08c00}
+.vocab>div[data-r="0"]{box-shadow:inset 4px 0 0 #e03131}
+.vocab>div[data-r="2"] .rate [data-v="2"]{background:#2f9e44;color:#fff;border-color:#2f9e44}
+.vocab>div[data-r="1"] .rate [data-v="1"]{background:#f08c00;color:#fff;border-color:#f08c00}
+.vocab>div[data-r="0"] .rate [data-v="0"]{background:#e03131;color:#fff;border-color:#e03131}
+.vocab>div.vh{display:none}
+.vhide{display:none}
+.pair{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin:8px 0}
+.pair .pt{margin:0 0 6px;font-weight:700}
+.pair table{width:100%;border-collapse:collapse;font-size:14px}
+.pair th{text-align:left;vertical-align:top;padding:6px 8px 6px 0;width:40%;overflow-wrap:anywhere}
+.pair td{padding:6px 0;border-top:0;vertical-align:top}
+.pair tr+tr th,.pair tr+tr td{border-top:1px solid var(--line)}
+
+.qlist{display:grid;gap:14px}
+.qi{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 14px 12px;display:grid;gap:10px;scroll-margin-top:70px}
+.qi .qh{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--muted)}
+.qi .exp{display:none}.qi.done .exp{display:grid}
+.qi .verdict{font-weight:800}.qi .verdict.ok{color:var(--good)}.qi .verdict.ng{color:var(--bad)}
+.score{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 12px;font-size:15px}
+.score b{font-size:20px;color:var(--accent)}
+.mn{background:var(--yolk-soft);border-radius:12px;padding:10px 14px;margin:10px 0;font-size:15px}
+.backlink{margin:28px 0 0}
+.backlink a{color:var(--accent)}
+.flash{animation:fl 1.6s ease}@keyframes fl{0%{background:var(--yolk-soft)}100%{background:transparent}}
+</style>
+</head>
+<body>
+<header><div class="head-in"><h1>生化｜第 5 章 核酸與基因表現</h1>
+<nav><a href="#guide">導讀</a><a href="#overview">全貌</a><a href="#p1">原料</a><a href="#p2">複製、轉錄、轉譯</a><a href="#p3">調控</a><a href="#pairs">對照</a><a href="#words">英文</a><a href="#quiz">題目練習</a><button type="button" id="picBtn" class="navbtn" aria-pressed="false">全部看圖解</button><button type="button" id="coverBtn" class="navbtn" aria-pressed="false">蓋右欄：關</button></nav></div></header>
+<div class="wrap">
+<p class="lead">這一頁是「記憶版」：先讀卡片，再蓋住右欄自己考自己，最後做國考題。詳細說明請看導讀頁的第 5 章。</p>
+<section class="intro" id="guide">
+<h2 style="margin-top:28px">導讀：這一章在講什麼？</h2>
+<p class="big" style="font-family:var(--f-body);font-size:17px;color:var(--ink)">一句話：<b>中心法則：DNA → RNA → 蛋白質</b>。先認識核苷酸（和痛風有關），再看<b>複製、轉錄、轉譯</b>三步驟，最後是基因怎麼被開關、荷爾蒙訊號怎麼傳進細胞。</p>
+<h3 class="gh">3 段、5 張卡</h3>
+<p class="sub">按卡片名稱可以直接跳過去。</p>
+<ol class="route"><li><div class="rt"><b>① 原料</b></div><div class="rc"><button type="button" class="go" data-go="卡 1　核苷酸與痛風">卡 1 核苷酸與痛風</button></div></li><li><div class="rt"><b>② 複製、轉錄、轉譯</b></div><div class="rc"><button type="button" class="go" data-go="卡 2　DNA 結構、複製與修復">卡 2 DNA 結構、複製與修復</button><button type="button" class="go" data-go="卡 3　轉錄與 RNA">卡 3 轉錄與 RNA</button><button type="button" class="go" data-go="卡 4　轉譯與遺傳密碼">卡 4 轉譯與遺傳密碼</button></div></li><li><div class="rt"><b>③ 調控</b></div><div class="rc"><button type="button" class="go" data-go="卡 5　基因調控與訊息傳遞">卡 5 基因調控與訊息傳遞</button></div></li></ol>
+<h3 class="gh">這一頁怎麼讀</h3>
+<ol class="howto"><li>先看「全貌」，知道這一章的順序</li><li>依段落讀卡片，有「圖解」的可以切換（頂端可一次切換）</li><li>讀完一段，按「蓋右欄」，點格子才翻開，自己考自己</li><li>到「題目練習」作答；答錯時點「回去看卡片」跳回那張卡</li></ol>
+<h3 class="gh">看到題目怎麼想：先找關鍵字</h3>
+<table class="card grid4 kw"><tr><th>題目出現</th><td><b>去看</b></td></tr><tr><th>嘌呤、嘧啶、PRPP、尿酸、黃嘌呤氧化酶</th><td><button type="button" class="go" data-go="卡 1　核苷酸與痛風">卡 1</button></td></tr><tr><th>氫鍵、5′→3′、岡崎、連接酶、修復</th><td><button type="button" class="go" data-go="卡 2　DNA 結構、複製與修復">卡 2</button></td></tr><tr><th>RNA 聚合酶、mRNA、剪接、poly-A</th><td><button type="button" class="go" data-go="卡 3　轉錄與 RNA">卡 3</button></td></tr><tr><th>密碼子、AUG、終止、反密碼子</th><td><button type="button" class="go" data-go="卡 4　轉譯與遺傳密碼">卡 4</button></td></tr><tr><th>cAMP、G 蛋白、酪胺酸激酶、甲基化</th><td><button type="button" class="go" data-go="卡 5　基因調控與訊息傳遞">卡 5</button></td></tr></table>
+<div class="note" style="margin-top:12px"><b>示範：「嘌呤分解的最終產物？」</b><ol class="howto"><li>關鍵字「嘌呤、分解」 → 卡 1</li><li>黃嘌呤氧化酶 → <b>尿酸</b>（痛風）</li></ol><b>這一章的大陷阱</b>：G≡C 是 3 個氫鍵；新股只能 5′→3′；RNA 用 U；AUG 是起始也是甲硫胺酸；胰島素受體是酪胺酸激酶不是 G 蛋白；DNA 甲基化多半關閉基因。</div>
+</section>
+<h2 id="overview">先看全貌</h2><div class="fig"><svg viewBox="0 0 480 220" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,sans-serif">
+<defs><marker id="m50" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 z" fill="#374151"/></marker></defs>
+<g font-size="16" text-anchor="middle" font-weight="700">
+<rect x="20" y="70" width="110" height="50" rx="12" fill="#dbeafe" stroke="#2563eb"/><text x="75" y="101">DNA</text>
+<rect x="185" y="70" width="110" height="50" rx="12" fill="#fde68a" stroke="#b45309"/><text x="240" y="101">mRNA</text>
+<rect x="350" y="70" width="110" height="50" rx="12" fill="#bbf7d0" stroke="#15803d"/><text x="405" y="101">蛋白質</text></g>
+<g stroke="#374151" stroke-width="2.5" fill="none"><path d="M132,95 L181,95" marker-end="url(#m50)"/><path d="M297,95 L346,95" marker-end="url(#m50)"/><path d="M55,68 C30,20 120,20 95,64" marker-end="url(#m50)"/></g>
+<g font-size="14" text-anchor="middle"><text x="75" y="22">複製（5.2）</text><text x="156" y="86">轉錄</text><text x="156" y="140">（5.3）</text><text x="322" y="86">轉譯</text><text x="322" y="140">（5.4）</text></g>
+<text x="240" y="180" font-size="14" text-anchor="middle">原料：核苷酸（5.1）；開關與訊號：5.5</text>
+<text x="240" y="206" font-size="13.5" text-anchor="middle" fill="#6b7280">細胞核裡複製、轉錄；細胞質的核糖體轉譯</text>
+</svg></div>
+<h2 id="p1">① 原料</h2><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 1　核苷酸與痛風">卡 1　核苷酸與痛風</h3><div class="seg" role="group" aria-label="切換"><button type="button" data-v="text" aria-pressed="true">文字</button><button type="button" data-v="pic" aria-pressed="false">圖解</button></div></div><div class="pane ptext"><table class="card"><tr><th>組成</th><td><b>鹼基＋五碳糖＋磷酸</b></td></tr><tr><th>嘌呤</th><td><b>A、G</b>（兩個環）；嘧啶：<b>C、T、U</b>（一個環）</td></tr><tr><th>PRPP</th><td>核苷酸合成的起點，核糖來自<b>五碳醣路徑</b></td></tr><tr><th>嘌呤分解</th><td>→ 次黃嘌呤 → 黃嘌呤 → <b>尿酸</b>（黃嘌呤氧化酶；allopurinol 抑制）</td></tr><tr><th>葉酸</th><td>合成嘌呤和胸腺嘧啶需要一碳單位 → methotrexate 抗葉酸</td></tr></table></div><div class="pane ppic"><div class="fig"><svg viewBox="0 0 480 240" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,sans-serif">
+<rect x="6" y="6" width="228" height="228" rx="12" fill="#ede9fe" stroke="#7c3aed"/><text x="120" y="30" font-size="16" text-anchor="middle" font-weight="700" fill="#5b21b6">嘌呤（A、G）</text>
+<g font-size="14"><text x="18" y="60">• 甘胺酸（整個分子）</text><text x="18" y="84">• 天門冬胺酸（1 個 N）</text><text x="18" y="108">• 麩醯胺酸（2 個 N）</text><text x="18" y="132">• CO₂</text><text x="18" y="156">• 葉酸的單碳 ×2</text><text x="18" y="180">• 蓋在 PRPP 上 → IMP</text><text x="18" y="214" fill="#6b7280">雙環、較大</text></g>
+<rect x="246" y="6" width="228" height="228" rx="12" fill="#dbeafe" stroke="#2563eb"/><text x="360" y="30" font-size="16" text-anchor="middle" font-weight="700" fill="#1d4ed8">嘧啶（C、T、U）</text>
+<g font-size="14"><text x="258" y="60">• 天門冬胺酸</text><text x="258" y="84">• 胺甲醯磷酸</text><text x="270" y="104" font-size="14">（麩醯胺酸＋CO₂，細胞質）</text><text x="258" y="128">• 先做環（乳清酸）</text><text x="258" y="152">　再接 PRPP → UMP</text><text x="258" y="176">• dUMP → dTMP 要葉酸</text><text x="258" y="214" fill="#6b7280">單環、較小；沒有甘胺酸</text></g>
+</svg></div></div></div><h2 id="p2">② 複製、轉錄、轉譯</h2><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 2　DNA 結構、複製與修復">卡 2　DNA 結構、複製與修復</h3><div class="seg" role="group" aria-label="切換"><button type="button" data-v="text" aria-pressed="true">文字</button><button type="button" data-v="pic" aria-pressed="false">圖解</button></div></div><div class="pane ptext"><table class="card"><tr><th>結構</th><td>雙股反向平行；<b>A=T（2 氫鍵）、G≡C（3 氫鍵）</b></td></tr><tr><th>方向</th><td>新股只能 <b>5′ → 3′</b>；領先股連續、落後股是<b>岡崎片段</b></td></tr><tr><th>酵素</th><td>解旋酶、引子酶、DNA 聚合酶、<b>連接酶</b></td></tr><tr><th>半保留</th><td>每條新 DNA 一股舊一股新</td></tr><tr><th>修復</th><td>錯配修復、切除修復（紫外線的胸腺嘧啶雙體）</td></tr></table></div><div class="pane ppic"><div class="fig"><svg viewBox="0 0 480 210" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,sans-serif">
+<defs><marker id="m52a" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 z" fill="#2563eb"/></marker><marker id="m52b" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 z" fill="#dc2626"/></marker></defs>
+<path d="M10,100 L200,100" stroke="#374151" stroke-width="8"/>
+<path d="M200,100 L460,40" stroke="#374151" stroke-width="4"/><path d="M200,100 L460,160" stroke="#374151" stroke-width="4"/>
+<circle cx="205" cy="100" r="14" fill="#fde68a" stroke="#b45309"/><text x="205" y="80" font-size="13.5" text-anchor="middle">解旋酶</text>
+<path d="M440,56 L230,104" stroke="#2563eb" stroke-width="3" transform="translate(0,-14)" marker-end="url(#m52a)"/>
+<text x="330" y="40" font-size="14" fill="#1d4ed8">領先股（連續）</text>
+<g stroke="#dc2626" stroke-width="3"><path d="M250,124 L310,138" marker-end="url(#m52b)"/><path d="M320,140 L380,154" marker-end="url(#m52b)"/><path d="M390,156 L445,169" marker-end="url(#m52b)"/></g>
+<text x="474" y="200" font-size="14" fill="#b91c1c" text-anchor="end">延遲股：岡崎片段，再由接合酶接起</text>
+<text x="10" y="80" font-size="14">原本的雙股</text>
+</svg></div></div></div><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 3　轉錄與 RNA">卡 3　轉錄與 RNA</h3></div><div class="pane ptext"><table class="card"><tr><th>轉錄</th><td>DNA → RNA；<b>RNA 聚合酶</b>、從啟動子開始</td></tr><tr><th>三種 RNA</th><td><b>mRNA 帶訊息、tRNA 搬胺基酸、rRNA 組成核糖體</b></td></tr><tr><th>真核修飾</th><td>5′ 帽、3′ <b>poly-A 尾</b>、<b>剪接</b>（切掉內含子）</td></tr><tr><th>RNA</th><td>用 <b>U</b> 不用 T；核糖</td></tr></table></div></div><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 4　轉譯與遺傳密碼">卡 4　轉譯與遺傳密碼</h3></div><div class="pane ptext"><table class="card"><tr><th>密碼子</th><td><b>3 個鹼基</b>一組；64 個，61 個編碼</td></tr><tr><th>起始</th><td><b>AUG</b>（甲硫胺酸）</td></tr><tr><th>終止</th><td><b>UAA、UAG、UGA</b></td></tr><tr><th>簡併性</th><td>一個胺基酸可有多個密碼子</td></tr><tr><th>地點</th><td>核糖體；tRNA 的<b>反密碼子</b>配對</td></tr></table></div></div><h2 id="p3">③ 調控</h2><div class="dual" data-view="text"><div class="dhead"><h3 data-card="卡 5　基因調控與訊息傳遞">卡 5　基因調控與訊息傳遞</h3><div class="seg" role="group" aria-label="切換"><button type="button" data-v="text" aria-pressed="true">文字</button><button type="button" data-v="pic" aria-pressed="false">圖解</button></div></div><div class="pane ptext"><table class="card"><tr><th>基因調控</th><td>轉錄因子、甲基化（DNA 甲基化多半<b>關閉</b>基因）、組蛋白修飾</td></tr><tr><th>營養基因體學</th><td>營養素影響基因表現；基因影響營養需求（如 MTHFR）</td></tr><tr><th>G 蛋白</th><td>升糖素、腎上腺素（β）→ <b>腺苷酸環化酶 → cAMP → 蛋白激酶 A</b></td></tr><tr><th>IP3／DAG</th><td>另一條路：鈣離子、蛋白激酶 C</td></tr><tr><th>胰島素</th><td>受體是<b>酪胺酸激酶</b></td></tr><tr><th>類固醇、甲狀腺素</th><td>進細胞內、直接調控基因</td></tr></table></div><div class="pane ppic"><div class="fig"><svg viewBox="0 0 480 200" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans TC,PingFang TC,sans-serif">
+<defs><marker id="m55" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 z" fill="#374151"/></marker></defs>
+<rect x="0" y="40" width="480" height="40" fill="#fde68a" opacity=".5"/><text x="474" y="34" font-size="13.5" text-anchor="end" fill="#92400e">細胞膜</text>
+<g font-size="14" text-anchor="middle">
+<circle cx="50" cy="20" r="14" fill="#fca5a5" stroke="#b91c1c"/><text x="50" y="25" font-size="13.5">激素</text>
+<rect x="30" y="40" width="40" height="40" rx="6" fill="#c4b5fd" stroke="#6d28d9"/><text x="50" y="100">受體</text>
+<rect x="130" y="70" width="90" height="34" rx="9" fill="#bbf7d0" stroke="#15803d"/><text x="175" y="92">G 蛋白·GTP</text>
+<rect x="260" y="40" width="80" height="40" rx="6" fill="#dbeafe" stroke="#2563eb"/><text x="300" y="100">腺苷酸環化酶</text>
+<rect x="250" y="130" width="100" height="34" rx="9" fill="#fff7ed" stroke="#ea580c"/><text x="300" y="152">ATP → cAMP</text>
+<rect x="380" y="130" width="90" height="34" rx="9" fill="#fee2e2" stroke="#dc2626"/><text x="425" y="152">PKA</text></g>
+<g stroke="#374151" stroke-width="2" fill="none"><path d="M72,70 L126,84" marker-end="url(#m55)"/><path d="M222,84 L256,70" marker-end="url(#m55)"/><path d="M300,104 L300,126" marker-end="url(#m55)"/><path d="M352,147 L376,147" marker-end="url(#m55)"/></g>
+<text x="175" y="128" font-size="13.5" text-anchor="middle" fill="#6b7280">GDP 換 GTP 才活化</text>
+<text x="425" y="186" font-size="13.5" text-anchor="middle" fill="#6b7280">磷酸化各種酵素</text>
+</svg></div></div></div>
+<h2 id="pairs">容易搞混的放在一起比</h2>
+<div class="pair"><p class="pt">嘌呤 vs 嘧啶</p><table><tbody><tr><th>嘌呤</th><td><b>A、G</b>，兩個環；分解成尿酸</td></tr><tr><th>嘧啶</th><td><b>C、T、U</b>，一個環</td></tr></tbody></table></div><div class="pair"><p class="pt">DNA vs RNA</p><table><tbody><tr><th>DNA</th><td>去氧核糖、<b>T</b>、雙股</td></tr><tr><th>RNA</th><td>核糖、<b>U</b>、單股</td></tr></tbody></table></div><div class="pair"><p class="pt">cAMP 路徑 vs 酪胺酸激酶</p><table><tbody><tr><th>cAMP</th><td><b>升糖素、腎上腺素</b></td></tr><tr><th>酪胺酸激酶</th><td><b>胰島素</b></td></tr></tbody></table></div>
+<h2 id="words">英文：國考會出現的單字</h2>
+<p class="sub">先看英文猜意思，點一下翻開中文，按 🔊 聽發音，再給自己打分數。同顏色的字根意思相同。</p>
+<details open><summary>字根對照</summary><div class="rchips"><button type="button" class="rchip" data-root="nucle"><span class="rt r1">nucle</span>核</button><button type="button" class="rchip" data-root="ase"><span class="rt r2">-ase</span>酵素</button><button type="button" class="rchip" data-root="purin"><span class="rt r3">purin</span>嘌呤</button><button type="button" class="rchip" data-root="pyrimid"><span class="rt r4">pyrimid</span>嘧啶</button><button type="button" class="rchip" data-root="trans"><span class="rt r5">trans</span>轉</button><button type="button" class="rchip" data-root="poly"><span class="rt r6">poly</span>多</button><button type="button" class="rchip" data-root="ribo"><span class="rt r7">ribo</span>核糖</button><button type="button" class="rchip" data-root="kinase"><span class="rt r8">kinase</span>激酶</button></div></details>
+<div class="tools vtools"><button class="btn small" id="vocabAll" type="button">全部顯示中文</button><button class="btn small" id="vocabWeak" type="button" aria-pressed="false">只看還不會的</button><button class="btn small" id="vocabReset" type="button">清除評分</button></div>
+<p class="vstat" id="vstat"></p>
+<h3>核苷酸</h3><dl class="vocab"><div data-w="urase" data-roots="ase"><dt><span class="vw">ur<span class="rt r2">ase</span></span><button type="button" class="say" aria-label="念 urase" data-say="urase">🔊</button></dt><dd class="zh">尿素酶（原題拼法）</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="urate oxidase" data-roots="ase"><dt><span class="vw">urate oxid<span class="rt r2">ase</span></span><button type="button" class="say" aria-label="念 urate oxidase" data-say="urate oxidase">🔊</button></dt><dd class="zh">尿酸氧化酶</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="allantoin" data-roots=""><dt><span class="vw">allantoin</span><button type="button" class="say" aria-label="念 allantoin" data-say="allantoin">🔊</button></dt><dd class="zh">尿囊素</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="hypoxanthine" data-roots=""><dt><span class="vw">hypoxanthine</span><button type="button" class="say" aria-label="念 hypoxanthine" data-say="hypoxanthine">🔊</button></dt><dd class="zh">次黃嘌呤</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="guanine" data-roots=""><dt><span class="vw">guanine</span><button type="button" class="say" aria-label="念 guanine" data-say="guanine">🔊</button></dt><dd class="zh">鳥嘌呤</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="Allopurinol" data-roots="purin"><dt><span class="vw">Allo<span class="rt r3">purin</span>ol</span><button type="button" class="say" aria-label="念 Allopurinol" data-say="Allopurinol">🔊</button></dt><dd class="zh">異嘌呤醇（痛風藥）</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="8-Azaguanine" data-roots=""><dt><span class="vw">8-Azaguanine</span><button type="button" class="say" aria-label="念 8-Azaguanine" data-say="8-Azaguanine">🔊</button></dt><dd class="zh">8-氮鳥嘌呤（嘌呤類似物）</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div></dl><h3>DNA</h3><dl class="vocab"><div data-w="exonuclease" data-roots="nucle,ase"><dt><span class="vw">exo<span class="rt r1">nucle</span><span class="rt r2">ase</span></span><button type="button" class="say" aria-label="念 exonuclease" data-say="exonuclease">🔊</button></dt><dd class="zh">外切酶</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="origin" data-roots=""><dt><span class="vw">origin</span><button type="button" class="say" aria-label="念 origin" data-say="origin">🔊</button></dt><dd class="zh">複製起點</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="UV 260 nm" data-roots=""><dt><span class="vw">UV 260 nm</span><button type="button" class="say" aria-label="念 UV 260 nm" data-say="UV 260 nm">🔊</button></dt><dd class="zh">波長 260 奈米的紫外光吸收</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="deoxyribonucleic acid" data-roots="nucle,ribo"><dt><span class="vw">deoxy<span class="rt r7">ribo</span><span class="rt r1">nucle</span>ic acid</span><button type="button" class="say" aria-label="念 deoxyribonucleic acid" data-say="deoxyribonucleic acid">🔊</button></dt><dd class="zh">去氧核糖核酸</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div></dl><h3>轉錄</h3><dl class="vocab"><div data-w="mRNA" data-roots=""><dt><span class="vw">mRNA</span><button type="button" class="say" aria-label="念 mRNA" data-say="mRNA">🔊</button></dt><dd class="zh">傳訊 RNA</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="messenger RNA" data-roots=""><dt><span class="vw">messenger RNA</span><button type="button" class="say" aria-label="念 messenger RNA" data-say="messenger RNA">🔊</button></dt><dd class="zh">傳訊 RNA</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="siRNA" data-roots=""><dt><span class="vw">siRNA</span><button type="button" class="say" aria-label="念 siRNA" data-say="siRNA">🔊</button></dt><dd class="zh">小干擾 RNA</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="small interfering RNA" data-roots=""><dt><span class="vw">small interfering RNA</span><button type="button" class="say" aria-label="念 small interfering RNA" data-say="small interfering RNA">🔊</button></dt><dd class="zh">小干擾 RNA</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="ncRNA" data-roots=""><dt><span class="vw">ncRNA</span><button type="button" class="say" aria-label="念 ncRNA" data-say="ncRNA">🔊</button></dt><dd class="zh">非編碼 RNA</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="noncoding RNA" data-roots=""><dt><span class="vw">noncoding RNA</span><button type="button" class="say" aria-label="念 noncoding RNA" data-say="noncoding RNA">🔊</button></dt><dd class="zh">非編碼 RNA</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="miRNA" data-roots=""><dt><span class="vw">miRNA</span><button type="button" class="say" aria-label="念 miRNA" data-say="miRNA">🔊</button></dt><dd class="zh">微型 RNA</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div></dl><h3>轉譯</h3><dl class="vocab"><div data-w="chloramphenicol" data-roots=""><dt><span class="vw">chloramphenicol</span><button type="button" class="say" aria-label="念 chloramphenicol" data-say="chloramphenicol">🔊</button></dt><dd class="zh">氯黴素</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="cycloheximide" data-roots=""><dt><span class="vw">cycloheximide</span><button type="button" class="say" aria-label="念 cycloheximide" data-say="cycloheximide">🔊</button></dt><dd class="zh">放線菌酮</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="penicillin" data-roots=""><dt><span class="vw">penicillin</span><button type="button" class="say" aria-label="念 penicillin" data-say="penicillin">🔊</button></dt><dd class="zh">盤尼西林</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="puromycin" data-roots=""><dt><span class="vw">puromycin</span><button type="button" class="say" aria-label="念 puromycin" data-say="puromycin">🔊</button></dt><dd class="zh">嘌呤黴素</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="aminoacyl-tRNA synthetases" data-roots="ase"><dt><span class="vw">aminoacyl-tRNA synthet<span class="rt r2">ase</span>s</span><button type="button" class="say" aria-label="念 aminoacyl-tRNA synthetases" data-say="aminoacyl-tRNA synthetases">🔊</button></dt><dd class="zh">胺基醯 tRNA 合成酶</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="RNA polymerase" data-roots="ase,poly"><dt><span class="vw">RNA <span class="rt r6">poly</span>mer<span class="rt r2">ase</span></span><button type="button" class="say" aria-label="念 RNA polymerase" data-say="RNA polymerase">🔊</button></dt><dd class="zh">RNA 聚合酶</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="silent mutation" data-roots=""><dt><span class="vw">silent mutation</span><button type="button" class="say" aria-label="念 silent mutation" data-say="silent mutation">🔊</button></dt><dd class="zh">沉默突變</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div></dl><h3>調控與訊息</h3><dl class="vocab"><div data-w="adenylate" data-roots=""><dt><span class="vw">adenylate</span><button type="button" class="say" aria-label="念 adenylate" data-say="adenylate">🔊</button></dt><dd class="zh">腺苷酸</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="cytidylate" data-roots=""><dt><span class="vw">cytidylate</span><button type="button" class="say" aria-label="念 cytidylate" data-say="cytidylate">🔊</button></dt><dd class="zh">胞苷酸</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="guanylate" data-roots=""><dt><span class="vw">guanylate</span><button type="button" class="say" aria-label="念 guanylate" data-say="guanylate">🔊</button></dt><dd class="zh">鳥苷酸</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="thymidine" data-roots=""><dt><span class="vw">thymidine</span><button type="button" class="say" aria-label="念 thymidine" data-say="thymidine">🔊</button></dt><dd class="zh">胸苷</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="adenylate cyclase" data-roots="ase"><dt><span class="vw">adenylate cycl<span class="rt r2">ase</span></span><button type="button" class="say" aria-label="念 adenylate cyclase" data-say="adenylate cyclase">🔊</button></dt><dd class="zh">腺苷酸環化酶</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="GTPase" data-roots="ase"><dt><span class="vw">GTP<span class="rt r2">ase</span></span><button type="button" class="say" aria-label="念 GTPase" data-say="GTPase">🔊</button></dt><dd class="zh">GTP 水解酶</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div><div data-w="dATP" data-roots=""><dt><span class="vw">dATP</span><button type="button" class="say" aria-label="念 dATP" data-say="dATP">🔊</button></dt><dd class="zh">去氧三磷酸腺苷</dd><dd class="hint">點一下看中文</dd><dd class="nt"></dd><dd class="rate"><span>我：</span><button type="button" data-v="2">會</button><button type="button" data-v="1">不熟</button><button type="button" data-v="0">不會</button></dd></div></dl>
+<h2 id="quiz">題目練習</h2>
+<p class="sub">點選答案後才顯示對錯與解析。作答進度會記在這台裝置的瀏覽器裡。</p>
+<div class="score" id="score"></div>
+<div class="qlist" id="qlist"></div>
+<p class="backlink"><a href="bio_ch05.html">← 回到第 5 章導讀（完整說明）</a>｜<a href="index.html">全書目錄</a></p>
+<footer>生物化學・第 5 章記憶卡｜國考題與答案來自考選部試題及標準答案（題目沿用導讀頁）</footer>
+</div>
+<script>
+const Q=[{"s": "有關尿酸的敘述，下列何者錯誤？", "o": ["人體內的尿酸可經由 urase 作用分解為氨和二氧化碳", "人體內的尿酸會被進一步代謝為尿素", "某些哺乳類動物體內的尿酸被 urate oxidase 作用形成 allantoin 排出", "人體內血液中尿酸值偏高會導致痛風"], "a": 0, "e": "人沒有尿酸氧化酶，尿酸就是嘌呤分解的終點，直接排出：不會分解成氨和 CO₂，也不會變成尿素。", "x": ["錯誤：人不會分解尿酸", "錯誤：尿酸不會變成尿素", "正確：其他哺乳類可變成尿囊素", "正確"], "c": "卡 1　核苷酸與痛風", "t": "115-2 第 43 題"}, {"s": "萊希－尼亨症候群（Lesch-Nyhan syndrome）遺傳疾病是因何種生化路徑之酵素缺陷，造成hypoxanthine和guanine在體內過量累積？", "o": ["肝醣分解作用（glycogenolysis）", "糖解作用（glycolysis）", "嘌呤補救合成途徑（purine salvage pathway)", "嘧啶補救合成途徑（pyrimidine salvage pathway)"], "a": 2, "e": "Lesch-Nyhan 症候群是嘌呤補救途徑的 HGPRT 酵素缺陷，次黃嘌呤和鳥糞嘌呤無法回收再利用，只能分解成尿酸，造成高尿酸血症與神經症狀。", "x": ["", "", "嘌呤補救途徑（HGPRT）", "嘧啶與次黃嘌呤無關"], "c": "卡 1　核苷酸與痛風", "t": "115-1 第 43 題"}, {"s": "下列何者不是提供嘌呤（purine）生合成環狀結構中氮的來源？", "o": ["丙胺酸（alanine）", "天門冬胺酸（aspartate）", "麩醯胺酸（glutamine）", "甘胺酸（glycine）"], "a": 0, "e": "嘌呤環的 4 個氮來自麩醯胺酸（2 個）、甘胺酸（1 個）、天門冬胺酸（1 個）。丙胺酸不參與。", "x": ["丙胺酸不參與", "提供 1 個氮", "提供 2 個氮", "提供 1 個氮"], "c": "卡 1　核苷酸與痛風", "t": "114-2 第 43 題"}, {"s": "下列那個分子不是體內合成胸苷單磷酸（thymidine monophosphate, TMP）的重要前驅物？", "o": ["天門冬胺酸（aspartate）", "磷酸核糖焦磷酸（phosphoribosyl pyrophosphate, PRPP）", "葉酸（folate）", "甘胺酸（glycine）"], "a": 3, "e": "嘧啶由天門冬胺酸＋胺甲醯磷酸做成，再接 PRPP；dUMP 變 dTMP 要葉酸給甲基。甘胺酸是做「嘌呤」用的。", "x": ["需要", "需要", "需要", "甘胺酸"], "c": "卡 1　核苷酸與痛風", "t": "114-1 第 42 題"}, {"s": "下列何者為嘌呤（purine）之類似物（analog），可作為減緩痛風（gout）症狀之用藥？", "o": ["Allopurinol", "8-Azaquanine", "5-Fluouracil", "Statin"], "a": 0, "e": "allopurinol 是次黃嘌呤的類似物，抑制黃嘌呤氧化酶，減少尿酸生成。5-氟尿嘧啶是嘧啶類似物的抗癌藥；statin 是降膽固醇藥。", "x": ["allopurinol", "嘌呤類似物，但不是痛風藥", "嘧啶類似物", "降膽固醇藥"], "c": "卡 1　核苷酸與痛風", "t": "113-2 第 46 題"}, {"s": "對於嘌呤核苷酸（purine nucleotides）分解的敘述，下列何者正確？", "o": ["人體內嘌呤核苷酸分解過程是由核苷酸（nucleotides）降解為核苷（nucleosides），再由核苷降解為鹼基，最後形成終產物", "人體內嘌呤核苷酸分解過程包括還原作用（reduction）與轉胺作用（transamination）", "人體內具有酵素可將嘌呤環狀結構打開而形成中間產物尿囊素（allantoin）", "人體內分解嘌呤之最終產物為尿素（urea）"], "a": 0, "e": "核苷酸 → 核苷 → 鹼基 → 尿酸。", "x": ["", "包括去胺和氧化，不是還原、轉胺", "人沒有尿酸酶，不會變尿囊素", "最終產物是尿酸"], "c": "卡 1　核苷酸與痛風", "t": "112-2 第 25 題"}, {"s": "下列何種胺基酸不會參與人體內嘌呤核苷酸（purine nucleotides ）的生合成作用（ de novo synthesis）？", "o": ["天門冬胺酸（aspartate）", "半胱胺酸（cysteine）", "甘胺酸（glycine）", "麩醯胺酸（glutamine）"], "a": 1, "e": "嘌呤環用到甘胺酸、天門冬胺酸、麩醯胺酸（還有 CO₂ 和葉酸給的單碳），沒有半胱胺酸。", "x": ["有用到", "半胱胺酸沒有", "有用到（整個甘胺酸都進去）", "有用到"], "c": "卡 1　核苷酸與痛風", "t": "112-1 第 27 題"}, {"s": "下列何者會參與嘧啶核苷酸（pyrimidine nucleotides）於人體內生合成作用（de novo synthesis）？", "o": ["丙胺酸（alanine）", "GTP（guanosine triphosphate）", "輔酶 Q（coenzyme Q）", "葉酸（folate）"], "a": 2, "e": "嘧啶合成時，二氫乳清酸去氫酶在粒線體把電子交給輔酶 Q。", "x": ["用的是天門冬胺酸，不是丙胺酸", "不需要 GTP", "輔酶 Q", "考選部不採"], "c": "卡 1　核苷酸與痛風", "t": "111-2 第 24 題"}, {"s": "關於嘌呤（purine）與嘧啶（pyrimidine）的敘述，下列何者錯誤？", "o": ["嘌呤與嘧啶結構皆含有 N（nitrogen）", "嘌呤的環狀結構較嘧啶的環狀結構小", "guanine 為一種嘌呤", "thymine 結構含有甲基（-CH3）"], "a": 1, "e": "嘌呤是兩個環（較大），嘧啶只有一個環。", "x": ["正確：都含氮", "錯誤：嘌呤比嘧啶大", "正確：鳥嘌呤是嘌呤", "正確：胸腺嘧啶有甲基"], "c": "卡 1　核苷酸與痛風", "t": "111-2 第 37 題"}, {"s": "下列關於嘌呤核苷（purine nucleosides）分解的敘述，何者正確？", "o": ["分解之最終產物為尿素（urea）", "分解過程包括去胺作用（deamination）", "分解過程最後一步驟為還原作用（reduction）", "若嘌呤核苷磷酸酶（purine nucleoside phoshorylase）缺乏，會導致貧血"], "a": 1, "e": "嘌呤分解要先去胺（腺苷 → 肌苷），最後由黃嘌呤氧化酶氧化成尿酸。", "x": ["最終產物是尿酸", "有去胺作用", "最後一步是氧化（黃嘌呤氧化酶）", "PNP 缺乏造成免疫缺陷，不是貧血"], "c": "卡 1　核苷酸與痛風", "t": "111-1 第 36 題"}, {"s": "DNA 複製過程中，下列何種酵素具有校對（proofreading）DNA 序列正確性的功能？", "o": ["引子酶（primase）", "拓撲異構酶（topoisomerase）", "5'→3'外切酶 (5'→3' exonuclease)", "3'→5'外切酶 (3'→5' exonuclease)"], "a": 3, "e": "DNA 聚合酶靠 3′→5′ 外切酶活性，發現接錯就倒退切掉。", "x": ["引子酶做 RNA 引子", "拓撲異構酶解開纏繞", "5′→3′ 外切酶用來去除引子", "3′→5′ 外切酶負責校對"], "c": "卡 2　DNA 結構、複製與修復", "t": "115-2 第 39 題"}, {"s": "遺傳疾病中的著色性乾皮症（xeroderma pigmentosum）是因何者的作用異常所引起？", "o": ["胺基酸代謝（amino acid metabolism）", "DNA 修復（DNA repair）", "脂肪酸代謝（fatty acid metabolism）", "維生素 A 代謝（vitamin A metabolism）"], "a": 1, "e": "DNA 修復（核苷酸切除修復）缺陷，紫外線造成的 DNA 傷害修不好，容易皮膚癌。", "x": ["", "DNA 修復", "", ""], "c": "卡 2　DNA 結構、複製與修復", "t": "115-2 第 47 題"}, {"s": "關於細菌質體（bacterial plasmid）的敘述，下列何者正確？", "o": ["由RNA所組成", "非環狀結構", "無法被複製", "具origin基因"], "a": 3, "e": "細菌質體是染色體以外的環狀雙股 DNA，帶有自己的複製起點（origin），可以獨立複製。", "x": ["由 DNA 組成", "是環狀", "可獨立複製", "有複製起點"], "c": "卡 2　DNA 結構、複製與修復", "t": "115-1 第 42 題"}, {"s": "關於真核細胞內參與DNA複製作用（replication）酵素的敘述，下列何者正確？", "o": ["DNA聚合酶α（DNA polymerase α）可移除引子（primer）", "DNA聚合酶β（DNA polymerase β）可複製粒線體內DNA", "DNA聚合酶γ（DNA polymerase γ）可合成引子（primer）", "DNA聚合酶δ（DNA polymerase δ）可校對（proofreading）複製之錯誤"], "a": 3, "e": "DNA 聚合酶 δ 有 3′→5′ 外切酶活性，能校對。", "x": ["α 是做引子的", "β 負責修復", "γ 複製粒線體 DNA", ""], "c": "卡 2　DNA 結構、複製與修復", "t": "114-1 第 43 題"}, {"s": "有關核酸性質的敘述，下列何者正確？", "o": ["DNA分子的五碳糖上C-2'的-OH被-H所取代", "DNA在鹼性條件下可被水解，但RNA不會", "DNA與RNA在酸性條件下無法被水解", "DNA加熱變性後，在UV 260 nm波長下之吸光值高於RNA"], "a": 0, "e": "DNA 是「去氧」核糖：2′ 碳上的 –OH 換成 –H。", "x": ["", "剛好相反：RNA 在鹼性下會水解", "酸性下會水解", "變性後吸光值上升，但不是「高於 RNA」的比較"], "c": "卡 2　DNA 結構、複製與修復", "t": "114-1 第 44 題"}, {"s": "關於雙股核酸分子：①DNA-DNA　②RNA-RNA　③DNA-RNA，對熱穩定性的比較，下列排序何者正確？", "o": ["①＞③＞②", "①＞②＞③", "②＞③＞①", "②＞①＞③"], "a": 2, "e": "RNA 的 2′-羥基使雙股呈較緊密的 A 型螺旋，RNA-RNA 雙股最穩定，其次是 DNA-RNA 雜合，DNA-DNA 最低。", "x": ["", "", "RNA-RNA 最穩", ""], "c": "卡 2　DNA 結構、複製與修復", "t": "113-2 第 31 題"}, {"s": "若哺乳動物DNA損傷時，不完整之DNA複製（replication）會發生在細胞週期（cell cycle）之那一期？", "o": ["G1期", "G2期", "M期", "S期"], "a": 3, "e": "DNA 複製在細胞週期的 S 期進行。DNA 受損時，若在 S 期複製，可能發生不完整的複製。", "x": ["", "", "", "S 期"], "c": "卡 2　DNA 結構、複製與修復", "t": "113-2 第 47 題"}, {"s": "關於DNA（deoxyribonucleic acid）結構的敘述，下列何者正確？", "o": ["DNA之去氧核苷酸（deoxynucleotide）組成，包括去氧腺嘌呤核苷酸（deoxyadenylate）、去氧胞嘧啶核苷酸（deoxycytidylate）、胸腺嘧啶核苷酸（thymidylate）及尿嘧啶核苷酸（uridylate）", "DNA分子之去氧腺苷核苷酸（deoxyadenosine nucleotide）濃度與胸苷核苷酸（thymidine nucleotide）濃度相同", "DNA雙股螺旋結構主要是由嘌呤（purine）與嘧啶（pyrimidine）間的共價鍵（covalent bond）來維繫", "大部分DNA雙股螺旋是左旋（left handed），即逆時鐘形式"], "a": 1, "e": "A 和 T 配對，所以 DNA 裡 A 和 T 的量相同。", "x": ["DNA 沒有尿嘧啶", "A＝T", "兩股之間靠氫鍵", "大部分是右旋（B 型）"], "c": "卡 2　DNA 結構、複製與修復", "t": "113-1 第 44 題"}, {"s": "關於人類 DNA 複製（replication）的敘述，下列何者正確？", "o": ["DNA 聚合酶（DNA polymerase）負責加入核苷（nucleoside）", "DNA 引子酶（DNA primase）負責啟動 DNA 引子（DNA primer）合成", "解螺旋酶（helicase）不需耗能即可鬆開（unwind）DNA 雙股螺旋結構", "DNA 接合酶（DNA ligase）負責密封（seal）單股 DNA 缺口（nick）"], "a": 3, "e": "DNA 接合酶把岡崎片段之間的缺口封起來。", "x": ["加入的是核苷酸（dNTP），不是核苷", "引子酶做的是 RNA 引子", "解旋酶要消耗 ATP", "接合酶封缺口"], "c": "卡 2　DNA 結構、複製與修復", "t": "112-2 第 38 題"}, {"s": "下列關於人類 DNA 的敘述，何者正確？", "o": ["為一環狀雙股（circular double-helical）結構", "約有 1%之細胞中 DNA 位於粒線體（mitochondria）", "不到 10%基因組（genome）具有重複序列（repetitive sequences）", "DNA 之蛋白質譯碼（coding）區域不會出現外顯子（exon）介入序列（intervening sequences）"], "a": 1, "e": "粒線體有自己的 DNA，大約佔細胞 DNA 的 1%。", "x": ["人類核 DNA 是線狀；環狀的是細菌、粒線體", "約 1% 在粒線體", "重複序列約佔一半", "編碼區常被內含子（intron）隔開"], "c": "卡 2　DNA 結構、複製與修復", "t": "111-1 第 35 題"}, {"s": "下列何者會導致嘧啶二聚體（pyrimidine dimer）結構形式之 DNA 損傷？", "o": ["烷化作用（alkylation）", "去胺作用（deamination）", "去嘌呤作用（depurination）", "甲基化作用（methylation）"], "a": 0, "e": "考選部答案為烷化作用。教科書上嘧啶二聚體最典型的原因是紫外線，本題選項沒有紫外線。", "x": ["考選部答案", "去胺作用造成鹼基改變（C → U）", "去嘌呤作用造成無鹼基位置", "甲基化多用於基因調控"], "c": "卡 2　DNA 結構、複製與修復", "t": "111-1 第 37 題"}, {"s": "下列何種 RNA 可藉由結合其他 RNA、DNA 或蛋白質，達到調控基因表現的作用？", "o": ["mRNA（messenger RNA）", "siRNA（small interfering RNA）", "ncRNA（noncoding RNA）", "miRNA（microRNA）"], "a": 2, "e": "非編碼 RNA（ncRNA）是不轉譯成蛋白質的 RNA 總稱，可以結合 RNA、DNA 或蛋白質來調控基因。siRNA、miRNA 只是其中結合 RNA 的小型成員。", "x": ["mRNA 是被轉譯的", "主要結合 mRNA", "範圍最廣", "主要結合 mRNA"], "c": "卡 3　轉錄與 RNA", "t": "115-2 第 45 題"}, {"s": "關於真核細胞mRNA在後轉錄加工作用（post-transcriptional processing）的敘述，下列何者正確？", "o": ["前驅mRNA（precursor mRNA）需要加上一個5' 端帽（capping）", "移除外顯子（exon）與合併內含子（intron）之剪接作用（splicing）使前驅mRNA（precursor mRNA）轉變為成熟mRNA", "相同基因能有不同組合之內含子（intron）而形成不同之成熟mRNA", "透過RNA編輯作用（RNA editing）將mRNA轉變成rRNA（ribosomal RNA），送至核糖體（ribosome）"], "a": 0, "e": "前驅 mRNA 在 5′ 端加帽、3′ 端加 poly-A，再剪掉內含子。", "x": ["加 5′ 帽", "是移除內含子、接合外顯子", "不同組合的是外顯子（選擇性剪接）", "RNA 編輯不會把 mRNA 變成 rRNA"], "c": "卡 3　轉錄與 RNA", "t": "113-1 第 31 題"}, {"s": "關於 mRNA 穩定性（mRNA stability）的敘述，下列何者正確？", "o": ["降解反應通常從 mRNA 的 5' 端往 3' 端進行", "一般而言，細菌 mRNA 的半衰期相較於真核生物者長", "mRNA 的降解速率通常較 mRNA 合成速率至少慢 1/10", "mRNA 分子上的二級結構可延緩被降解的速率"], "a": 3, "e": "mRNA 上的莖環等二級結構能保護它，延緩被分解。", "x": ["考選部不採", "細菌 mRNA 壽命比較短", "考選部不採", "二級結構延緩降解"], "c": "卡 3　轉錄與 RNA", "t": "112-2 第 26 題"}, {"s": "關於真核生物（eukaryotes）mRNA 轉錄作用（transcription）的敘述，下列何者正確？", "o": ["RNA 聚合酶 II（RNA polymerase II）可與增強子（enhancer）及啟動子（promoter）結合，調節轉錄作用", "過程中會保留內含子（intron），因其為主要譯碼（coding）區域", "過程中包括 RNA 剪接（splicing），主要將所有內含子（intron）拼接在一起", "最後形成之 mRNA 在 3’末端會加上帽子結構（capping）"], "a": 0, "e": "RNA 聚合酶 II 結合啟動子，並和增強子透過轉錄因子一起調控。", "x": ["正確", "內含子會被剪掉，外顯子才是編碼區", "剪接是把外顯子接起來", "帽子在 5′ 端；3′ 端加 poly-A 尾"], "c": "卡 3　轉錄與 RNA", "t": "112-1 第 38 題"}, {"s": "下列關於不同 RNA（ribonucleic acid）的敘述，何者正確？", "o": ["訊息 RNA（messenger RNA, mRNA）本身可攜帶胺基酸合成蛋白質", "人體內的核糖體（ribosome）中，核糖體 RNA（ribosomal RNA, rRNA）大小為 30S", "小核 RNA（small nuclear RNA, snRNA）參與轉運 RNA（transfer RNA, tRNA）製造過程", "轉運 RNA（transfer RNA, tRNA）相較於其他種類 RNA，含有最多之非典型鹼基"], "a": 3, "e": "tRNA 有很多經過修飾的非典型鹼基（例：假尿嘧啶）。", "x": ["攜帶胺基酸的是 tRNA", "人類核糖體是 80S（40S＋60S）", "snRNA 參與 mRNA 剪接", "tRNA 非典型鹼基最多"], "c": "卡 3　轉錄與 RNA", "t": "111-1 第 34 題"}, {"s": "下列何種抗生素已證實不會干擾 mRNA 的轉譯作用？", "o": ["chloramphenicol", "cycloheximide", "penicillin", "puromycin"], "a": 2, "e": "盤尼西林抑制細菌細胞壁的合成，不影響轉譯。", "x": ["氯黴素抑制核糖體", "放線菌酮抑制真核核糖體", "盤尼西林", "嘌呤黴素讓轉譯提前結束"], "c": "卡 4　轉譯與遺傳密碼", "t": "115-2 第 46 題"}, {"s": "有關高等真核生物蛋白質合成過程所需aminoacyl-tRNA synthetases的敘述，下列何者正確？", "o": ["其活性缺失可能影響細胞凋亡", "參與RNA polymerase校對的步驟", "此酵素在蛋白質合成過程中的出錯率較DNA複製低", "其作用為產能反應"], "a": 0, "e": "aminoacyl-tRNA 合成酶把正確的胺基酸接到對應的 tRNA 上，要消耗 ATP，不是產能反應；它和 RNA 聚合酶的校對無關；蛋白質合成的出錯率也比 DNA 複製高。這類酵素另有調節細胞功能的角色，活性缺失可能影響細胞凋亡。", "x": ["", "和 RNA 聚合酶無關", "錯誤率比 DNA 複製高", "消耗 ATP"], "c": "卡 4　轉譯與遺傳密碼", "t": "115-1 第 40 題"}, {"s": "下列那一種基因突變對蛋白質的功能影響最大？", "o": ["silent mutation（or synonymous）", "missense mutation", "nonsense mutation", "frameshift mutation"], "a": 3, "e": "框移突變是插入或缺失的鹼基數不是 3 的倍數，使突變點之後所有的密碼子都讀錯，胺基酸序列全部改變，對蛋白質功能的影響最大。", "x": ["胺基酸不變", "換一個胺基酸", "提早停止，影響也大，但框移更徹底", "後面全部讀錯"], "c": "卡 4　轉譯與遺傳密碼", "t": "115-1 第 41 題"}, {"s": "關於轉譯作用中wobble hypothesis的敘述，下列何者正確？", "o": ["tRNA密碼子（codon）之3'端與mRNA反密碼子（anticodon）之5'端可有超過一種鹼基配對方式", "tRNA密碼子（codon）之5'端與mRNA反密碼子（anticodon）之3'端可有超過一種鹼基配對方式", "tRNA反密碼子（anticodon）之3'端與mRNA密碼子（codon）之5'端可有超過一種鹼基配對方式", "tRNA反密碼子（anticodon）之5'端與mRNA密碼子（codon）之3'端可有超過一種鹼基配對方式"], "a": 3, "e": "搖擺假說是指 tRNA 反密碼子 5' 端的第一個鹼基，和 mRNA 密碼子 3' 端的第三個鹼基之間，配對比較不嚴格，可以有超過一種配對方式，所以一種 tRNA 能辨認多個密碼子。", "x": ["密碼子在 mRNA 上", "密碼子在 mRNA 上", "位置相反", "反密碼子 5′ 端 ↔ 密碼子 3′ 端"], "c": "卡 4　轉譯與遺傳密碼", "t": "115-1 第 45 題"}, {"s": "有關遺傳密碼（genetic code）特性的敘述，下列何者正確？", "o": ["譯碼規則（coding）中，多個密碼子（codon）轉譯相同胺基酸的特性，稱之為退化性（degeneracy）", "譯碼規則在不同生物體轉譯成胺基酸時，皆有不同規則，即表示無普遍廣泛性（non-universal）", "同一個密碼（code）可重複在不同密碼子（codon）轉譯成不同胺基酸，呈現所謂的重疊（overlapping）譯碼規則", "正確表示遺傳密碼訊號序列時，不同密碼子之間需有位點區隔（punctuated）"], "a": 0, "e": "一種胺基酸可由多個密碼子編碼，稱為退化性（簡併性）。遺傳密碼幾乎所有生物通用；不重疊；密碼子之間沒有間隔（連續讀取）。", "x": ["退化性（簡併性）", "幾乎所有生物通用", "不重疊", "密碼子之間沒有間隔"], "c": "卡 4　轉譯與遺傳密碼", "t": "114-2 第 42 題"}, {"s": "有關真核生物轉譯作用（translation）的敘述，下列何者正確？", "o": ["真核生物與原核生物轉譯作用之起始胺基酸皆為甲醯甲硫胺酸（formyl methionine）", "轉譯作用中的延伸過程（elongation），是將新加入之單一胺基酸加至含多個胺基酸之多胜肽（polypeptide）上", "轉譯作用中的延伸過程（elongation），核糖體會沿著mRNA移動，每次移動距離為1組密碼子（codon）", "轉譯作用中的終止過程遇到終止密碼子（stop codon）後，需要供給ATP協助水解已合成之多胜肽（polypeptide）"], "a": 2, "e": "延伸時核糖體每次沿 mRNA 移動一個密碼子（3 個核苷酸）。真核生物的起始胺基酸是甲硫胺酸，甲醯甲硫胺酸是原核生物；延伸是把整條胜肽鏈轉接到新進入的胺基醯 tRNA 上；終止時的釋放與水解需要 GTP。", "x": ["真核是甲硫胺酸", "是整條胜肽鏈轉到新胺基酸上", "每次一個密碼子", "終止時用 GTP，不是 ATP"], "c": "卡 4　轉譯與遺傳密碼", "t": "114-2 第 44 題"}, {"s": "關於廣效抗生素四環黴素（tetracycline）主要作用機制的敘述，下列何者正確？", "o": ["抑制原核生物（prokaryotes）ATP生成", "抑制原核生物（prokaryotes）DNA複製（replication）", "抑制原核生物（prokaryotes）RNA轉錄作用（transcription）", "抑制原核生物（prokaryotes）轉譯蛋白質作用（translation）"], "a": 3, "e": "四環黴素結合原核生物核糖體的 30S 次單元，阻止胺基醯 tRNA 進入 A 位，抑制蛋白質轉譯。", "x": ["", "", "", "抑制轉譯"], "c": "卡 4　轉譯與遺傳密碼", "t": "113-2 第 44 題"}, {"s": "關於 tRNA 分子的敘述，下列何者錯誤？", "o": ["tRNA 分子的二級構造為倒立 L 的形狀", "能與 mRNA 中相對應密碼子互補的序列主要存在於反密碼臂（anticodon arm）", "每一個 tRNA 分子只會攜帶一個特定胺基酸", "在 3' 端 CCA 核苷酸序列可攜帶活化之胺基酸"], "a": 0, "e": "tRNA 的二級結構是幸運草形；倒 L 形是三級結構。", "x": ["錯誤：倒 L 是三級結構", "正確：反密碼在反密碼臂", "正確：一種 tRNA 帶一種胺基酸", "正確：3′ 端 CCA 接胺基酸"], "c": "卡 4　轉譯與遺傳密碼", "t": "111-2 第 25 題"}, {"s": "關於真核生物（eukaryotes）遺傳密碼（genetic code）的譯碼（coding），下列敘述何者正確？", "o": ["密碼子（codon）位於 tRNA（transfer RNA）", "不同密碼子（codon）不會轉譯成相同胺基酸", "AUG 密碼子（codon）轉譯成甲硫胺酸（methionine），可做為起動密碼子（initiation codon）", "UCA 密碼子（codon）不會轉譯成任何胺基酸，可做為終止密碼子（stop codon）"], "a": 2, "e": "AUG 是甲硫胺酸，也是起始密碼。", "x": ["密碼子在 mRNA；tRNA 上的是反密碼子", "密碼有簡併性：不同密碼子可對同一胺基酸", "AUG 起始", "UCA 是絲胺酸；終止密碼是 UAA、UAG、UGA"], "c": "卡 4　轉譯與遺傳密碼", "t": "111-2 第 38 題"}, {"s": "維生素D如何促進體內鈣吸收相關蛋白之合成？", "o": ["轉錄調節蛋白為維生素D受器（vitamin D receptor），以鋅手指（zinc finger）蛋白模組與DNA結合", "轉錄調節蛋白為維生素D受器，以白胺酸拉鍊（leucine zipper）蛋白模組與DNA結合", "25(OH)D負責活化維生素D受器", "維生素D藉由轉譯後修飾羧化鈣結合蛋白"], "a": 0, "e": "維生素 D 受器屬於細胞核受體，與活化型的 1,25-二羥基維生素 D 結合後，以鋅手指構造結合到 DNA 上，啟動鈣結合蛋白等基因的轉錄。25(OH)D 不是活化型；轉譯後的羧化修飾是維生素 K 的作用。", "x": ["鋅手指", "不是白胺酸拉鍊", "活化受器的是 1,25(OH)₂D", "羧化是維生素 K 的工作"], "c": "卡 5　基因調控與訊息傳遞", "t": "115-1 第 44 題"}, {"s": "DNA甲基化（DNA methylation）調控基因轉錄時，甲基化是作用在那個核苷？", "o": ["adenylate", "cytidylate", "guanylate", "thymidine"], "a": 1, "e": "哺乳類的 DNA 甲基化發生在 CpG 序列中胞嘧啶（cytidylate）的第 5 個碳，形成 5-甲基胞嘧啶，啟動子甲基化通常抑制基因轉錄。", "x": ["", "胞嘧啶", "", ""], "c": "卡 5　基因調控與訊息傳遞", "t": "114-2 第 41 題"}, {"s": "G蛋白（G protein）需依序與下列何者結合活化後，進行訊息傳遞？", "o": ["GTP；adenylate cyclase", "GTP；GTPase", "GDP；adenylate cyclase", "GDP；GTPase"], "a": 0, "e": "受體被激素活化後，G 蛋白的 α 次單元釋放 GDP、結合 GTP 而活化，再去活化下游的腺苷酸環化酶產生 cAMP。α 次單元本身的 GTPase 活性把 GTP 水解成 GDP 後就停止作用。", "x": ["先換上 GTP，再去活化腺苷酸環化酶", "GTPase 是讓它關掉", "結合 GDP 是關閉狀態", ""], "c": "卡 5　基因調控與訊息傳遞", "t": "114-2 第 45 題"}, {"s": "下列何種分子是細胞內重要的第二傳訊者（second messenger）？", "o": ["ATP", "AMP", "dATP", "cAMP"], "a": 3, "e": "cAMP 是最典型的第二信使。", "x": ["", "", "", "cAMP"], "c": "卡 5　基因調控與訊息傳遞", "t": "114-1 第 47 題"}, {"s": "Footprinting或DNase protection的分析方法常被應用於判斷下列何種狀況？", "o": ["突變所造成受損DNA的區域", "染色體上特定基因的位置", "單股DNA分子上內生性雙股區域的位置", "特定蛋白質（例如repressor、polymerase等）與DNA的結合狀況"], "a": 3, "e": "DNA 被蛋白質結合的地方會被保護、不被 DNase 切，用來找蛋白質結合在 DNA 的哪裡。", "x": ["", "", "", "蛋白質與 DNA 的結合位置"], "c": "卡 5　基因調控與訊息傳遞", "t": "113-1 第 32 題"}, {"s": "下列何者主要可藉由DNA結合蛋白作用於荷爾蒙反應元件（hormone response element），調控特定基因的表現？", "o": ["乙醯膽鹼（acetylcholine）", "兒茶酚胺（catecholamines）", "昇糖素（glucagon）", "視網酸（retinoic acid）"], "a": 3, "e": "視網酸進入細胞核，和受體一起結合 DNA 上的激素反應元件，直接調控基因。", "x": ["乙醯膽鹼作用在膜受體", "兒茶酚胺作用在膜受體", "升糖素作用在膜受體（cAMP）", "視網酸"], "c": "卡 5　基因調控與訊息傳遞", "t": "113-1 第 46 題"}, {"s": "基因變異可能影響我們對食物的耐受度，下列敘述何者錯誤？", "o": ["乳糖酶（lactase, LCT）基因變異與乳製品耐受度有關", "醛脫氫酶（aldehyde dehydrogenase, ALDH）基因與醇脫氫酶（alcohol dehydrogenase, ADH）基因變異與咖啡因耐受度有關", "亞甲基四氫葉酸還原酶（methylene tetrahydrofolate reductase, MTHFR）基因變異與葉酸需要量有關", "人類白血球抗原（human leukocyte antigen, HLA）基因變異與麩質耐受度有關"], "a": 1, "e": "ADH、ALDH 基因和「酒精」耐受有關；咖啡因代謝和 CYP1A2 有關。", "x": ["正確：乳糖不耐", "錯誤：ADH、ALDH 管的是酒精", "正確：MTHFR 影響葉酸需要量", "正確：HLA 和乳糜瀉有關"], "c": "卡 5　基因調控與訊息傳遞", "t": "112-1 第 36 題"}];
+const KEY="biocard05";
+</script>
+<script>
+(function(){
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+let st={}; try{st=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+st.q=st.q||{}; st.v=st.v||{};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+// 圖解切換
+$$('.dual').forEach(d=>d.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{d.dataset.view=b.dataset.v;d.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b))}));
+$('#picBtn').onclick=e=>{const on=e.currentTarget.getAttribute('aria-pressed')!=='true';e.currentTarget.setAttribute('aria-pressed',on);e.currentTarget.textContent=on?'全部看文字':'全部看圖解';
+ $$('.dual').forEach(d=>{if(!d.querySelector('.ppic'))return;d.dataset.view=on?'pic':'text';d.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.v===d.dataset.view))})};
+// 蓋右欄
+$('#coverBtn').onclick=e=>{const on=!document.body.classList.contains('cover');document.body.classList.toggle('cover',on);e.currentTarget.setAttribute('aria-pressed',on);e.currentTarget.textContent='蓋右欄：'+(on?'開':'關');$$('.card td').forEach(td=>td.classList.remove('show'))};
+document.addEventListener('click',e=>{const td=e.target.closest('.card:not(.grid4) td');if(td&&document.body.classList.contains('cover'))td.classList.toggle('show')});
+// 跳卡片
+function goCard(name){const h=$$('h3[data-card]').find(x=>x.dataset.card===name);if(!h)return;const d=h.closest('.dual');d.scrollIntoView({behavior:'smooth',block:'start'});d.classList.remove('flash');void d.offsetWidth;d.classList.add('flash')}
+document.addEventListener('click',e=>{const g=e.target.closest('.go');if(g){e.preventDefault();goCard(g.dataset.go)}});
+// 單字
+const rows=$$('.vocab>div');
+function vstat(){const c=[0,0,0,0];rows.forEach(r=>{const v=st.v[r.dataset.w];c[v===undefined?3:v]++});$('#vstat').textContent=`共 ${rows.length} 個：會 ${c[2]}、不熟 ${c[1]}、不會 ${c[0]}、還沒評 ${c[3]}`}
+rows.forEach(r=>{const v=st.v[r.dataset.w];if(v!==undefined)r.dataset.r=v;
+ r.addEventListener('click',e=>{if(e.target.closest('.say')){const u=new SpeechSynthesisUtterance(r.dataset.w);u.lang='en-US';u.rate=.9;speechSynthesis.cancel();speechSynthesis.speak(u);return}
+  const b=e.target.closest('.rate button');if(b){st.v[r.dataset.w]=+b.dataset.v;r.dataset.r=b.dataset.v;save();vstat();return}
+  if(e.target.closest('.rate'))return; r.classList.toggle('show')})});
+$('#vocabAll').onclick=e=>{const on=!rows.every(r=>r.classList.contains('show'));rows.forEach(r=>r.classList.toggle('show',on));e.currentTarget.textContent=on?'全部蓋起來':'全部顯示中文'};
+$('#vocabWeak').onclick=e=>{const on=e.currentTarget.getAttribute('aria-pressed')!=='true';e.currentTarget.setAttribute('aria-pressed',on);rows.forEach(r=>r.classList.toggle('vh',on&&st.v[r.dataset.w]===2))};
+$('#vocabReset').onclick=()=>{st.v={};rows.forEach(r=>delete r.dataset.r);save();vstat()};
+$$('.rchip').forEach(c=>c.onclick=()=>{const on=c.getAttribute('aria-pressed')!=='true';$$('.rchip').forEach(x=>x.setAttribute('aria-pressed','false'));c.setAttribute('aria-pressed',on);
+ rows.forEach(r=>r.classList.toggle('vh',on&&!(r.dataset.roots||'').split(',').includes(c.dataset.root)))});
+vstat();
+// 題目
+const L='ABCD';
+function score(){const done=Object.keys(st.q).length,ok=Object.entries(st.q).filter(([i,v])=>v===Q[i].a).length;
+ $('#score').innerHTML=`<span>已作答 <b>${done}</b> / ${Q.length}　答對 <b>${ok}</b></span><span><button class="btn small" id="onlyWrong" type="button" aria-pressed="false">只看答錯的</button> <button class="btn small" id="qReset" type="button">清除作答</button></span>`;
+ $('#qReset').onclick=()=>{st.q={};save();render()};
+ $('#onlyWrong').onclick=e=>{const on=e.currentTarget.getAttribute('aria-pressed')!=='true';e.currentTarget.setAttribute('aria-pressed',on);$$('.qi').forEach((el,i)=>el.style.display=on&&!(i in st.q&&st.q[i]!==Q[i].a)?'none':'')}}
+function render(){
+ $('#qlist').innerHTML=Q.map((q,i)=>`<div class="qi" id="q${i+1}"><div class="qh"><span>第 ${i+1} 題</span><span>${q.t||''}</span></div><p class="stem">${q.s}</p><div class="opts">${q.o.map((o,j)=>`<button class="opt" type="button" data-j="${j}"><span class="k">${L[j]}</span><span>${o}</span></button>`).join('')}</div><div class="exp"><p class="verdict"></p><p>${q.e||''}</p><ul>${q.o.map((o,j)=>q.x[j]?`<li>${L[j]} ${j===q.a?'✓':'✕'} ${q.x[j]}</li>`:'').join('')}</ul><p><button type="button" class="go" data-go="${q.c}">回去看卡片：${q.c.replace('　',' ')}</button></p></div></div>`).join('');
+ $$('.qi').forEach((el,i)=>{if(i in st.q)mark(el,i,st.q[i]);el.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{st.q[i]=+b.dataset.j;save();mark(el,i,+b.dataset.j);score()})});
+ score()}
+function mark(el,i,j){const q=Q[i];el.classList.add('done');el.querySelectorAll('.opt').forEach((b,k)=>{b.disabled=true;b.classList.toggle('right',k===q.a);b.classList.toggle('wrong',k===j&&j!==q.a);b.classList.toggle('dim',k!==q.a&&k!==j)});
+ const v=el.querySelector('.verdict');v.className='verdict '+(j===q.a?'ok':'ng');v.textContent=j===q.a?'答對了！':'答錯了，正確答案是 '+L[q.a]+'。';
+ if(!el.querySelector('.redo')){const r=document.createElement('button');r.className='btn small redo';r.type='button';r.textContent='重做這題';r.onclick=()=>{delete st.q[i];save();el.classList.remove('done');el.querySelectorAll('.opt').forEach(b=>{b.disabled=false;b.classList.remove('right','wrong','dim')});r.remove();score()};el.querySelector('.exp').appendChild(r)}}
+render();
+})();
+</script>
+</body>
+</html>
